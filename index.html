@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commute Quest</title>
+<meta name="description" content="Commute Quest: turn your commute into a daily brain game. Quizzes, puzzles, memory challenges, Persian, poetry and fun facts.">
+<meta name="theme-color" content="#0d121b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Commute Quest">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar" id="top"></header>
+<div id="scroller"><main class="wrap" id="app"></main></div>
+<nav class="tabs" aria-label="Sections">
+  <a href="#ride" data-tab="ride"><span class="i" aria-hidden="true">🚆</span>Ride</a>
+  <a href="#arcade" data-tab="arcade"><span class="i" aria-hidden="true">🕹️</span>Arcade</a>
+  <a href="#deck" data-tab="deck"><span class="i" aria-hidden="true">🗂️</span>Deck</a>
+  <a href="#progress" data-tab="progress"><span class="i" aria-hidden="true">📈</span>Progress</a>
+</nav>
+<div class="layer" id="layer" role="dialog" aria-modal="true" hidden></div>
+<div class="layer" id="pinlayer" role="dialog" aria-modal="true" hidden style="z-index:75"></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="sh-head">
+    <button class="btn ghost sm" data-act="close" aria-label="Close">✕</button>
+    <h2 id="shTitle"></h2>
+    <span class="xchip" id="shCombo" hidden></span>
+    <span class="xchip" id="shXp">+0 XP</span>
+  </div>
+  <div class="sh-body" id="shBody"><div class="sh-inner" id="gb"></div></div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="vendor/qrcode.js"></script>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

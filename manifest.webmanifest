@@ -1,0 +1,19 @@
+{
+  "name": "Commute Quest",
+  "short_name": "Commute Quest",
+  "description": "Turn your commute into a daily brain game.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./#ride",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d121b",
+  "theme_color": "#0d121b",
+  "categories": ["education", "games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

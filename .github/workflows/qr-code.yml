@@ -1,0 +1,55 @@
+# Keeps docs/qr-code.svg, docs/qr-code.png and the links in README.md pointing at this site's real address.
+# It runs by itself after every change, so a renamed or copied repository always gets a correct QR code.
+name: Keep the QR code up to date
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: read
+
+concurrency:
+  group: qr-code
+  cancel-in-progress: true
+
+jobs:
+  qr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Find the app's web address
+        id: addr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          NAME: ${{ github.event.repository.name }}
+        run: |
+          # Use the address GitHub Pages reports; if Pages is not on yet, work it out from the names.
+          if ! url=$(gh api "repos/$REPO/pages" --jq .html_url 2>/dev/null) || [[ "$url" != https://* ]]; then
+            owner=$(printf '%s' "$OWNER" | tr '[:upper:]' '[:lower:]')
+            name=$(printf '%s' "$NAME" | tr '[:upper:]' '[:lower:]')
+            if [ "$name" = "$owner.github.io" ]; then url="https://$owner.github.io/"; else url="https://$owner.github.io/$NAME/"; fi
+          fi
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Draw the QR code
+        env:
+          URL: ${{ steps.addr.outputs.url }}
+        run: node .github/make-qr.js "$URL"
+
+      - name: Save it if anything changed
+        env:
+          URL: ${{ steps.addr.outputs.url }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Point the QR code at $URL"
+            git push
+          fi

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commute Quest · Scan to start</title>
+<style>
+/* A printable A4 poster. The QR code is drawn from this page's own address, so it always points to wherever the app is hosted. */
+@font-face{font-family:'Bricolage Grotesque';font-weight:200 800;src:url(fonts/bricolage-latin.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-weight:300 900;src:url(fonts/figtree-latin.woff2) format('woff2')}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e6e8ec;font-family:'Figtree',system-ui,sans-serif;color:#0d121b}
+.page{width:210mm;min-height:297mm;margin:0 auto;background:#fff;display:flex;flex-direction:column}
+.top{background:#0d121b;color:#ece7dc;padding:18mm 16mm 14mm;display:flex;gap:10mm;align-items:center}
+.top img{width:34mm;height:34mm;border-radius:8mm}
+.top h1{margin:0;font:800 15mm/1.05 'Bricolage Grotesque',system-ui,sans-serif}
+.top p{margin:3mm 0 0;font-size:6mm;color:#6fb8ff}
+.mid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10mm;padding:14mm 16mm;align-items:center}
+.qr{background:#fff;border:2mm solid #0d121b;border-radius:8mm;padding:5mm}
+.qr svg{display:block;width:100%;height:auto}
+.scan{text-align:center;font-weight:800;font-size:8mm;margin-top:4mm}
+.url{text-align:center;font-size:4mm;color:#555;word-break:break-all;margin-top:2mm}
+ol{margin:0;padding-inline-start:9mm;display:grid;gap:5mm;font-size:5.4mm;line-height:1.45}
+h2{margin:0 0 5mm;font:800 7.5mm 'Bricolage Grotesque',system-ui,sans-serif}
+.free{display:flex;gap:4mm;flex-wrap:wrap;padding:0 16mm 14mm}
+.free span{border:.6mm solid #2e6da3;color:#1f4f7a;border-radius:20mm;padding:2mm 5mm;font-weight:800;font-size:4.6mm}
+.foot{padding:0 16mm 12mm;color:#555;font-size:3.8mm}
+@media screen{body{padding:6mm 0}.page{box-shadow:0 2mm 10mm rgba(0,0,0,.15)}}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="page" id="poster"></div>
+<script src="vendor/qrcode.js"></script>
+<script>
+(function(){
+  var base=location.href.replace(/[?#].*$/,'').replace(/poster\.html$/,'');
+  var q=qrcode(0,'H');q.addData(base);q.make();
+  var steps=['Point your phone camera at this code and open the link.','Android: tap “Install the app on this phone”. iPhone: in Safari tap Share, then “Add to Home Screen”.','Open it from its new icon, pick your topics and start your first ride.'];
+  var tags=['Free','No sign-up','Works offline','Quizzes · puzzles · memory','Persian & poetry'];
+  document.getElementById('poster').innerHTML=
+   '<div class="top"><img src="icons/icon-512.png" alt=""><div><h1>Commute Quest</h1><p>Turn your commute into a daily brain game</p></div></div>'+
+   '<div class="mid"><div><div class="qr">'+q.createSvgTag({cellSize:8,margin:2,scalable:true})+'</div><div class="scan">Scan with your phone camera</div><div class="url">'+base.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</div></div>'+
+   '<div><h2>Start in one minute</h2><ol>'+steps.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol></div></div>'+
+   '<div class="free">'+tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><div class="foot">Each person’s progress stays on their own phone. No accounts, no adverts, no tracking.</div>';
+})();
+</script>
+</body>
+</html>
