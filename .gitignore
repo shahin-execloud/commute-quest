@@ -1,0 +1,3 @@
+tests/screenshots/
+tests/node_modules/
+__pycache__/

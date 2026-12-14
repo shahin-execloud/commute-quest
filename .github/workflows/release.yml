@@ -1,0 +1,54 @@
+# Marks every released version with a tag and a GitHub release, so each version can be found and compared later.
+# It runs after every change to main. When the version number in js/app.js has no tag yet, it runs the checks,
+# then creates the tag (for example v2.0.0) on that exact commit with the notes from CHANGELOG.md.
+name: Tag each release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Read the version number
+        id: v
+        run: |
+          v=$(sed -n "s/^const VERSION='\([0-9][0-9.]*\)';.*/\1/p" js/app.js | head -1)
+          c=$(sed -n "s/^const CACHE='commute-quest-v\([0-9][0-9.]*\)';.*/\1/p" sw.js | head -1)
+          if [ -z "$v" ]; then echo "No version number found in js/app.js"; exit 1; fi
+          if [ "$v" != "$c" ]; then echo "Version $v in js/app.js does not match $c in sw.js"; exit 1; fi
+          echo "version=$v" >> "$GITHUB_OUTPUT"
+          if git rev-parse -q --verify "refs/tags/v$v" >/dev/null; then echo "tagged=yes" >> "$GITHUB_OUTPUT"; else echo "tagged=no" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-node@v4
+        if: steps.v.outputs.tagged == 'no'
+        with:
+          node-version: 22
+
+      - name: Run the checks before tagging
+        if: steps.v.outputs.tagged == 'no'
+        run: npm ci && npm test
+        working-directory: tests
+
+      - name: Create the tag and the release
+        if: steps.v.outputs.tagged == 'no'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          node .github/release-notes.js "$V" notes > /tmp/notes.md
+          title=$(node .github/release-notes.js "$V" title)
+          gh release create "v$V" --target "$GITHUB_SHA" --title "$title" --notes-file /tmp/notes.md
