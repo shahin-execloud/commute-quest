@@ -2,7 +2,7 @@
    This file only loads the app's parts in order. Keeping index.html unchanged between versions means a phone that
    still runs an older offline copy keeps working until the person taps Update, and then gets the new files as one set. */
 'use strict';
-const VERSION='2.0.0';
+const VERSION='2.0.1';
 (function(){
   const PARTS=['js/explain.js','js/store.js','js/voice.js','js/core.js','js/games.js','js/quest.js','js/views.js'];
   let i=0;

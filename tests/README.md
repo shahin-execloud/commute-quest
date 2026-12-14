@@ -5,7 +5,7 @@ Automated checks. Run them before merging any change into `main`. GitHub also ru
 | Script | What it checks |
 | --- | --- |
 | `run.js` | 100 checks for version 2.0, named after the requirement they prove (US-, FR-, NFR-): tips and explanations for every built-in question, the upgrade from saved 1.0.0 data (a long-used person, a new person, two people with a PIN), backup codes, the daily AI quest and its checks, the Library, voice, the Now, Today and Week views, the look, privacy and size. Runs in a simulated phone with a simulated phone database, so it needs only Node. |
-| `suite.py` | 35 checks in browser journeys in Chrome at phone size: a real update from 1.0.0 through the "A new version is ready" prompt, a full ride and the Library with the network off, view switching, voice settings, touch-target sizes and iPad layouts. It starts its own local server. |
+| `suite.py` | 36 checks in browser journeys in Chrome at phone size: a real update from 1.0.0 through the "A new version is ready" prompt, a full ride and the Library with the network off, view switching, voice settings, touch-target sizes and iPad layouts. It starts its own local server. |
 
 ## Run
 

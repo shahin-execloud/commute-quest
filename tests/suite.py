@@ -4,7 +4,7 @@
 2. With the network off: the app opens, every icon is there, a full ride plays, the Library and the three views work.
 3. Layout: touch targets, the main action in the lower third, no sideways scrolling on phones and iPads.
 Run from the project folder:  python3 tests/suite.py     (CHROME_PATH may name a Chrome to use)"""
-import functools, http.server, json, os, shutil, subprocess, sys, tempfile, threading
+import functools, http.server, json, os, re, shutil, subprocess, sys, tempfile, threading
 from playwright.sync_api import sync_playwright
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(HERE)
 SHOTS=os.path.join(HERE,'screenshots'); os.makedirs(SHOTS,exist_ok=True)
@@ -72,10 +72,20 @@ def hook(pg,label):
     pg.on('pageerror',lambda e: ERRS.append(f'{label}: {e}'))
     pg.on('console',lambda m: ERRS.append(f'{label} console: {m.text}') if m.type=='error' and 'favicon' not in m.text and 'ERR_INTERNET_DISCONNECTED' not in m.text else None)
 def shot(pg,name): pg.wait_for_timeout(250); pg.screenshot(path=os.path.join(SHOTS,name+'.png'))
+def settled(pg,cond):
+    # Version 1.0.0 reloads itself once when its offline copy takes over. Wait until that is over before using the page.
+    cond='!!navigator.serviceWorker.controller&&'+cond
+    for _ in range(8):
+        try:
+            pg.wait_for_function(cond,timeout=30000); pg.wait_for_timeout(800)
+            if pg.evaluate(cond): return
+        except Exception: pg.wait_for_timeout(300)
+    raise SystemExit('the page did not settle')
 def go(pg,h): pg.evaluate(f"location.hash='#{h}'"); pg.wait_for_function(f"view==='{h}'")
 
 threading.Thread(target=serve,daemon=True).start()
 old=old_version()
+VER=re.search(r"^const VERSION='([\d.]+)';",open(os.path.join(ROOT,'js/app.js')).read(),re.M).group(1)
 with sync_playwright() as p:
     b=p.chromium.launch(**LAUNCH)
     ctx=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True,has_touch=True)
@@ -87,7 +97,7 @@ with sync_playwright() as p:
         publish(ROOT); pg.goto(URL); pg.wait_for_function("typeof start==='function'&&!!document.querySelector('#layer h1')")
         pg.evaluate("newPerson();OB.name='Shah';obCreate()"); pg.wait_for_function("S&&storeReady&&view==='ride'")
     else:
-        publish(old); pg.goto(URL); pg.wait_for_function("typeof VERSION==='string'&&!!document.querySelector('#layer h1')")
+        publish(old); pg.goto(URL); settled(pg,"typeof VERSION==='string'&&!!document.querySelector('#layer h1')")
         ok('the starting point is version 1.0.0',pg.evaluate('VERSION')=='1.0.0')
         pg.click('[data-act=obnext]'); pg.fill('#obname','Shah'); pg.click('[data-act=obnext]'); pg.click('[data-act=obnext]'); pg.click('[data-act=obdone]')
         pg.wait_for_function("S&&S.name==='Shah'")
@@ -105,8 +115,8 @@ with sync_playwright() as p:
         pg.wait_for_selector('.toast button',timeout=20000)
         ok('US-1.9 the app shows “A new version is ready”','A new version is ready' in pg.inner_text('#toasts'),pg.inner_text('#toasts'))
         shot(pg,'00-update-prompt-on-1.0.0')
-        pg.click('.toast button'); pg.wait_for_function("typeof VERSION==='string'&&VERSION==='2.0.0'&&typeof storeReady!=='undefined'&&storeReady&&S&&S.lib===2",timeout=20000)
-        ok('US-1.9 tapping Update loads version 2.0.0 with no reinstall and no new setup',pg.evaluate("VERSION+'|'+S.name+'|'+S.v")=='2.0.0|Shah|2')
+        pg.click('.toast button'); pg.wait_for_function("typeof VERSION==='string'&&VERSION==='"+VER+"'&&typeof storeReady!=='undefined'&&storeReady&&S&&S.lib===2",timeout=20000)
+        ok('US-1.9 tapping Update loads the new version with no reinstall and no new setup',pg.evaluate("VERSION+'|'+S.name+'|'+S.v")==VER+'|Shah|2')
         after=json.loads(pg.evaluate("localStorage.getItem('cq.p.'+S.id)"))
         kept=[k for k in before if k not in ('v','updated') and json.dumps(before[k],sort_keys=True)!=json.dumps(after.get(k),sort_keys=True)]
         # day history may gain today's record and badges may be added; nothing that existed may change
@@ -114,10 +124,10 @@ with sync_playwright() as p:
         ok('NFR-03 FR-1.28 every value stored by 1.0.0 is unchanged after the real update',kept==[] and after['id']==sid,kept)
         ok('FR-1.29 questions answered in 1.0.0 are in the Library',pg.evaluate("LIB.size")>=10 and pg.evaluate("Object.keys(S.seen).filter(k=>/^(tech|know|arch|people|sport|music|w|wr|c|cp)\\d+$/.test(k)).every(k=>LIB.has(k))"))
         ok('FR-1.30 a copy of the 1.0.0 data is kept on the phone',pg.evaluate("Store.get('bak',S.id).then(b=>!!b&&b.from==='1.0.0'&&b.state.v===1)"))
-        ok('FR-2.27 the What’s new tour appears after the update',not pg.evaluate("document.querySelector('#layer').hidden") and 'What’s new in version 2.0.0' in pg.inner_text('#layer'))
+        ok('FR-2.27 the What’s new tour appears after the update',not pg.evaluate("document.querySelector('#layer').hidden") and 'What’s new in version '+VER.rsplit('.',1)[0]+' ·' in pg.inner_text('#layer'))
         shot(pg,'01-whats-new-tour')
         pg.click('[data-act=tourskip]')
-        ok('the new offline copy replaced the old one',pg.evaluate("caches.keys()")==['commute-quest-v2.0.0'],pg.evaluate("caches.keys()"))
+        ok('the new offline copy replaced the old one',pg.evaluate("caches.keys()")==['commute-quest-v'+VER],pg.evaluate("caches.keys()"))
     pg.evaluate("S.days={};S.start=today();save();render()") if not old else None
     # ---------- 2. screens (for review) and layout ----------
     pg.evaluate("()=>{const d=today();delete S.days[d];S.len=20;save();HV='now';HD=null;render()}")
@@ -193,6 +203,13 @@ with sync_playwright() as p:
             if o['doc']>o['win'] or o['wide']: bad.append((v,o))
         go(pg,'ride'); shot(pg,'30-'+label.replace(' ','-'))
         ok(f'NFR-15 the layout suits a {label} ({w}x{h}): nothing is cut off sideways',not bad,bad)
+    # ---------- 5. a first visit ----------
+    c2=b.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True); p2=c2.new_page(); hook(p2,'first visit')
+    p2.goto(URL); p2.wait_for_function("!!document.querySelector('#layer h1')"); p2.evaluate("window.__same=1")
+    p2.click('[data-act=obnext]'); p2.fill('#obname','Sara')
+    p2.wait_for_function("!!navigator.serviceWorker.controller",timeout=30000); p2.wait_for_timeout(1200)
+    ok('a first visit is not reloaded when the offline copy is ready: what was typed in setup stays',p2.evaluate("window.__same===1&&document.querySelector('#obname').value==='Sara'"))
+    c2.close()
     ok('no JavaScript errors in any journey',not ERRS,ERRS[:4])
     b.close()
 bad=[n for n,c in RESULTS if not c]

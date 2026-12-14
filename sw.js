@@ -1,6 +1,6 @@
 /* Commute Quest offline support: keeps the whole app on the phone so it opens without internet (handy in tunnels).
    CACHE names the version. Raise it together with VERSION in js/app.js, and add every new file to FILES. */
-const CACHE='commute-quest-v2.0.0';
+const CACHE='commute-quest-v2.0.1';
 const ICONS=['ride','arcade','deck','library','progress','persian','poetry','music','people','sport','tech','architect','knowledge','quiz','memory','breathing','talk','estimate'];
 const FILES=['./','./index.html','./css/app.css','./vendor/qrcode.js','./js/config.js','./js/data.js','./js/app.js','./js/explain.js','./js/store.js','./js/voice.js','./js/core.js','./js/games.js','./js/quest.js','./js/views.js',
   './fonts/inter-latin.woff2','./fonts/space-grotesk-latin.woff2','./fonts/vazirmatn-arabic.woff2','./fonts/vazirmatn-latin.woff2','./manifest.webmanifest',
