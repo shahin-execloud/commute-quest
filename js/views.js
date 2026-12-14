@@ -282,7 +282,7 @@ function shareCard(){layer(`<div class="spread"><span></span><button class="roun
 const TOUR=[[['ride','progress','library'],'A new look, built for the Tube','One clear action on every screen, big enough for one thumb. New 3D icons, each with its name beside it. A small marker shows when you are offline and that everything still works.'],
  [['deck','quiz','breathing'],'Now, Today and Week','Now shows your next exercise and starts it with one tap. Today lists both rides, stage by stage. Week shows what you have done and what is planned. Tap or swipe to switch.'],
  [['quiz','tech','talk'],'A daily AI quest, explained and read aloud','New questions written by Claude, with today and tomorrow kept on your phone. Every question has a tip, a short explanation and a longer one. The Library keeps every question you have met. Nothing you had before was lost.']];
-function showTour(i){const c=TOUR[i];layer(`${brandRow}<p class="kicker">What’s new in version ${VERSION} · ${i+1} of ${TOUR.length}</p><div class="tourart">${c[0].map(n=>ico(n,96)).join('')}</div><h1>${esc(c[1])}</h1><p>${esc(c[2])}</p>
+function showTour(i){const c=TOUR[i];layer(`${brandRow}<p class="kicker">What’s new in version ${VERSION.split('.').slice(0,2).join('.')} · ${i+1} of ${TOUR.length}</p><div class="tourart">${c[0].map(n=>ico(n,96)).join('')}</div><h1>${esc(c[1])}</h1><p>${esc(c[2])}</p>
   <span class="grow"></span><div class="tourdots" aria-hidden="true">${TOUR.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</div>
   <button class="main" data-act="tournext" data-i="${i}">${i<TOUR.length-1?'Next':'Start riding'}${GL.arrow}</button>${i<TOUR.length-1?'<button class="btn ghost wide" data-act="tourskip">Skip</button>':''}`)}
 function endTour(){if(S){S.tour=DATA;save()}hideLayer();render()}
@@ -342,7 +342,8 @@ function updateBanner(sw){if($('#updbar'))return;const t=document.createElement(
 function registerSW(){if(!('serviceWorker' in navigator)||location.protocol==='file:')return;
   navigator.serviceWorker.register('sw.js').then(reg=>{SWREG=reg;if(reg.waiting&&navigator.serviceWorker.controller)updateBanner(reg.waiting);
     reg.addEventListener('updatefound',()=>{const nw=reg.installing;if(!nw)return;nw.addEventListener('statechange',()=>{if(nw.state==='installed'&&navigator.serviceWorker.controller)updateBanner(nw)})})}).catch(()=>{});
-  let reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloading)return;reloading=true;location.reload()})}
+  /* Reload only for an update. On a first visit the page gains its offline copy without a reload, so nobody loses what they were typing in setup. */
+  let had=!!navigator.serviceWorker.controller,reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had){had=true;return}if(reloading)return;reloading=true;location.reload()})}
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;if(OB&&OB.step===0)renderOB();else if(S&&view==='me')render()});
 window.addEventListener('appinstalled',()=>{deferredPrompt=null;toast('Installed. Open it from your Home Screen.');if(OB)renderOB();else if(S)render()});
 /* Back at the front or back online: look for a new version and fetch any missing quest (FR-1.05). */

@@ -4,10 +4,19 @@ Every released version has a tag on GitHub (for example `v2.0.0`), created autom
 
 | Version | Released | Tag | Built on branch | Stored data format |
 | --- | --- | --- | --- | --- |
+| 2.0.1 | 2026-12-14 | `v2.0.1` | `fix/first-visit-reload` | 2 |
 | 2.0.0 | 2026-12-14 | `v2.0.0` | `feature/daily-quest-and-programme-views` | 2 |
 | 1.0.0 | 2026-12-13 | `v1.0.0` | `main` | 1 |
 
 Version numbers: the first number changes for a big change, the second for a new feature, the third for a bug fix. An upgrade never changes or removes what a person's phone has stored; it only adds new settings.
+
+## 2.0.1 · 2026-12-14 · No reload during a first visit
+
+### Fixed
+- On a first visit the page reloaded itself once, a few seconds in, when its offline copy was ready. A new person could lose the name they had just typed in setup. The page now reloads only when an update is accepted.
+
+### For maintainers
+- The browser journeys wait for version 1.0.0's own first reload before the update journey starts, which had made one run on GitHub fail. A new check covers the first visit. The checks read the version number from `js/app.js`, so a new version needs no edits to them.
 
 ## 2.0.0 · 2026-12-14 · Daily AI quest, programme views and a new look
 
@@ -31,7 +40,7 @@ This version delivers both releases of the requirements document in one update: 
 - New versions download as one complete set, and the page is served from that same set, so a phone never runs a mix of old and new files.
 - The app looks for a new version, and for missing quests, each time it is opened or brought back to the front.
 - Backups now hold voice settings, answer history and answered AI questions, and can be saved as a file.
-- Automated checks run on GitHub on every change: 100 checks named after the requirement they prove, and 35 browser checks in Chrome, including a real update from 1.0.0.
+- Automated checks run on GitHub on every change: 100 checks named after the requirement they prove, and 35 browser checks in Chrome (36 from 2.0.1), including a real update from 1.0.0.
 
 ### Kept
 - Everything stored by 1.0.0 is unchanged after the update: names, PINs, topics, XP, levels, streaks, freezes, badges, bests, decks and day history. Storage names are the same.
