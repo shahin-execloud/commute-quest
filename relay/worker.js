@@ -5,7 +5,8 @@
 //   PASSCODE           (secret)   a family passcode people type in the app (recommended)
 //   ALLOWED_ORIGIN     (text)     e.g. https://shahin-execloud.github.io  (comma-separate several)
 //   MODEL              (text)     optional, default claude-haiku-5-5 (fast and cheap)
-const MAX_PROMPT = 8000, MAX_TOKENS = 1000;
+// Version 2.0 of the app asks for daily quests three questions at a time, each with a longer explanation.
+const MAX_PROMPT = 16000, MAX_TOKENS = 2000;
 
 export default {
   async fetch(request, env) {

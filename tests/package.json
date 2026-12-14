@@ -1,0 +1,14 @@
+{
+  "name": "commute-quest-tests",
+  "version": "1.0.0",
+  "description": "Automated checks for Commute Quest",
+  "scripts": {
+    "test": "node run.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.0.0"
+  },
+  "private": true
+}

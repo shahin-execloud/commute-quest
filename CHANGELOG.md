@@ -1,0 +1,59 @@
+# Commute Quest: version history
+
+Every released version has a tag on GitHub (for example `v2.0.0`), created automatically when the version number on `main` changes. To see the app's code as it was in any version, open that tag under [Releases](https://github.com/shahin-execloud/commute-quest/releases).
+
+| Version | Released | Tag | Built on branch | Stored data format |
+| --- | --- | --- | --- | --- |
+| 2.0.0 | 2026-12-14 | `v2.0.0` | `feature/daily-quest-and-programme-views` | 2 |
+| 1.0.0 | 2026-12-13 | `v1.0.0` | `main` | 1 |
+
+Version numbers: the first number changes for a big change, the second for a new feature, the third for a bug fix. An upgrade never changes or removes what a person's phone has stored; it only adds new settings.
+
+## 2.0.0 · 2026-12-14 · Daily AI quest, programme views and a new look
+
+**Open the app:** https://shahin-execloud.github.io/commute-quest/
+
+This version delivers both releases of the requirements document in one update: Release 1 (US-1.1 to US-1.9) and Release 2 (US-2.1 to US-2.8).
+
+### New
+- **Now, Today and Week.** Now shows the next exercise with its topic, type, minutes and XP, and one Start button. Today lists both rides stage by stage. Week shows Monday to Sunday, done and planned. Tap the switch or swipe sideways; a day opened from Week goes back to Week at the same place.
+- **A daily AI quest.** Twelve new questions a day, written by Claude for each person's topics and level. Today's and tomorrow's quests are kept on the phone, so they play with no signal. In copy-and-paste mode one request and one paste deliver both days; with the relay they download by themselves.
+- **Tips and explanations.** A tip before answering (it halves the XP), a short explanation after every answer, and a longer one behind Tell me more: for AI questions and for all 117 built-in questions, 78 Persian words and 18 couplets.
+- **Library.** Every question met, with search and filters for topic, date, right, wrong and saved, the last answer, past attempts, Try again and Add to deck.
+- **Voice.** Read aloud with voices installed on the phone: one for English, one for Persian, three speeds, a choice of what is read, and auto-read. Where a language has no voice, its speaker buttons are hidden and Voice says why.
+- **Extra packs.** Six new questions on a chosen topic, stored on the phone and playable later offline.
+- **A new look.** One shared set of colours, sizes and components; one main action per screen as a large button; five labelled navigation items; an offline marker; "needs signal" labels; and a set of 18 3D icons that replaces every emoji.
+- **Celebrations** under two seconds for a finished ride, a new level and an extended streak. A tap skips them, and Reduce Motion turns them off.
+- **Share card.** A full-screen card with the QR code, two taps from home: Me, then Share the app.
+- **Report a mistake.** A flagged question leaves that person's rides and deck.
+
+### Improved
+- New versions download as one complete set, and the page is served from that same set, so a phone never runs a mix of old and new files.
+- The app looks for a new version, and for missing quests, each time it is opened or brought back to the front.
+- Backups now hold voice settings, answer history and answered AI questions, and can be saved as a file.
+- Automated checks run on GitHub on every change: 100 checks named after the requirement they prove, and 35 browser checks in Chrome, including a real update from 1.0.0.
+
+### Kept
+- Everything stored by 1.0.0 is unchanged after the update: names, PINs, topics, XP, levels, streaks, freezes, badges, bests, decks and day history. Storage names are the same.
+- Questions answered in 1.0.0 appear in the Library. Dates and results of each attempt are recorded from 2.0.0.
+- An untouched copy of each person's 1.0.0 data is kept on the phone for 30 days and can be restored from Me.
+- Backup codes made in 1.0.0 still restore.
+- A What's new tour of three cards appears once per person and can be skipped.
+
+### For hosts
+- The optional relay (`relay/worker.js`) now allows longer requests and answers. If you had set it up, deploy the new file.
+
+### Not in this version
+- FR-2.10, replaying a finished stage from Today without earning its XP twice, and FR-2.25, a redrawn Home Screen icon, were marked "Could" and are left for a later version. A light colour scheme (Q8) is also left out.
+
+## 1.0.0 · 2026-12-13 · First public release
+
+### New
+- Two rides a day, built from quizzes, Persian vocabulary and proverbs, classical couplets, memory games, estimation puzzles, talking points and slow breathing.
+- XP in 11 skills, levels and ranks, streaks with freezes, three daily quests and 18 badges.
+- A spaced-repetition deck for misses, new words and saved talking points.
+- Several people on one phone, each with their own topics and an optional PIN; backup codes.
+- Private and offline: no sign-up, no tracking, and it works without internet after the first visit.
+- Fresh packs, Headline → card and Ask Claude through the Claude app, or through an optional relay.
+
+Code of this release: commit `6a1ebee`.

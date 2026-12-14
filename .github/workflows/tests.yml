@@ -1,0 +1,34 @@
+name: Tests
+# Runs the automated checks on every push and pull request, so a broken change is seen before it is merged into main.
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the test tools
+        run: npm ci
+        working-directory: tests
+      - name: Run all checks
+        run: npm test
+        working-directory: tests
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the update journey needs the files of version 1.0.0 from the history
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the browser test tools
+        run: pip install playwright
+      - name: Run the browser journeys in Chrome
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: python3 tests/suite.py
