@@ -14,7 +14,7 @@
 
 Or scan the QR code above with your phone camera.
 
-<img src="docs/screens.jpg" alt="The Now view with the next exercise, the full programme for today, the week, and a question with its tip">
+<img src="docs/screens.jpg" alt="The Now view with the next exercise and the daily goal ring, a question with its level and combo meter, a right answer, and the level of each topic">
 
 ## Start in one minute
 
@@ -30,7 +30,9 @@ Or scan the QR code above with your phone camera.
 
 - **Now, Today, Week.** *Now* shows your next exercise and starts it with one tap. *Today* lists both rides stage by stage, with minutes and what is done. *Week* shows Monday to Sunday: what you did and what is planned. Tap the switch or swipe sideways.
 - **Two rides a day.** *To work* is for learning: cards due today, Persian, a quick quiz, architecture practice, a talking point and estimation puzzles. *Home* is for recall and unwinding: questions on what you learnt that morning, a memory challenge, a couplet duel, then two minutes of slow breathing. Choose 10, 20 or 30 minutes.
-- **A daily AI quest.** Each day Claude writes 12 new questions for your topics and level. The app keeps today's and tomorrow's quests on your phone, so they play in a tunnel. Without a quest, rides use built-in questions and say so.
+- **New questions every week.** Whenever the app has signal it looks for new question packs on its own site and keeps them on your phone. A question you have answered is not asked again. Each day's quest of 12 is built from the packs for today and tomorrow, so it plays in a tunnel. (The earlier daily AI quest, written by Claude through the relay or by copy and paste, still works when packs run out.)
+- **Levels.** Every question has a level from Warm-up to Master, and so does each of your topics. Right answers without a tip raise the level, and harder questions earn more XP.
+- **Dig deeper.** With an access code from the host, one tap gives tips and further reading from Claude on any question. Everyone gets a further-reading link on new questions.
 - **Tips and explanations.** Every question has a *tip* before you answer (it halves the XP), a short explanation after every answer, and a longer one behind *Tell me more*. All of it is stored on the phone.
 - **Library.** Every question you have met, with your last answer. Search by word, or filter by topic, date, right, wrong and saved. Open one to read it, try it again or add it to your deck.
 - **Voice.** Questions, answers and explanations read aloud in a voice you choose from those on your phone: one for English, one for Persian, at three speeds. It works offline, and nothing is sent to a speech service.

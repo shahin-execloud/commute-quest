@@ -1,0 +1,533 @@
+# Commute Quest question pack: general knowledge and people
+# date: 2026-12-15
+
+@ know 1 g=sunlight
+Q About how long does light from the Sun take to reach Earth?
+A About 8 minutes
+O About 8 seconds | About 8 hours | It arrives instantly
+T If the Sun went out, we would not know for several minutes.
+X Sunlight takes roughly 8 minutes and 20 seconds to cross the 150 million kilometres to Earth.
+M Light travels at about 300,000 kilometres a second, so the delay depends only on distance. From the Moon, light takes just over a second. From the next nearest star, Proxima Centauri, it takes more than four years, which is why astronomers measure such distances in light-years.
+R Speed of light ; Astronomical unit
+
+@ know 1 g=gold
+Q What is the chemical symbol for gold?
+A Au
+O Go | Gd | Ag
+T It comes from the metal's Latin name, aurum.
+X Gold is Au, from the Latin aurum. Ag is silver, from argentum.
+M Several elements known since antiquity keep symbols from their Latin names: Fe for iron (ferrum), Pb for lead (plumbum), Na for sodium (natrium). The system of one- and two-letter symbols was proposed by the Swedish chemist Berzelius in 1813 and is used worldwide.
+R Gold ; Chemical symbol
+
+@ know 1 g=mercury
+Q Which metal is liquid at room temperature?
+A Mercury
+O Lead | Tin | Zinc
+T It was once used in thermometers.
+X Mercury melts at about minus 39 degrees Celsius, so it is liquid in everyday conditions.
+M Its old name is quicksilver, and its symbol Hg comes from the Greek-derived hydrargyrum, "water-silver". Because its vapour is poisonous, it has been removed from most thermometers and many industrial uses. Gallium and caesium melt just above room temperature and will liquefy in a warm hand.
+R Mercury (element)
+
+@ know 1 g=sun
+Q Which element makes up most of the Sun?
+A Hydrogen
+O Oxygen | Carbon | Iron
+T It is the lightest element and the most common in the universe.
+X The Sun is roughly three quarters hydrogen by mass; nearly all the rest is helium.
+M In the Sun's core, hydrogen nuclei fuse into helium and release the energy that makes it shine. About four million tonnes of matter are turned into energy every second. Helium was first detected in the Sun's spectrum in 1868, before it was found on Earth, and is named after the Greek for sun.
+R Sun ; Stellar nucleosynthesis
+
+@ know 1 g=leap
+Q Why does the calendar need leap years?
+A Earth takes about a quarter of a day more than 365 days to orbit the Sun
+O The Moon's orbit is slowly shrinking | Earth's axis flips every four years | Days are getting shorter
+T Four of the leftover pieces add up to one whole day.
+X A year is about 365.2422 days, so an extra day is added most fourth years to keep the calendar in step.
+M The Julian calendar added a day every four years, which is slightly too much. The Gregorian reform of 1582 drops three leap days every 400 years: century years must divide by 400. The Iranian solar calendar instead ties the new year to the real moment of the spring equinox.
+R Leap year ; Gregorian calendar
+
+@ know 2 g=persepolis
+Q Which Achaemenid king founded Persepolis, around 518 BC?
+A Darius I
+O Cyrus the Great | Xerxes I | Artaxerxes II
+T He also had the Behistun inscription carved.
+X Darius the Great began Persepolis as a ceremonial capital; his son Xerxes and later kings added to it.
+M The reliefs on the Apadana staircase show delegations from across the empire bringing gifts, each in its own dress. Alexander's army burned the palaces in 330 BC. The ruins, called Takht-e Jamshid in Persian, lie near Shiraz and have been a World Heritage site since 1979.
+R Persepolis ; Darius the Great
+
+@ know 2 g=ph
+Q What does the pH scale measure?
+A How acidic or alkaline a solution is
+O How hot a liquid is | How salty the sea is | How hard a mineral is
+T Lemon juice is about 2 on it, and pure water is 7.
+X pH measures acidity: below 7 is acidic, 7 is neutral, above 7 is alkaline.
+M The number reflects the concentration of hydrogen ions on a logarithmic scale, so each step is a tenfold change. Vinegar at pH 3 is ten times more acidic than tomato juice at pH 4. The scale was introduced in 1909 by the Danish chemist Søren Sørensen at the Carlsberg brewery's laboratory.
+R PH
+
+@ know 2 g=avicenna
+Q Which Persian polymath wrote the Canon of Medicine, a standard textbook in Europe for centuries?
+A Ibn Sina (Avicenna)
+O Al-Biruni | Omar Khayyam | Al-Farabi
+T He was born near Bukhara around 980 and is buried in Hamadan.
+X Ibn Sina completed the Canon in 1025. It organised the medical knowledge of his time in five books.
+M Translated into Latin in the twelfth century, the Canon was taught in European universities into the 1600s. Ibn Sina also wrote the Book of Healing, a vast work of philosophy and science. He is said to have mastered medicine by eighteen, and he served several rulers as physician and minister.
+R Avicenna ; The Canon of Medicine
+
+@ know 2 g=qanat
+Q What is a qanat?
+A A gently sloping tunnel that brings groundwater to the surface by gravity
+O A tower that catches wind to cool a house | A domed pit for storing ice | A fortified roadside inn
+T It needs no pump, and its line can be seen from the air as a row of shaft openings.
+X A qanat taps water at the foot of a hill and leads it underground, sometimes for many kilometres, to fields and towns.
+M The technique was developed in ancient Iran and spread from China to Spain. Because the water runs underground, little is lost to evaporation. The qanat of Gonabad is thought to be about 2,500 years old and still flows. The Persian qanat was added to the World Heritage list in 2016.
+R Qanat
+
+@ know 2 g=badgir
+Q Which Iranian city is best known for its «بادگیر», the windcatcher towers that cool its houses?
+A Yazd
+O Tabriz | Rasht | Mashhad
+T It stands between two deserts in the centre of the country.
+X Yazd is called the city of windcatchers. The towers catch the breeze and draw warm air out of the rooms below.
+M A windcatcher works with no moving parts. Wind entering the tower is led down, often over a pool or a qanat stream, which cools it by evaporation. The tower of the Dowlatabad garden in Yazd, about 33 metres high, is the tallest. The old city has been a World Heritage site since 2017.
+R Windcatcher ; Yazd
+
+@ know 2 g=occam
+Q What does Occam's razor recommend?
+A Prefer the explanation that needs the fewest assumptions
+O Always choose the newest theory | Trust the majority opinion | Reject anything that cannot be measured
+T The "razor" shaves away what is unnecessary.
+X Occam's razor says that, among explanations that fit the facts, the simplest is the best starting point.
+M It is named after William of Ockham, a fourteenth-century English friar. It is a rule of thumb, not a law: the simpler explanation is not always true, only the one to test first. Doctors learn a version of it: when you hear hoofbeats, think of horses, not zebras.
+R Occam's razor
+
+@ know 2 g=gutenberg
+Q What was the first major book printed in Europe with movable metal type, around 1455?
+A The Gutenberg Bible
+O The Canterbury Tales | Dante's Divine Comedy | The Magna Carta
+T It is named after the printer of Mainz.
+X Johannes Gutenberg printed a Latin Bible in Mainz, about 180 copies, of which 49 survive at least in part.
+M Movable type had been used earlier in China and Korea, but Gutenberg combined cast metal letters, an oil-based ink and a press adapted from wine-making. Within fifty years presses had spread across Europe and printed millions of books, which transformed religion, science and education.
+R Gutenberg Bible ; Printing press
+
+@ know 2 g=indoeuropean
+Q To which language family does Persian belong?
+A Indo-European
+O Semitic | Turkic | Dravidian
+T That makes it a distant cousin of English, not of Arabic.
+X Persian is an Indo-European language, in the Iranian branch, despite being written in the Arabic script.
+M The family link shows in basic words: «مادر» and mother, «پدر» and father, «برادر» and brother, «دختر» and daughter, «نام» and name. Arabic, a Semitic language, has given Persian a large vocabulary and its alphabet, but the grammar of the two is entirely different.
+R Persian language ; Indo-European languages
+
+@ know 2 g=pasargadae
+Q Where is the tomb of Cyrus the Great?
+A Pasargadae
+O Persepolis | Susa | Ecbatana
+T It was his own capital, in today's Fars province.
+X Cyrus's tomb, a simple stone chamber on a stepped base, stands at Pasargadae.
+M Pasargadae was the first capital of the Achaemenid Empire, laid out by Cyrus in the sixth century BC with palaces and one of the earliest formal gardens divided into four parts. Ancient writers report that Alexander visited the tomb and ordered it restored after it had been robbed.
+R Pasargadae ; Tomb of Cyrus
+
+@ know 3 g=franklin
+Q Whose X-ray image, known as Photo 51, was crucial evidence for the double helix of DNA?
+A Rosalind Franklin
+O Marie Curie | Dorothy Hodgkin | Barbara McClintock
+T She worked at King's College London and died four years before the Nobel Prize was awarded.
+X Rosalind Franklin's laboratory produced Photo 51 in 1952, showing the X pattern typical of a helix.
+M The image was shown to James Watson without her knowledge and helped him and Francis Crick build their model in 1953. Franklin died of cancer in 1958, aged 37. The Nobel Prize of 1962 went to Watson, Crick and Maurice Wilkins; the prize is not awarded after death.
+R Rosalind Franklin ; Photo 51
+
+@ know 3 g=royalroad
+Q The Achaemenid Royal Road ran about 2,700 kilometres from Sardis, in today's Turkey, to which city?
+A Susa
+O Babylon | Athens | Samarkand
+T It was one of the empire's capitals, in today's Khuzestan.
+X The Royal Road linked Sardis with Susa. Relay riders could cover it in about a week.
+M Herodotus describes its posting stations, each with fresh horses, and praises the couriers whom neither snow, rain, heat nor night kept from their rounds. Ordinary travellers took about three months. The road let the king's orders reach the edge of the empire faster than anything else of its time.
+R Royal Road
+
+@ know 3 g=taqkasra
+Q Taq Kasra, the great brick arch near Baghdad, belonged to the palace of which empire?
+A The Sasanian Empire
+O The Roman Empire | The Abbasid Caliphate | The Ottoman Empire
+T Its capital was Ctesiphon.
+X Taq Kasra is the remains of the Sasanian royal palace at Ctesiphon.
+M The vault is about 37 metres high and 26 metres wide, the largest single-span arch of unreinforced brick in the world. Ctesiphon was the capital of the Parthians and then the Sasanians until the Arab conquest in 637. The poet Khaqani wrote a famous ode on visiting the ruins.
+R Taq Kasra ; Ctesiphon
+
+@ know 3 g=dunbar
+Q Dunbar's number suggests that a person can keep up stable social relationships with about how many people?
+A 150
+O 15 | 500 | 1,500
+T It is roughly the size of a traditional village.
+X The anthropologist Robin Dunbar proposed a limit of about 150 meaningful relationships.
+M Dunbar derived the figure in the 1990s from the link between brain size and group size in primates. He found similar numbers in village sizes, army companies and Christmas card lists. Inside it are smaller circles: about five intimate friends and about fifteen close ones. The exact figure is debated.
+R Dunbar's number
+
+@ know 3 g=maillard
+Q What is the Maillard reaction?
+A The browning that happens when proteins and sugars are heated together
+O The rising of bread dough with yeast | The souring of milk | The setting of jam
+T It is why toast, seared meat and roasted coffee taste as they do.
+X The Maillard reaction between amino acids and sugars creates the colour and flavour of browned food.
+M It gets going at around 140 degrees Celsius, which is why boiled food does not brown: water holds the temperature at 100. The reaction is named after the French chemist Louis Camille Maillard, who described it in 1912. Caramelisation is different; it involves sugar alone.
+R Maillard reaction
+
+@ know 3 g=sunkcost
+Q What is the sunk cost fallacy?
+A Continuing with something because of what has already been spent on it
+O Believing prices always rise | Buying the cheapest option every time | Refusing to spend on repairs
+T Finishing a bad film because you paid for the ticket is an example.
+X Money or time already spent cannot be recovered, so it should not decide what you do next.
+M The rational question is only whether the future benefit is worth the future cost. People keep failing projects alive because stopping feels like admitting a loss. It is sometimes called the Concorde fallacy, after the aircraft that Britain and France kept funding long after it was clear it would not pay.
+R Sunk cost
+
+@ know 3 g=entropy
+Q What does the second law of thermodynamics say about an isolated system?
+A Its entropy never decreases
+O Its energy slowly disappears | Its temperature always rises | Its pressure stays constant
+T It is why a hot drink cools and never warms itself again.
+X In an isolated system, entropy, a measure of disorder, stays the same or increases.
+M The law gives time a direction: heat flows from hot to cold, and broken cups do not reassemble. It also sets the limit on how efficient any engine can be. Order can increase locally, as in a freezer or a living cell, only by exporting more disorder to the surroundings.
+R Second law of thermodynamics ; Entropy
+
+@ know 3 g=crispr
+Q The gene-editing tool CRISPR was adapted from what?
+A A defence that bacteria use against viruses
+O A protein found in jellyfish | An enzyme from yeast | The venom of a sea snail
+T Bacteria keep a record of past infections in their own DNA.
+X CRISPR comes from a bacterial immune system that stores snippets of viral DNA and cuts matching invaders.
+M In 2012 Emmanuelle Charpentier and Jennifer Doudna showed that the Cas9 enzyme could be programmed with a short guide RNA to cut any chosen DNA sequence. They shared the Nobel Prize in Chemistry in 2020. The first CRISPR-based treatment, for sickle cell disease, was approved in 2023.
+R CRISPR gene editing ; CRISPR
+
+@ know 4 g=biruni
+Q In the eleventh century, Al-Biruni used the height of a mountain and the dip of the horizon to estimate what?
+A The radius of the Earth
+O The distance to the Moon | The depth of the sea | The speed of sound
+T His figure was within about one per cent of the modern value.
+X Al-Biruni measured the angle to the horizon from a mountain top and calculated the Earth's radius with trigonometry.
+M He made the measurement at the fort of Nandana in today's Pakistan. Earlier methods needed two people far apart; his needed one observer and one mountain. Born in Khwarazm in 973, he also wrote a major study of India and discussed whether the Earth turns on its axis.
+R Al-Biruni
+
+@ know 4 g=behistun
+Q The Behistun inscription near Kermanshah was the key to deciphering which writing system?
+A Cuneiform
+O Egyptian hieroglyphs | Linear B | The Indus script
+T It records the same text in Old Persian, Elamite and Babylonian.
+X Behistun gives one text in three cuneiform languages, which let scholars work from Old Persian to the others.
+M Darius I had it carved about 100 metres up a cliff around 520 BC to record his victory over rivals for the throne. In the 1830s and 1840s the British officer Henry Rawlinson copied it at great risk. It did for cuneiform what the Rosetta Stone did for hieroglyphs.
+R Behistun Inscription
+
+@ know 4 g=westphalia
+Q Which settlement of 1648 ended the Thirty Years' War and is often cited as the origin of the modern state system?
+A The Peace of Westphalia
+O The Treaty of Versailles | The Congress of Vienna | The Treaty of Utrecht
+T It was signed in the German towns of Münster and Osnabrück.
+X The Peace of Westphalia ended the Thirty Years' War in 1648.
+M The war had killed millions in central Europe. The treaties recognised the right of each ruler to decide affairs within their territory without outside interference. Political scientists use "Westphalian sovereignty" as shorthand for a world of independent states, although historians note that the treaties themselves say less than the legend.
+R Peace of Westphalia
+
+@ know 4 g=bayes
+Q What does Bayes' theorem tell you how to do?
+A Update the probability of a hypothesis when new evidence arrives
+O Find the average of a large sample | Prove that two events are unrelated | Calculate compound interest
+T It explains why a positive test for a rare disease is often a false alarm.
+X Bayes' theorem combines what you believed before with how well the evidence fits, to give an updated probability.
+M If a disease affects 1 person in 1,000 and a test is 99 per cent accurate, most positive results still come from healthy people, because there are so many more of them. The theorem is named after Thomas Bayes, an English minister whose essay was published in 1763, after his death.
+R Bayes' theorem
+
+@ know 4 g=carbon14
+Q The half-life of carbon-14, used to date ancient organic remains, is about how long?
+A 5,700 years
+O 570 years | 57,000 years | 5.7 million years
+T The method works back to roughly 50,000 years.
+X Carbon-14 decays by half about every 5,730 years, so the fraction left shows when an organism died.
+M Living things take in carbon-14 from the air; at death the intake stops and the clock starts. After about ten half-lives too little remains to measure. Willard Libby developed the method in the late 1940s and won the Nobel Prize in Chemistry in 1960.
+R Radiocarbon dating
+
+@ know 4 g=antikythera
+Q What was the Antikythera mechanism, recovered from a shipwreck in 1901?
+A An ancient Greek geared device that modelled the movements of the heavens
+O A Roman water clock | A Phoenician navigation compass | A Byzantine lock
+T It has been called the first analogue computer.
+X The Antikythera mechanism used dozens of bronze gears to predict positions of the Sun and Moon and the dates of eclipses.
+M It was built in the second or first century BC. Nothing of similar complexity is known for more than a thousand years afterwards. X-ray scans since 2005 have revealed inscriptions that work like an instruction manual, and a dial tracking the four-year cycle of the Olympic Games.
+R Antikythera mechanism
+
+@ know 5 g=godel
+Q What do Gödel's incompleteness theorems of 1931 show?
+A Any consistent system able to do arithmetic contains true statements it cannot prove
+O Every mathematical statement can eventually be proved | Arithmetic contains a hidden contradiction | Infinity does not exist
+T The proof builds a sentence that says, in effect, "I cannot be proved".
+X Gödel proved that no consistent set of axioms rich enough for arithmetic can prove every truth about numbers.
+M The result ended the hope, championed by David Hilbert, of a complete and provably consistent foundation for mathematics. The second theorem adds that such a system cannot prove its own consistency. Turing's work on the halting problem five years later is closely related.
+R Gödel's incompleteness theorems
+
+@ know 5 g=pnp
+Q What does the P versus NP problem ask?
+A Whether every problem whose answer can be checked quickly can also be solved quickly
+O Whether prime numbers ever run out | Whether quantum computers can exist | Whether any program can be compressed
+T A solved sudoku is easy to check, but finding the solution seems harder.
+X P versus NP asks whether quick checking implies quick solving. Most experts think not, but nobody has proved it.
+M If P equalled NP, problems such as scheduling, protein design and breaking many codes would become easy. It is one of the seven Millennium Prize Problems, each carrying a prize of a million dollars. Stephen Cook formulated it in 1971.
+R P versus NP problem
+
+@ know 5 g=burntcity
+Q Shahr-e Sukhteh, the "Burnt City" in south-east Iran, yielded which remarkable find, about 4,800 years old?
+A An artificial eye
+O A bronze telescope | An iron sword | A glass mirror
+T It was found in the grave of a tall woman, and fine wires once held it in place.
+X Archaeologists found a prosthetic eye made of a tar-like paste, engraved with an iris and gold lines like rays.
+M The Bronze Age city in Sistan also produced a pottery goblet whose five pictures of a leaping goat form a sequence when the cup is turned, and a skull showing signs of surgery. The site was abandoned around 1800 BC and has been on the World Heritage list since 2014.
+R Shahr-e Sukhteh
+
+@ people 1 g=curie
+Q Who was the first person to win Nobel Prizes in two different sciences?
+A Marie Curie
+O Albert Einstein | Linus Pauling | Niels Bohr
+T The prizes were for physics in 1903 and chemistry in 1911.
+X Marie Curie won for physics, for work on radioactivity, and for chemistry, for discovering polonium and radium.
+M Born Maria Skłodowska in Warsaw, she moved to Paris to study because women could not attend university in Russian-ruled Poland. She named polonium after her homeland. Her notebooks are still radioactive and are kept in lead-lined boxes. Her daughter Irène also won a Nobel Prize.
+R Marie Curie
+
+@ people 1 g=gagarin
+Q Who was the first human to travel into space, in April 1961?
+A Yuri Gagarin
+O Neil Armstrong | John Glenn | Alan Shepard
+T He was a Soviet air force pilot, and his flight lasted under two hours.
+X Yuri Gagarin orbited the Earth once in Vostok 1 on 12 April 1961.
+M The flight took 108 minutes. Gagarin ejected and landed by parachute separately from his capsule, a detail kept quiet at the time. He was 27. The date is still celebrated in Russia as Cosmonautics Day. He died in 1968 when a training jet crashed.
+R Yuri Gagarin ; Vostok 1
+
+@ people 1 g=michelangelo
+Q Who painted the ceiling of the Sistine Chapel?
+A Michelangelo
+O Leonardo da Vinci | Raphael | Botticelli
+T He thought of himself as a sculptor and took the job reluctantly.
+X Michelangelo painted the ceiling between 1508 and 1512 for Pope Julius II.
+M He worked standing on a scaffold of his own design, not lying on his back as legend says. The ceiling holds more than 300 figures, including the Creation of Adam. He returned in the 1530s to paint the Last Judgment on the altar wall.
+R Sistine Chapel ceiling
+
+@ people 1 g=mandela
+Q How many years did Nelson Mandela spend in prison before his release in 1990?
+A 27
+O 7 | 17 | 37
+T He was jailed in the early 1960s.
+X Mandela was imprisoned for 27 years, 18 of them on Robben Island.
+M He was sentenced to life in 1964 for sabotage against the apartheid state. Released in February 1990, he negotiated the end of white minority rule, shared the Nobel Peace Prize in 1993 and became South Africa's first democratically elected president in 1994.
+R Nelson Mandela
+
+@ people 2 g=kiarostami
+Q Abbas Kiarostami won the Palme d'Or at Cannes in 1997 for which film?
+A Taste of Cherry
+O A Separation | Children of Heaven | The Salesman
+T The Persian title is «طعم گیلاس».
+X Kiarostami's Taste of Cherry shared the 1997 Palme d'Or, the first for an Iranian film.
+M The film follows a man driving through the hills outside Tehran looking for someone to help him. Much of it is conversation in a car, a setting Kiarostami used often. A Separation and The Salesman are by Asghar Farhadi, and Children of Heaven is by Majid Majidi.
+R Taste of Cherry ; Abbas Kiarostami
+
+@ people 2 g=johnson
+Q Katherine Johnson is remembered for doing what at NASA?
+A Calculating the flight paths of early crewed space missions by hand
+O Designing the space suit | Commanding the first Space Shuttle | Building the Hubble telescope's mirror
+T John Glenn asked for her to check the computer's numbers before his 1962 flight.
+X Johnson was a mathematician whose orbital calculations supported the Mercury and Apollo programmes.
+M She was one of the African American women "computers" at NASA's Langley centre, whose story was told in the book and film Hidden Figures. She received the Presidential Medal of Freedom in 2015 and died in 2020 at the age of 101.
+R Katherine Johnson
+
+@ people 2 g=tesla
+Q Nikola Tesla is best known for developing which technology?
+A Alternating current motors and power systems
+O The light bulb | The telephone | The steam turbine
+T His rival Edison backed the other kind of current.
+X Tesla's induction motor and polyphase system made alternating current practical for long-distance power.
+M Born in 1856 in what is now Croatia, he sold his patents to George Westinghouse, whose company won the contract to harness Niagara Falls in the 1890s. Alternating current can be stepped up to high voltage for transmission, which direct current at the time could not. The unit of magnetic flux density is named after him.
+R Nikola Tesla ; War of the currents
+
+@ people 2 g=goodall
+Q What did Jane Goodall observe chimpanzees doing in 1960 that changed ideas about humans and animals?
+A Making and using tools
+O Speaking simple words | Painting pictures | Burying their dead
+T They stripped leaves from twigs to fish for termites.
+X Goodall saw chimpanzees at Gombe, in Tanzania, shape twigs and use them to extract termites.
+M Until then, tool-making was thought to define humans. Her mentor Louis Leakey replied that we must now redefine tool, redefine man, or accept chimpanzees as human. Goodall began with no degree, later took a doctorate at Cambridge, and studied the Gombe chimpanzees for more than sixty years.
+R Jane Goodall
+
+@ people 2 g=gandhi
+Q In 1930 Mahatma Gandhi led a march of about 390 kilometres to the sea in protest against a British tax on what?
+A Salt
+O Tea | Cotton | Rice
+T At the shore, he picked up a handful of it.
+X The Salt March to Dandi challenged the British monopoly on making and selling salt.
+M Gandhi set out with 78 followers and arrived 24 days later with thousands. Making salt from seawater was a simple illegal act that anyone could copy, and more than 60,000 people were arrested in the campaign. It became a model of non-violent civil disobedience.
+R Salt March
+
+@ people 2 g=mosaddegh
+Q Mohammad Mosaddegh, prime minister of Iran from 1951, is chiefly remembered for which act?
+A Nationalising the oil industry
+O Founding the University of Tehran | Building the Trans-Iranian Railway | Introducing the solar calendar
+T The industry had been run by a British company.
+X Mosaddegh led the nationalisation of Iranian oil in 1951, taking control from the Anglo-Iranian Oil Company.
+M The law passed in March 1951, and 29 Esfand is still marked as a holiday. Time magazine named him Man of the Year for 1951. He was removed in the coup of August 1953 and spent the rest of his life under house arrest in Ahmadabad, where he died in 1967.
+R Mohammad Mosaddegh
+
+@ people 2 g=darwin
+Q On which ship did Charles Darwin make the voyage that shaped his theory of evolution?
+A HMS Beagle
+O HMS Endeavour | HMS Victory | HMS Bounty
+T The ship shares its name with a breed of dog.
+X Darwin sailed on HMS Beagle from 1831 to 1836 as the expedition's naturalist.
+M The voyage was planned for two years and lasted almost five. Fossils in South America and the varied finches and tortoises of the Galápagos set him thinking. He delayed publishing for two decades, until Alfred Russel Wallace reached the same idea. On the Origin of Species appeared in 1859.
+R Second voyage of HMS Beagle ; Charles Darwin
+
+@ people 3 g=zadeh
+Q Lotfi Zadeh, who grew up in Tehran, founded which field in 1965?
+A Fuzzy logic
+O Game theory | Cybernetics | Chaos theory
+T It lets a statement be partly true.
+X Zadeh introduced fuzzy sets, in which membership is a matter of degree rather than yes or no.
+M Born in Baku in 1921 to an Iranian father, he studied at the University of Tehran before moving to the United States and teaching at Berkeley. Fuzzy logic was at first dismissed by many Western academics and adopted eagerly in Japan, in rice cookers, washing machines and the Sendai subway.
+R Lotfi A. Zadeh ; Fuzzy logic
+
+@ people 3 g=tu
+Q Tu Youyou won the 2015 Nobel Prize in Medicine for discovering a treatment for which disease?
+A Malaria
+O Tuberculosis | Cholera | Polio
+T She found the clue in a Chinese text about sweet wormwood, some 1,600 years old.
+X Tu Youyou isolated artemisinin from sweet wormwood, a drug that has saved millions of lives from malaria.
+M She led a secret Chinese military project in the late 1960s. An old remedy told her to soak the plant in cold water, which suggested that heat was destroying the active ingredient. She tested the extract on herself first. She was the first Chinese woman to win a Nobel Prize in science.
+R Tu Youyou ; Artemisinin
+
+@ people 3 g=haytham
+Q Ibn al-Haytham, who worked in Cairo around the year 1000, is called the father of which science?
+A Optics
+O Algebra | Chemistry | Anatomy
+T He showed that we see because light enters the eye, not because rays leave it.
+X Ibn al-Haytham's Book of Optics explained vision correctly and described the camera obscura.
+M He tested his ideas with careful experiments, which is why he is also counted among the founders of the scientific method. Born in Basra, he is said to have feigned madness to escape the caliph's anger after failing to regulate the Nile. In Latin Europe he was known as Alhazen.
+R Ibn al-Haytham ; Book of Optics
+
+@ people 3 g=lamarr
+Q The film star Hedy Lamarr co-invented which idea during the Second World War?
+A Frequency hopping for radio signals
+O The jet engine | Radar-absorbing paint | The ballpoint pen
+T It was meant to stop torpedo guidance from being jammed.
+X Lamarr and the composer George Antheil patented a system in 1942 that switched radio frequencies in a pattern known to both ends.
+M Their design used a mechanism like a player-piano roll to keep transmitter and receiver in step across 88 frequencies. The US Navy did not use it at the time. The principle of spreading a signal across frequencies later became part of technologies such as Bluetooth.
+R Hedy Lamarr ; Frequency-hopping spread spectrum
+
+@ people 3 g=nightingale
+Q Besides nursing, Florence Nightingale was a pioneer in which field?
+A Presenting statistics in charts
+O Vaccination | Anaesthesia | Blood transfusion
+T Her "rose" diagram showed why soldiers were really dying.
+X Nightingale used statistical graphics to prove that most deaths in the Crimean War came from preventable disease.
+M Her polar area chart of 1858 made the case to politicians who would not read tables. She was the first woman elected to the Royal Statistical Society. Her campaign led to reforms in army hospitals and public sanitation, and she founded the first modern nursing school in London in 1860.
+R Florence Nightingale
+
+@ people 3 g=ramanujan
+Q The self-taught Indian mathematician Srinivasa Ramanujan was brought to Cambridge in 1914 by whom?
+A G. H. Hardy
+O Bertrand Russell | Isaac Newton | Alan Turing
+T He received a letter full of extraordinary formulas from a clerk in Madras.
+X G. H. Hardy recognised Ramanujan's genius from a letter and arranged for him to come to Cambridge.
+M Ramanujan had almost no formal training and worked from intuition, producing thousands of results in number theory and infinite series. He died in 1920, aged 32. Hardy's story of visiting him in a taxi numbered 1729, the smallest number that is the sum of two cubes in two ways, is famous.
+R Srinivasa Ramanujan
+
+@ people 3 g=razi
+Q Which Persian physician, born in Rey in the ninth century, wrote the first clear account telling smallpox from measles?
+A Razi (Rhazes)
+O Ibn Sina | Al-Biruni | Jabir ibn Hayyan
+T He ran hospitals in Rey and Baghdad, and Iran marks Pharmacy Day on his birthday.
+X Mohammad ibn Zakariya Razi described the differences between smallpox and measles in a famous treatise.
+M Razi insisted on observation over authority and criticised Galen where his own cases disagreed. To choose a site for a hospital in Baghdad, he is said to have hung meat around the city and picked the place where it rotted slowest. He also wrote on chemistry and classified substances.
+R Abu Bakr al-Razi
+
+@ people 3 g=hamilton
+Q Margaret Hamilton led the team that wrote what?
+A The onboard flight software for the Apollo Moon missions
+O The first web browser | The Unix operating system | The first spreadsheet
+T A famous photograph shows her standing beside a stack of printed code as tall as she is.
+X Hamilton directed the MIT team that built the Apollo guidance software, and she popularised the term "software engineering".
+M Minutes before the Apollo 11 landing, the computer was overloaded and raised alarms. Her team's design let it drop low-priority tasks and keep the essential ones running, so the landing went ahead. She received the Presidential Medal of Freedom in 2016.
+R Margaret Hamilton (software engineer)
+
+@ people 3 g=amirkabir
+Q Amir Kabir, chief minister of Iran from 1848 to 1851, founded which institution?
+A Dar ul-Funun, Iran's first modern college
+O The National Library of Iran | The Golestan Palace | The Bank Melli
+T It opened in Tehran in 1851 and taught medicine, engineering and military science.
+X Amir Kabir founded Dar ul-Funun, a polytechnic with European teachers, as part of his reforms.
+M In three years he also reorganised taxes, started the newspaper «وقایع اتفاقیه» and promoted vaccination. He was dismissed and then killed in the Fin bath at Kashan in January 1852, days after the college opened. Many Iranians regard him as the country's great lost reformer.
+R Amir Kabir ; Dar ul-Funun (Persia)
+
+@ people 3 g=maathai
+Q Wangari Maathai, the first African woman to win the Nobel Peace Prize, founded which movement?
+A The Green Belt Movement
+O Doctors Without Borders | The Fair Trade movement | Amnesty International
+T It paid rural women to plant trees.
+X Maathai founded the Green Belt Movement in Kenya in 1977. It has planted tens of millions of trees.
+M She linked deforestation to poverty and to the daily work of women who had to walk further for firewood and water. She was beaten and jailed for opposing land grabs under President Moi. She won the Nobel Peace Prize in 2004 and died in 2011.
+R Wangari Maathai
+
+@ people 4 g=javan
+Q Ali Javan, born in Tehran, invented which device at Bell Labs in 1960?
+A The gas laser
+O The transistor radio | The solar cell | The microwave oven
+T It used a mixture of helium and neon.
+X Javan built the helium-neon laser, the first laser to run continuously and the first to use a gas.
+M Earlier that year Theodore Maiman's ruby laser had produced only pulses. Javan's steady red beam made lasers practical for communication, measurement and barcode scanners. He left Iran in 1948, took his doctorate at Columbia and taught at MIT for decades.
+R Ali Javan ; Helium–neon laser
+
+@ people 4 g=tusi
+Q Nasir al-Din Tusi founded which scientific institution in 1259?
+A The Maragheh observatory
+O The House of Wisdom in Baghdad | The Gundishapur academy | The Samarkand observatory
+T It stood in today's East Azerbaijan province, under Mongol patronage.
+X Tusi persuaded the Mongol ruler Hulagu to fund a great observatory at Maragheh.
+M Its astronomers produced new planetary tables. Tusi also devised the "Tusi couple", a pair of circles that turns circular motion into straight-line motion. The same device appears in the work of Copernicus three centuries later, and historians still debate how it reached him.
+R Nasir al-Din al-Tusi ; Maragheh observatory
+
+@ people 4 g=naderi
+Q Firouz Naderi, born in Shiraz, held which post at NASA in the early 2000s?
+A Head of the Mars exploration programme
+O Commander of the International Space Station | Chief designer of the Space Shuttle | Director of the Hubble telescope
+T The rovers Spirit and Opportunity landed while he was in charge.
+X Naderi managed NASA's Mars Exploration Program at the Jet Propulsion Laboratory from 2000 to 2005.
+M He took over after two Mars missions failed in 1999 and rebuilt the programme, which went on to land two rovers in 2004. He later directed solar system exploration at JPL. An asteroid, 5515 Naderi, is named after him. He died in 2023.
+R Firouz Naderi
+
+@ people 4 g=farabi
+Q Which philosopher of the tenth century is known as the "Second Teacher", the first being Aristotle?
+A Al-Farabi
+O Al-Ghazali | Suhrawardi | Mulla Sadra
+T He also wrote a great book on the theory of music.
+X Farabi earned the title «معلم ثانی» for his commentaries on Aristotle and his own system of philosophy.
+M His book on the virtuous city adapts Plato's Republic to describe an ideal society led by a philosopher. His «کتاب الموسیقی الکبیر» is a foundation of music theory in the region. Ibn Sina wrote that he understood Aristotle's Metaphysics only after reading Farabi's short guide to it.
+R Al-Farabi
+
+@ people 5 g=noether
+Q Emmy Noether's theorem of 1918 links the symmetries of a physical system to what?
+A Its conservation laws
+O Its temperature | Its electric charge alone | Its colour
+T Because the laws of physics do not change over time, energy is conserved.
+X Noether proved that every continuous symmetry of a physical system corresponds to a conserved quantity.
+M Symmetry in time gives conservation of energy, symmetry in space gives conservation of momentum, and symmetry under rotation gives conservation of angular momentum. Einstein called her a creative mathematical genius. As a woman she lectured for years at Göttingen without pay, and she fled Germany in 1933.
+R Emmy Noether ; Noether's theorem
+
+@ people 5 g=kashi
+Q Around 1424, the Persian mathematician Jamshid Kashani calculated which number to 16 decimal places, a record that stood for nearly two centuries?
+A Pi
+O The golden ratio | The square root of two | The number e
+T He needed it to work out the size of the universe as it was then imagined.
+X Kashani computed pi correct to 16 decimal places.
+M He worked at Ulugh Beg's observatory in Samarkand and set the precision so that the circumference of the cosmos could be found to within a hair's breadth. He also made systematic use of decimal fractions. In French, the law of cosines is still called the theorem of Al-Kashi.
+R Jamshid al-Kashi
+
+@ people 5 g=rahbar
+Q In 1968 the Iranian scientist Samuel Rahbar discovered that which blood marker is raised in people with diabetes?
+A HbA1c, glycated haemoglobin
+O Cholesterol | Vitamin D | Ferritin
+T It reflects average blood sugar over the previous two to three months.
+X Rahbar found unusual haemoglobin in diabetic patients in Tehran, which proved to be haemoglobin with glucose attached.
+M He was screening blood samples at the University of Tehran when he noticed the pattern. The HbA1c test is now the standard way to monitor diabetes worldwide, because red blood cells live about three months and keep a record of sugar levels over that time.
+R Samuel Rahbar ; Glycated hemoglobin

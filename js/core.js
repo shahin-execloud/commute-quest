@@ -44,7 +44,8 @@ const GL={
   search:`<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#A3AEBD" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="8" r="5.5"/><path d="M12.5 12.5L16 16"/></svg>`,
   down:`<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#C8FF3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l5 5 5-5"/></svg>`,
   up:`<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#C8FF3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l5-5 5 5"/></svg>`,
-  play:`<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="#C8FF3E"><path d="M2.5 1.5l8 4.5-8 4.5z"/></svg>`
+  play:`<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="#C8FF3E"><path d="M2.5 1.5l8 4.5-8 4.5z"/></svg>`,
+  star:`<svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>`
 };
 
 /* ================= questions: built-in items with their tip and both explanations (FR-1.17) ================= */
@@ -63,8 +64,8 @@ function tipFor(it){return it.tip||('It is not “'+it.o[0]+'”.')}
 function itemById(id){if(BYID[id])return BYID[id];let m;
   if((m=/^w(r?)(\d+)$/.exec(id))&&W[+m[2]])return wordItem(+m[2],!!m[1]);
   if((m=/^c(p?)(\d+)$/.exec(id))&&C[+m[2]])return coupletItems(+m[2])[m[1]?1:0];
-  if(AIQ.has(id))return AIQ.get(id);const r=LIB.get(id);
-  if(r&&r.q&&r.a&&Array.isArray(r.o)&&r.o.length>=3)return{id,t:r.t,q:r.q,qfa:r.qfa||'',a:r.a,o:r.o,optfa:!!r.optfa,x:r.x||'',tip:r.tip||'',more:r.more||'',src:r.src};
+  if(AIQ.has(id))return AIQ.get(id);if(typeof FEED!=='undefined'&&FEED.has(id))return FEED.get(id);const r=LIB.get(id);
+  if(r&&r.q&&r.a&&Array.isArray(r.o)&&r.o.length>=3)return{id,t:r.t,q:r.q,qfa:r.qfa||'',a:r.a,o:r.o,optfa:!!r.optfa,x:r.x||'',tip:r.tip||'',more:r.more||'',src:r.src,lvl:r.lvl||0,read:r.read||[]};
   return null}
 
 /* ================= saved data: several people on one phone ================= */
@@ -80,11 +81,12 @@ const ALLTOPICS=['fa','poet','music','people','sport','tech','arch','know'];
 const COLORS=['#6fb8ff','#4fb3a0','#e9c46a','#f09bb8','#e07a5f','#c4a2f0','#a8d672','#f4a261'];
 const defVoice=()=>({on:true,en:'',fa:'',rate:1,read:{q:true,o:false,a:true,x:true},auto:false});
 function blank(id){return{v:DATA,ver:VERSION,id:id||'',name:'',color:COLORS[0],topics:ALLTOPICS.slice(),start:today(),updated:0,xp:{},days:{},deck:{},seen:{},best:{span:0,corsi:0,pairs:0,match:0,combo:0},badges:{},freezes:0,frozen:{},freezeAt:0,talk:[],heads:[],fresh:[],len:20,rest:true,stats:{ans:0,ok:0,okT:{},rides:0,breath:0,perfect:0,heads:0},span:5,corsiL:3,bestStreak:0,goal:150,
-  voice:defVoice(),flag:{},tour:DATA,lib:DATA}}
+  voice:defVoice(),flag:{},tour:DATA,lib:DATA,
+  lvl:{},lvlTop:{},access:'',news:'2.1',bestRide:0}}   /* 2.1: a level per topic, the Dig deeper access code, the What's new marker. Format stays 2 (NFR-29). */
 function norm(o,id){const b=blank(id);const had=!!o&&typeof o==='object';const from=had?(o.v||1):DATA;const src=had?o:{};const s=Object.assign(b,src);
   s.stats=Object.assign(blank().stats,src.stats);s.best=Object.assign(blank().best,src.best);
   const ov=src.voice||{};s.voice=Object.assign(defVoice(),ov);s.voice.read=Object.assign(defVoice().read,ov.read||{});
-  s.flag=Object.assign({},src.flag);s.id=id;if(!Array.isArray(s.topics)||!s.topics.length)s.topics=ALLTOPICS.slice();
+  s.flag=Object.assign({},src.flag);s.lvl=Object.assign({},src.lvl);s.lvlTop=Object.assign({},src.lvlTop);if(had&&src.news==null)s.news='';s.id=id;if(!Array.isArray(s.topics)||!s.topics.length)s.topics=ALLTOPICS.slice();
   s.v=from;if(from<DATA){s.tour=from;s.lib=from}   /* older data: show the What's new tour and build the Library once */
   return s}
 const UPGRADES={
@@ -111,7 +113,7 @@ async function loadStore(pid){LIB.clear();AIQ.clear();QUESTS=[];storeReady=false
 function libRecord(it,ok,ans,tip){const d=today();let r=LIB.get(it.id);const ai=it.src==='ai';
   if(!r){r={k:S.id+'|'+it.id,pid:S.id,id:it.id,t:it.t,src:ai?'ai':(BYID[it.id]||/^(w|wr|c|cp)\d+$/.test(it.id))?'in':'old',n:0,okn:0,first:d,at:[]};LIB.set(it.id,r)}
   Object.assign(r,{q:it.q,qfa:it.qfa||'',a:it.a,optfa:!!it.optfa,o:it.o.slice(0,3)});
-  if(r.src!=='in')Object.assign(r,{x:it.x||'',tip:it.tip||'',more:it.more||''});
+  if(r.src!=='in'){Object.assign(r,{x:it.x||'',tip:it.tip||'',more:it.more||''});if(it.lvl)r.lvl=it.lvl;if(it.read&&it.read.length)r.read=it.read;if(it.feed)r.feed=1}
   r.n++;if(ok)r.okn++;r.last=d;r.lastOk=!!ok;r.lastAns=ans;r.tipLast=!!tip;r.at.push([d,ok?1:0,tip?1:0]);if(r.at.length>60)r.at=r.at.slice(-60);
   Store.put('lib',r).catch(()=>storeTrouble());return r}
 let storeWarned=false;
@@ -208,7 +210,8 @@ function dueList(d=today()){return Object.keys(S.deck).filter(k=>S.deck[k].due<=
 /* ================= celebrations (FR-2.19, FR-2.20): under two seconds, a tap skips, Reduce Motion turns them off ================= */
 const CELE=[];let celeTimer=null;
 function cele(c){if(!CELE.some(x=>x.type===c.type))CELE.push(c)}
-function celeText(c){return{ride:['ride','Ride complete',c.k==='am'?'A great start to the day':'You made it home sharper'],level:['arcade','Level '+c.n,rank(c.n)],streak:['progress',c.n+'-day streak','Come back tomorrow to keep it']}[c.type]}
+function celeText(c){return{ride:['ride','Ride complete',c.k==='am'?'A great start to the day':'You made it home sharper'],level:['arcade','Level '+c.n,rank(c.n)],streak:['progress',c.n+'-day streak','Come back tomorrow to keep it'],
+  tier:[TICON[c.t]||'quiz',(TOP[c.t]||TOP.know).n+': level '+c.n,(typeof LVN!=='undefined'?LVN[c.n]:'')+' questions from now on']}[c.type]}
 function playCele(){if(celeTimer||!CELE.length)return;const c=CELE.shift(),T=celeText(c);
   if(reduced()){toast(T[1]+' · '+T[2]);return playCele()}
   const el=$('#cele');const who=firstName();
@@ -244,13 +247,14 @@ function runQuiz(title,items,o={}){openSheet(title,o.onDone);items=(items||[]).f
   G.quiz={items,i:0,ok:0,recall:!!o.recall,title,note:o.note||''};drawQ()}
 function qLabel(it,st){if(it.src==='ai'&&it.kind==='daily'){const q=questFor(it.date);const p=q?q.ids.indexOf(it.id):-1;if(p>=0)return `Daily quest · ${p+1} of ${q.ids.length}`}
   return `${st.title} · ${st.i+1} of ${st.items.length}`}
-const worth=st=>Math.max(1,Math.round(10*mult()*(st.tipUsed?.5:1)));   /* Q4: using the tip halves the XP */
+/* Q4: using the tip halves the XP. FR-3.18: a quarter more XP for each level above 1. */
+const worth=st=>{const it=st.items[st.i];return Math.max(1,Math.round(10*mult()*(st.tipUsed?.5:1)*(1+.25*(lvOf(it)-1))))};
 function drawQ(){const st=G.quiz,it=st.items[st.i];st.ans=null;st.tipOn=false;st.tipUsed=false;st.more=false;it._o=shuffle([it.a,...it.o.slice(0,3)]);paintQ();$('#shBody').scrollTop=0;
   if(S.voice.auto&&G.sayHead&&Voice.can(G.sayHead(),S.voice))sayNow('head')}
 function paintQ(){const st=G.quiz,it=st.items[st.i],T=TOP[it.t]||TOP.know;G.say={};setTitle(qLabel(it,st));G.sayLabel='Read the question aloud';
   G.sayHead=()=>{const r=S.voice.read,t=[];if(r.q){if(it.qfa)t.push(it.qfa);t.push(it.q)}if(r.o)it._o.forEach((x,k)=>t.push('ABCD'[k]+'. '+x));return t};
-  body(`${pbar(st.i,st.items.length)}${st.note&&st.i===0?`<p class="banner">${esc(st.note)}</p>`:''}
-   <div class="qmeta"><span class="tp">${ico(TICON[it.t]||'quiz',34)}${esc(T.n)}</span>${st.tipUsed?`<span class="pill grey" id="worth">Tip used · worth ${worth(st)} XP</span>`:`<span class="pill line" id="worth">Worth ${worth(st)} XP</span>`}</div>
+  body(`${pbar(st.i,st.items.length)}${comboBar()}${st.note&&st.i===0?`<p class="banner">${esc(st.note)}</p>`:''}
+   <div class="qmeta"><span class="tp">${ico(TICON[it.t]||'quiz',34)}${esc(T.n)}</span>${lvChip(it)}${st.tipUsed?`<span class="pill grey" id="worth">Tip used · worth ${worth(st)} XP</span>`:`<span class="pill line" id="worth">Worth ${worth(st)} XP</span>`}</div>
    ${it.qfa?`<div class="bigfa" lang="fa">${esc(it.qfa)}</div>`:''}<h1 class="qtext${it.q.length>90?' sm':''}">${mixed(it.q)}</h1>
    <div class="opts">${it._o.map((x,k)=>`<button class="opt${it.optfa?' fa':''}" data-act="pick" data-k="${k}"${it.optfa?' lang="fa"':''}><span class="ol" aria-hidden="true">${'ABCD'[k]}</span><span>${it.optfa?esc(x):mixed(x)}</span></button>`).join('')}</div>
    ${st.tipOn?`<div class="tipbox" id="tipbox"><p class="label">Tip</p><p>${mixedBlock(tipFor(it))}</p></div>`:''}`,
@@ -264,18 +268,22 @@ function pickAns(k){const st=G.quiz;if(!st||st.ans)return;const it=st.items[st.i
     if(!st.recall&&!S.seen[it.id]){const L=day().learned;if(L.length<40&&!L.some(x=>x.id===it.id))L.push({id:it.id,t:it.t,q:it.q,qfa:it.qfa||'',a:it.a,o:it.o,optfa:!!it.optfa,x:it.x||''})}
     if(it.t==='fa'&&!S.seen[it.id]&&(day().c.newfa||0)<10){emit('newfa');deckAdd(it,it.qfa?it.qfa:it.q,it.a);if(it.qfa&&S.deck[it.id]){S.deck[it.id].ffa=it.qfa;S.deck[it.id].f=''}}
   }else{gain=2;G.combo=0;addXP(sk,2);deckAdd(it);if(it.qfa&&S.deck[it.id]){S.deck[it.id].ffa=it.qfa;S.deck[it.id].f=it.q}}
-  st.ans={k,ok,text:it._o[k],gain};S.seen[it.id]=(S.seen[it.id]||0)+1;libRecord(it,ok,it._o[k],st.tipUsed);save();paintA();$('#shBody').scrollTop=0;
+  st.ans={k,ok,text:it._o[k],gain,say:cheerLine(ok,it),fresh:true};S.seen[it.id]=(S.seen[it.id]||0)+1;libRecord(it,ok,it._o[k],st.tipUsed);
+  if(!st.recall)rate(it,ok,st.tipUsed);if(RIDE){const D0=day();D0.rs=D0.rs||{};const rs=D0.rs[RIDE.k]||(D0.rs[RIDE.k]=[0,0]);rs[1]++;if(ok)rs[0]++}
+  save();paintA();st.ans.fresh=false;$('#shBody').scrollTop=0;
   if(S.voice.auto&&G.sayHead&&Voice.can(G.sayHead(),S.voice))sayNow('head')}
 function paintA(){const st=G.quiz,it=st.items[st.i],a=st.ans,last=st.i+1>=st.items.length;G.say={};
   const short=it.x||('The answer is '+it.a+'.'),long=it.more||'',inDeck=!!S.deck[it.id];G.sayLabel='Read the answer aloud';
   G.sayHead=()=>{const r=S.voice.read,t=[];if(r.a)t.push(it.a);if(r.x){t.push(short);if(st.more&&long)t.push(long)}return t};
   body(`${pbar(st.i+1,st.items.length)}
-   <div class="verdict"><span class="vdot${a.ok?'':' bad'}" aria-hidden="true">${a.ok?GL.checkBig:GL.crossBig}</span><h1>${a.ok?'Correct':'Not quite'}</h1><span class="pill line lg">+${a.gain} XP</span></div>
+   <div class="verdict${a.fresh?(a.ok?' pop':' shake'):''}"><span class="vdot${a.ok?'':' bad'}" aria-hidden="true">${a.ok?GL.checkBig:GL.crossBig}${a.fresh&&a.ok?sparks():''}</span><h1>${a.ok?'Correct':'Not quite'}</h1><span class="pill line lg">+${a.gain} XP</span></div>
+   <p class="cheer${a.ok?'':' soft'}">${mixed(a.say||'')}</p>
    <div class="qa"><p class="q">${it.qfa?`<span class="fa" lang="fa" dir="rtl">${esc(it.qfa)}</span> · `:''}${mixed(it.q)}</p><p class="a${it.optfa?' fa':''}"${it.optfa?' lang="fa"':''}>${it.optfa?esc(it.a):mixed(it.a)}</p>
     ${a.ok?'':`<p class="yours">You chose ${it.optfa?`<span class="fa" lang="fa" dir="rtl">${esc(a.text)}</span>`:'“'+mixed(a.text)+'”'}. This one goes into your deck for tomorrow.</p>`}${st.tipUsed&&a.ok?'<p class="note">The tip halved the XP for this question.</p>':''}</div>
    <section class="xcard"><div class="xh"><h2 class="label">In short</h2>${spk('short',[short],'Read the short explanation aloud')}</div><p id="xshort">${mixedBlock(short)}</p></section>
    ${long?`<section class="xcard"><button class="more" data-act="more" aria-expanded="${!!st.more}">Tell me more<span>On your phone ${st.more?GL.up:GL.down}</span></button>
-     ${st.more?`<p class="long" id="xlong">${mixedBlock(long)}</p><div class="row" style="justify-content:flex-end">${spk('long',[long],'Read the longer explanation aloud')}</div>`:''}</section>`:''}
+     ${st.more?`<p class="long" id="xlong">${mixedBlock(long)}</p>${readLinks(it)}<div class="row" style="justify-content:flex-end">${spk('long',[long],'Read the longer explanation aloud')}</div>`:''}</section>`:''}
+   ${digBtn(it.id)?`${digBtn(it.id)}<span id="digslot"></span>`:''}
    <div class="pair"><button class="btn" data-act="todeck" ${inDeck?'disabled':''}>${inDeck?'In your deck':'Add to deck'}</button>${askBtn(it)}</div>
    <button class="link" data-act="flag" style="align-self:center">Report a mistake in this question</button>`,
    `<button class="main" data-act="nextq">${last?'See score':'Next question'}${GL.arrow}</button>`);head()}
@@ -287,18 +295,15 @@ function flagItem(id){S.flag[id]=1;delete S.deck[id];const r=LIB.get(id);if(r){r
 const PRAISE=['Correct!','Nailed it.','Yes!','Sharp.','Spot on.','Exactly.','Bravo. آفرین!','Well remembered.'];
 function pickPraise(){return PRAISE[Math.floor(Math.random()*PRAISE.length)]+(G.combo>=3?` ${G.combo} in a row.`:'')}
 
-/* item pickers: least-seen first */
-function pickItems(topics,n,prefer){const ts=onTopics(topics);const pool=ITEMS.filter(it=>ts.includes(it.t)&&!S.flag[it.id]);
-  return pool.map(it=>[(S.seen[it.id]||0)+Math.random()*.9-(prefer&&prefer.includes(it.t)?.45:0),it]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>x[1])}
+/* item pickers: pickItems() is in js/feed.js. It leaves out answered questions and picks by the person's level. */
 function pickWords(n){return W.map((w,i)=>[(S.seen['w'+i]||0)+(S.seen['wr'+i]||0)+Math.random()*.9,i]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>x[1])}
-function faQuiz(n=6,onDone){const ws=pickWords(n);runQuiz('Persian vocabulary',ws.map((i,k)=>wordItem(i,k%3===2)),{onDone})}
-function poemQuiz(rounds=3,onDone){const idx=C.map((c,i)=>[(S.seen['c'+i]||0)+Math.random()*.9,i]).sort((a,b)=>a[0]-b[0]).slice(0,rounds).map(x=>x[1]);
-  runQuiz('Couplet duel',idx.flatMap(coupletItems),{onDone})}
+function faQuiz(n=6,onDone){const items=pickItems(['fa'],n,null,{exact:true});runQuiz('Persian vocabulary',items,{onDone,note:REPLAY?REPLAYNOTE:''})}
+function poemQuiz(rounds=3,onDone){const items=pickItems(['poet'],rounds*2,null,{exact:true});runQuiz('Couplet duel',items,{onDone,note:REPLAY?REPLAYNOTE:''})}
 /* FR-1.09 and FR-1.10: a quiz stage of a ride uses today's AI quest first. Without a quest it uses built-in questions and says so in one line. */
 function stageQuiz(title,topics,n,onDone,only){const q=questFor(today());let ai=[];
   if(q)ai=q.ids.map(id=>AIQ.get(id)).filter(x=>x&&!answered(x.id)&&!S.flag[x.id]&&(!only||x.t===only)).slice(0,n);
   const items=ai.concat(ai.length<n?pickItems(topics,n-ai.length,dayTopics(today())):[]);
-  runQuiz(title,items,{onDone,note:q?'':'Today’s AI quest is not on this phone, so this ride uses built-in questions.'})}
+  runQuiz(title,items,{onDone,note:REPLAY?REPLAYNOTE:q||FEED.size?'':'New question packs are not on this phone yet, so this ride uses built-in questions.'})}
 
 /* ================= rides: the plan for any day (FR-2.13) ================= */
 const STG={
@@ -342,8 +347,8 @@ function completeStage(k,id){const D0=day(),c0=counts(today());D0.rides[k][id]=t
   save();if(rideMode&&nx)return runStage(nx,k);rideMode=false;render();playCele()}
 function chest(k){openSheet(k==='am'?'To work ride':'Home ride');G.plain=true;const bonus=20+Math.floor(Math.random()*21);addXP('know',bonus);
   const f=F[Math.floor(Math.random()*F.length)];let fz='';if(S.freezes<2&&Math.random()<.12){S.freezes++;fz='<p class="lime" style="font-weight:700">Lucky drop: a streak freeze</p>'}
-  const s=streak();CELE.unshift({type:'ride',k});
-  body(`<div class="result">${ico('ride',120)}<p class="kicker">Commute Quest</p><h1>Ride complete</h1><p class="muted">${k==='am'?'A great start to the day.':'You made it home sharper.'}</p><span class="pill line lg">Ride bonus +${bonus} XP</span>${fz}
+  const s=streak();CELE.unshift({type:'ride',k});const stars=rideStars(k);
+  body(`<div class="result">${ico('ride',120)}<p class="kicker">Commute Quest</p><h1>Ride complete</h1>${stars.html}<p class="muted">${k==='am'?'A great start to the day.':'You made it home sharper.'}</p><span class="pill line lg">Ride bonus +${bonus} XP</span>${fz}
    <p class="muted small">${s}-day streak</p></div>
    <div class="fact"><p class="label">Bonus fact</p><b>${esc(f[0])}</b><p>${esc(f[1])}</p></div>`,
    `<button class="main" data-act="close">Done</button>`);head();save();playCele()}

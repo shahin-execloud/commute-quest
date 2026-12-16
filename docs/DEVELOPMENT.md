@@ -11,6 +11,8 @@ Plain HTML, CSS and JavaScript. No build step, no server. `main` is the live app
 | `js/core.js` | Helpers, saved data and its upgrades (`DATA`, `UPGRADES`), XP and streaks, Library records, the question screens, the ride plan, celebrations |
 | `js/games.js` | Word match, pairs, proverbs, digit span, grid sequence, anagrams, estimates, breathing, talking points, deck review |
 | `js/quest.js` | Reaching Claude (relay or copy-and-paste), the daily AI quest, extra packs, Headline → card |
+| `js/feed.js` | Version 2.1: the hunt for question packs, levels per topic, picking without repeats, the small rewards on screen, Dig deeper |
+| `feed/` | Question packs: `src/*.txt` are written by hand, `build.js` turns them into the `.json` files and `index.json` that phones download. See [FEED.md](FEED.md) |
 | `js/voice.js` | Read aloud with the phone's own voices |
 | `js/store.js` | The phone database (IndexedDB): AI questions, quests, Library records, pre-upgrade copies |
 | `js/views.js` | Every screen, people and PINs, backup, sharing, the tour, updates and taps |
