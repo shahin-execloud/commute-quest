@@ -1,0 +1,596 @@
+# Commute Quest question pack: technology (recent and historic) and architecture
+# date: 2026-12-15
+
+@ tech 1 recent g=chatgpt
+Q Which company released ChatGPT in November 2022?
+A OpenAI
+O Google DeepMind | Meta | Microsoft Research
+T Its chief executive at the launch was Sam Altman.
+X OpenAI released ChatGPT on 30 November 2022. It passed a million users in five days.
+M ChatGPT began as a "research preview" built on the GPT-3.5 model. Its simple chat box made large language models something anyone could try, and it reached an estimated 100 million users within about two months, faster than any consumer app before it. The launch pushed every large technology company to ship a chatbot of its own.
+R ChatGPT ; OpenAI
+
+@ tech 1 recent g=5g
+Q In "5G" mobile networks, what does the G stand for?
+A Generation
+O Gigabit | Gigahertz | Global
+T The same letter appears in 3G and 4G, which came before it.
+X 5G is the fifth generation of mobile network standards, following 4G (LTE).
+M Each generation is a family of standards agreed through the 3GPP industry body. 1G carried analogue voice, 2G added digital voice and text, 3G mobile data, 4G fast broadband, and 5G lower delay and far more connected devices. Commercial 5G networks first opened in 2019, in South Korea and the United States.
+R 5G ; 3GPP
+
+@ tech 2 recent g=gpt
+Q What does GPT stand for in names such as GPT-4?
+A Generative Pre-trained Transformer
+O General Purpose Technology | Guided Prompt Translator | Graph Processing Tensor
+T The last word is the neural network design introduced in 2017.
+X Generative Pre-trained Transformer: a model that generates text, is trained in advance on a large corpus, and uses the transformer design.
+M "Pre-trained" is the key idea. The model first learns general language patterns by predicting the next token over a huge body of text, with no labels. It can then be adapted to specific tasks with far less data. OpenAI published the first GPT in 2018, a year after the transformer paper from Google researchers.
+R Generative pre-trained transformer ; Transformer (deep learning architecture)
+
+@ tech 2 recent g=alphago
+Q In 2016 DeepMind's AlphaGo defeated Lee Sedol, one of the world's best players, at which game?
+A Go
+O Chess | Shogi | Backgammon
+T The game is played with black and white stones on a 19 by 19 grid.
+X AlphaGo beat Lee Sedol 4 games to 1 at Go in Seoul in March 2016.
+M Go has far more possible positions than chess, so brute-force search does not work. AlphaGo combined deep neural networks with tree search and learned from human games and from playing itself. Its "move 37" in game two surprised professionals. Lee's win in game four remains the only game a human took from that version.
+R AlphaGo versus Lee Sedol ; AlphaGo
+
+@ tech 2 recent g=docker
+Q Docker, first released in 2013, made which technology mainstream for packaging software?
+A Containers
+O Virtual reality | Blockchains | Mainframes
+T Think of the standard steel boxes used in shipping.
+X Docker popularised containers: a lightweight way to package an application with everything it needs to run.
+M A container shares the host's operating system kernel instead of carrying a whole guest system, so it starts in seconds and uses little memory compared with a virtual machine. The Linux features underneath, namespaces and control groups, already existed. Docker's contribution was a simple image format and tooling that developers could use every day.
+R Docker (software) ; Containerization (computing)
+
+@ tech 2 recent g=apple-silicon
+Q Apple's M1 chip of 2020 moved the Mac from Intel processors to which processor architecture?
+A ARM
+O RISC-V | PowerPC | MIPS
+T The same family of designs already ran almost every smartphone.
+X The M1 uses the ARM architecture, like iPhone chips, in place of Intel's x86.
+M ARM designs are licensed by a British company rather than manufactured by it, and they are known for low power use. Apple had already built ARM chips for the iPhone for a decade. The M1 showed that the same approach could beat laptop chips on both speed and battery life, and other PC makers followed.
+R Apple M1 ; ARM architecture family
+
+@ tech 2 recent g=log4shell
+Q The "Log4Shell" flaw of December 2021 was found in a widely used library for which task?
+A Logging in Java applications
+O Drawing web pages | Compressing video | Sending email
+T The library's name is Log4j.
+X Log4Shell was a flaw in Log4j, a logging library used by a huge number of Java systems.
+M An attacker only had to get a crafted string written to a log, for example in a username field, and the library would fetch and run code from a server the attacker chose. Because Log4j sat deep inside countless products, many organisations spent weeks simply finding where they used it. It became a standard case for keeping a software inventory.
+R Log4Shell ; Log4j
+
+@ tech 3 recent g=alphafold
+Q DeepMind's AlphaFold, whose makers shared the 2024 Nobel Prize in Chemistry, predicts what?
+A The 3D structure of proteins
+O The weather ten days ahead | Stock market prices | The orbits of asteroids
+T Its input is a sequence of amino acids.
+X AlphaFold predicts how a chain of amino acids folds into a three-dimensional protein.
+M Working out a protein's shape by experiment could take years. In 2020 AlphaFold 2 reached accuracy close to laboratory methods in the CASP competition, and predicted structures for about 200 million proteins were later released free. Demis Hassabis and John Jumper shared half of the 2024 chemistry prize; David Baker took the other half for protein design.
+R AlphaFold ; Protein structure prediction
+
+@ tech 3 recent g=rust
+Q Which programming language, whose version 1.0 arrived in 2015, promises memory safety without a garbage collector?
+A Rust
+O Go | Kotlin | Swift
+T It grew up at Mozilla, and its mascot is a crab.
+X Rust checks memory use at compile time through its ownership rules, so it needs no garbage collector.
+M Each value in Rust has one owner, and the compiler's "borrow checker" refuses code that could use memory after it is freed or share it unsafely between threads. That removes whole classes of security bugs common in C and C++. Rust is now used in parts of Linux, Windows, Android and Firefox.
+R Rust (programming language)
+
+@ tech 3 recent g=ethereum
+Q Ethereum's "Merge" in September 2022 replaced proof of work with which mechanism?
+A Proof of stake
+O Proof of authority | Proof of space | Proof of history
+T Validators lock up coins as a deposit instead of running mining hardware.
+X The Merge moved Ethereum to proof of stake, where validators put up coins rather than computing power.
+M In proof of work, miners compete with electricity-hungry hardware. In proof of stake, validators deposit ether and can lose it if they cheat. The switch cut Ethereum's energy use by more than 99 per cent. It was done while the network kept running, which engineers compared to changing an engine in flight.
+R The Merge (Ethereum) ; Proof of stake
+
+@ tech 3 recent g=jwst
+Q The James Webb Space Telescope, launched in December 2021, observes mainly in which kind of light?
+A Infrared
+O Ultraviolet | X-rays | Radio waves
+T It is the light we feel as heat, and the telescope must be kept very cold to see it.
+X Webb is an infrared telescope, which lets it see very distant, red-shifted galaxies and look through dust.
+M Light from the earliest galaxies has been stretched by the expansion of the universe into the infrared. To detect it, Webb sits 1.5 million kilometres from Earth behind a sunshield the size of a tennis court, with a 6.5 metre mirror of 18 gold-coated segments. Hubble, by contrast, works mostly in visible and ultraviolet light.
+R James Webb Space Telescope
+
+@ tech 3 recent g=embeddings
+Q For semantic search, a vector database stores text as lists of numbers known as what?
+A Embeddings
+O Hashes | Checksums | Tokens
+T Texts with similar meaning end up close together in this space.
+X Embeddings are vectors that place similar meanings near each other, so search can match meaning rather than exact words.
+M An embedding model turns a sentence into a few hundred or thousand numbers. A query is embedded the same way, and the database returns the nearest vectors, usually by cosine similarity. This is the retrieval step in retrieval-augmented generation. Approximate nearest-neighbour indexes such as HNSW keep the search fast over millions of items.
+R Word embedding ; Vector database
+
+@ tech 3 recent g=wasm
+Q WebAssembly, a web standard since 2019, is best described as what?
+A A compact binary format that browsers run at near-native speed
+O A replacement for HTML | A JavaScript testing framework | A style language for animations
+T Code written in C, C++ or Rust can be compiled to it.
+X WebAssembly is a low-level binary instruction format that runs in the browser alongside JavaScript.
+M It lets heavy software such as video editors, games and design tools run in a web page. Code is compiled ahead of time from languages like Rust or C++, then runs in the same sandbox as JavaScript. It became an official W3C recommendation in December 2019 and is now also used outside browsers, on servers.
+R WebAssembly
+
+@ tech 3 recent g=zerotrust
+Q In security, what is the central rule of a "zero trust" design?
+A No request is trusted because of where it comes from; each one is verified
+O No employee may work from home | No data may leave the country | No open-source code is allowed
+T It rejects the old idea of a safe internal network behind a firewall.
+X Zero trust means never trusting a user or device by default, even inside the network, and checking every request.
+M The older "castle and moat" model trusted anything inside the corporate network. Once attackers got in, they could move freely. Zero trust checks identity, device health and context for each request and grants the least access needed. Google's BeyondCorp, built after a 2009 intrusion, was an influential early example.
+R Zero trust architecture ; BeyondCorp
+
+@ tech 4 recent g=diffusion
+Q How does a diffusion model, the kind behind many image generators, produce a picture?
+A It starts from random noise and removes the noise step by step
+O It stitches together pieces of stored photographs | It draws pixels left to right, one row at a time | It evolves images by random mutation and selection
+T Training teaches it to undo a process that gradually spoils an image.
+X A diffusion model learns to reverse the gradual addition of noise, so it can turn pure noise into an image.
+M During training, real images are corrupted with a little more noise at each step, and the network learns to predict that noise. To generate, the process runs backwards from pure static, guided by the text prompt. Doing this in a compressed "latent" space rather than on full pixels made the method fast enough for ordinary hardware.
+R Diffusion model ; Stable Diffusion
+
+@ tech 4 recent g=lora
+Q What does the fine-tuning method LoRA train?
+A Small low-rank matrices added beside the frozen original weights
+O Every weight in the model, at a very low learning rate | Only the final output layer | A second full copy of the model
+T Its name is short for low-rank adaptation.
+X LoRA freezes the model and trains small low-rank matrices, a tiny fraction of the full parameter count.
+M A weight update for a large layer can be approximated by multiplying two much thinner matrices. Training only those cuts memory and storage needs dramatically, and the resulting adapter can be a few megabytes instead of many gigabytes. Adapters can be swapped or merged, which is why the method spread quickly for both language and image models.
+R Fine-tuning (deep learning) ; Low-rank approximation
+
+@ tech 4 recent g=passkeys
+Q Passkeys, which replace passwords with a key pair kept on your device, are built on which standard?
+A WebAuthn, part of FIDO2
+O OAuth 1.0 | Kerberos | SAML
+T The alliance behind it is called FIDO.
+X Passkeys use WebAuthn from the FIDO2 standards: the site holds a public key and your device keeps the private one.
+M When you sign in, the site sends a challenge and your device signs it after a fingerprint, face or PIN check. Nothing reusable crosses the network, and the key is bound to the real site's address, so a look-alike phishing page gets nothing. Apple, Google and Microsoft agreed in 2022 to support synchronised passkeys.
+R WebAuthn ; FIDO Alliance
+
+@ tech 4 recent g=solarwinds
+Q The SolarWinds breach discovered in December 2020 is a textbook example of which kind of attack?
+A A supply chain attack
+O A denial-of-service attack | A SIM-swapping attack | A brute-force password attack
+T The victims installed a genuine, signed update from a vendor they trusted.
+X Attackers hid a backdoor in an update to SolarWinds' Orion software, which thousands of customers then installed.
+M By compromising the vendor's build system, the attackers reached about 18,000 organisations through one trusted channel, and then chose a small number, including US government departments, for deeper intrusion. The case drove interest in software bills of materials, signed builds and frameworks such as SLSA for securing the path from source code to release.
+R 2020 United States federal government data breach ; Supply chain attack
+
+@ tech 5 recent g=quantization
+Q What does it mean to quantize a large language model?
+A Store its weights at lower numerical precision, such as 4 bits instead of 16
+O Split it across several data centres | Train it on quantum hardware | Remove its safety filters
+T The aim is a smaller model that fits in less memory.
+X Quantization stores each weight with fewer bits, shrinking the model and speeding it up at a small cost in accuracy.
+M Weights are usually trained as 16 or 32 bit floating-point numbers. Mapping them to 8 or 4 bit values can cut memory use by a factor of four or more, which lets large models run on laptops and phones. Careful methods calibrate the rounding on sample data so that quality drops only slightly.
+R Quantization (signal processing) ; Large language model
+
+@ tech 5 recent g=rlhf
+Q In the training method RLHF, what do the letters HF stand for?
+A Human feedback
+O High fidelity | Hidden features | Hybrid fine-tuning
+T People rank or rate the model's answers.
+X RLHF is reinforcement learning from human feedback: people's ratings of outputs are used to steer the model.
+M Raters compare pairs of answers, and a separate "reward model" learns to predict which they prefer. The language model is then tuned to score well on that reward. The technique made chat assistants far more helpful and polite than raw text predictors, though it can also teach a model to please rather than to be right.
+R Reinforcement learning from human feedback
+
+@ tech 1 historic g=bug
+Q In 1947, engineers taped which creature into the logbook of the Harvard Mark II computer as the "first actual case of bug being found"?
+A A moth
+O A beetle | A spider | A cockroach
+T It flew in at night, drawn to the warm, lit machine.
+X A moth was found trapped in a relay of the Mark II on 9 September 1947 and taped into the log.
+M The word "bug" for a technical fault was already old; Thomas Edison used it in the 1870s. The joke in the log entry is that this time the bug was real. The page, long associated with Grace Hopper's team, is kept at the Smithsonian's National Museum of American History.
+R Bug (engineering) ; Harvard Mark II
+
+@ tech 1 historic g=email
+Q Ray Tomlinson's first network email in 1971 introduced which symbol to addresses?
+A The @ sign
+O The hash sign | The ampersand | The tilde
+T He needed a character that would never appear in a person's name.
+X Tomlinson chose @ to separate the user's name from the name of their computer.
+M He was working on ARPANET at the firm BBN and adapted an existing program so a message could travel between two machines standing side by side. He later said the first test messages were forgettable, probably a row of keys such as QWERTYUIOP. The symbol had been a little-used commercial sign meaning "at the rate of".
+R Ray Tomlinson ; At sign
+
+@ tech 2 historic g=eniac
+Q ENIAC, completed in 1945, was commissioned by the US Army mainly to calculate what?
+A Artillery firing tables
+O Payroll for soldiers | Weather forecasts | Enemy codes
+T Gunners needed to know where a shell would land.
+X ENIAC was built to compute firing tables for artillery, though it was finished just after the war ended.
+M The machine at the University of Pennsylvania used about 18,000 vacuum tubes and filled a large room. It was programmed by setting switches and cables, work done by six women mathematicians who were long left out of the story. One of its first real jobs was a calculation for the hydrogen bomb.
+R ENIAC
+
+@ tech 2 historic g=arpanet
+Q The first message sent over ARPANET in October 1969 was meant to be "LOGIN". What actually arrived before the system crashed?
+A LO
+O HELLO | LOG | L
+T Only two letters got through.
+X Only "LO" arrived at Stanford Research Institute from UCLA before the receiving system crashed.
+M Student programmer Charley Kline typed the letters from Leonard Kleinrock's laboratory on 29 October 1969. The full login worked about an hour later. ARPANET, funded by the US Defense Department's research agency, was the first network to use packet switching at scale and grew into the internet.
+R ARPANET
+
+@ tech 2 historic g=enigma
+Q At which English country house did Alan Turing and colleagues break Germany's Enigma cipher?
+A Bletchley Park
+O Chatsworth House | Blenheim Palace | Highclere Castle
+T It is in Buckinghamshire, roughly midway between Oxford and Cambridge.
+X Bletchley Park was Britain's wartime codebreaking centre, where Enigma messages were read on an industrial scale.
+M Polish mathematicians had first broken Enigma in the 1930s and shared their methods in 1939. At Bletchley, Turing and Gordon Welchman designed the electromechanical "Bombe" to find each day's settings. Close to 9,000 people worked there by 1945, about three quarters of them women. The work stayed secret until the 1970s.
+R Bletchley Park ; Cryptanalysis of the Enigma
+
+@ tech 2 historic g=hopper
+Q Grace Hopper is best remembered for pioneering which kind of software?
+A The compiler
+O The web browser | The spreadsheet | The antivirus program
+T It translates code that people can read into instructions for the machine.
+X Hopper built one of the first compilers, the A-0 system of 1952, and pushed the idea of programming in English-like words.
+M Many of her colleagues doubted that a computer could write its own programs. Her later FLOW-MATIC language shaped COBOL, which still runs much of the world's banking. A US Navy rear admiral, she handed out lengths of wire 30 centimetres long to show how far electricity travels in a nanosecond.
+R Grace Hopper ; Compiler
+
+@ tech 2 historic g=macintosh
+Q Which 1984 computer brought the mouse and graphical desktop to a mass market?
+A The Apple Macintosh
+O The IBM PC | The Commodore 64 | The Sinclair ZX Spectrum
+T It was launched with a famous Super Bowl advertisement directed by Ridley Scott.
+X The Macintosh, launched in January 1984, was the first commercially successful computer with a mouse and windows.
+M Apple's earlier Lisa had the same ideas but cost nearly 10,000 dollars. The Macintosh sold for about a quarter of that. Both drew on research at Xerox's Palo Alto laboratory, which Steve Jobs had visited in 1979. Microsoft's Windows followed in 1985.
+R Macintosh 128K ; History of the graphical user interface
+
+@ tech 3 historic g=transistor
+Q The transistor was invented in 1947 at which laboratory?
+A Bell Labs
+O Xerox PARC | Los Alamos | IBM Research
+T It was the research arm of the American telephone monopoly.
+X John Bardeen, Walter Brattain and William Shockley built the first transistor at Bell Labs in December 1947.
+M The transistor replaced the hot, fragile vacuum tube as a switch and amplifier. The three shared the 1956 Nobel Prize in Physics. Shockley later moved to California, where engineers who left his company founded Fairchild and then Intel, which is one reason the area became Silicon Valley.
+R Transistor ; Bell Labs
+
+@ tech 3 historic g=unix
+Q Which programming language did Dennis Ritchie create in the early 1970s, and then use to rewrite Unix?
+A C
+O Pascal | Fortran | Lisp
+T Its name is a single letter, following an earlier language called B.
+X Ritchie created C at Bell Labs; rewriting Unix in it in 1973 made the system portable between machines.
+M Before that, operating systems were written in assembly language for one specific computer. A system written in C could be moved to new hardware by adapting the compiler. That portability is why Unix spread through universities and why its descendants, including Linux, macOS and Android, are everywhere.
+R C (programming language) ; History of Unix
+
+@ tech 3 historic g=4004
+Q In which year did Intel release the 4004, the first commercial microprocessor?
+A 1971
+O 1958 | 1965 | 1981
+T It was the same year as the first network email.
+X The Intel 4004 went on sale in November 1971, a 4-bit processor on a single chip.
+M It was designed for a Japanese calculator maker, Busicom, by a team including Federico Faggin, Ted Hoff and Masatoshi Shima. With about 2,300 transistors it had computing power comparable to the room-sized ENIAC. Intel bought back the rights and sold it as a general-purpose part, which opened the way to personal computers.
+R Intel 4004
+
+@ tech 3 historic g=engelbart
+Q In the 1968 "Mother of All Demos", Douglas Engelbart showed the public which pointing device for the first time?
+A The computer mouse
+O The touchscreen | The light pen | The trackball
+T The prototype was a small wooden box on wheels.
+X Engelbart demonstrated the mouse, along with hypertext, windows and live video conferencing, in one 90-minute session.
+M The demonstration in San Francisco on 9 December 1968 showed a working system from his Stanford Research Institute laboratory. It included collaborative editing of a shared document by people 50 kilometres apart. Many of the ideas took twenty years or more to reach ordinary users.
+R The Mother of All Demos ; Douglas Engelbart
+
+@ tech 3 historic g=deepblue
+Q In which year did IBM's Deep Blue defeat world chess champion Garry Kasparov in a full match?
+A 1997
+O 1989 | 2003 | 2011
+T It was the year after Kasparov had won their first match.
+X Deep Blue won the rematch in New York in May 1997 by 3.5 points to 2.5.
+M Kasparov had beaten an earlier version 4 to 2 in 1996. The 1997 machine searched around 200 million positions a second using special chips. It relied on brute-force search and hand-tuned evaluation rather than learning, which is why the later victory of AlphaGo at Go was seen as a different kind of achievement.
+R Deep Blue versus Garry Kasparov
+
+@ tech 3 historic g=codd
+Q Whose 1970 paper proposed the relational model, on which SQL databases are built?
+A Edgar F. Codd
+O Donald Knuth | Edsger Dijkstra | John Backus
+T He was an English mathematician working at IBM in California.
+X Edgar Codd's paper "A Relational Model of Data for Large Shared Data Banks" set out tables, keys and relations.
+M Codd argued that users should describe what data they want, not how to navigate to it. IBM was slow to build on the idea because it sold an older database, so Larry Ellison's young company, later named Oracle, reached the market first. Codd received the Turing Award in 1981.
+R Edgar F. Codd ; Relational model
+
+@ tech 3 historic g=tcpip
+Q Vint Cerf and Bob Kahn are called fathers of the internet for designing what?
+A The TCP/IP protocols
+O The first web browser | The Ethernet cable | The domain name system
+T Their 1974 paper described how separate networks could be joined into one.
+X Cerf and Kahn designed TCP/IP, the rules that let different networks exchange packets as a single internet.
+M Their design assumed nothing about the networks underneath and kept the intelligence at the edges, in the computers. ARPANET switched to TCP/IP on 1 January 1983, a date often given as the birth of the internet. The two shared the Turing Award in 2004.
+R Internet protocol suite ; Vint Cerf
+
+@ tech 4 historic g=shannon
+Q Claude Shannon's 1948 paper "A Mathematical Theory of Communication" founded which field?
+A Information theory
+O Game theory | Chaos theory | Control theory
+T The paper gave the "bit" its first appearance in print.
+X Shannon's paper founded information theory and showed how to measure information in bits.
+M He proved that every communication channel has a maximum rate at which data can be sent with arbitrarily few errors. Compression, error-correcting codes and modern mobile networks all rest on that result. Ten years earlier his master's thesis had shown that switching circuits can carry out Boolean logic.
+R A Mathematical Theory of Communication ; Claude Shannon
+
+@ tech 4 historic g=turing
+Q What did Alan Turing call the test he proposed in 1950, now known as the Turing test?
+A The imitation game
+O The thinking trial | The Chinese room | The mirror test
+T A 2014 film about Turing borrowed the name.
+X Turing called it the imitation game: a judge exchanges written messages and tries to tell a machine from a person.
+M The idea appears in his paper "Computing Machinery and Intelligence", which opens with the question of whether machines can think. He replaced that vague question with a practical test. The Chinese room, by contrast, is John Searle's 1980 argument that passing such a test would not show real understanding.
+R Turing test ; Computing Machinery and Intelligence
+
+@ tech 4 historic g=jacquard
+Q What did the Jacquard loom of 1804 use to control its woven patterns, an idea later borrowed by computers?
+A Punched cards
+O Magnetic tape | Wax cylinders | Glass plates
+T Holes in stiff paper decided which threads were lifted.
+X The Jacquard loom read patterns from chains of punched cards.
+M Each card held one row of the design. Charles Babbage planned to feed his Analytical Engine with the same kind of cards, and Ada Lovelace wrote that the engine would weave algebraic patterns as the loom wove flowers. Punched cards remained a standard way to enter data until the 1970s.
+R Jacquard machine ; Punched card
+
+@ tech 4 historic g=alto
+Q The Xerox Alto of 1973 pioneered which feature of everyday computing?
+A The graphical user interface with windows and icons
+O The hard disk drive | Voice recognition | The touchscreen keyboard
+T It was built around a screen that looked like a sheet of paper on a desk.
+X The Alto, built at Xerox PARC, was the first computer designed around a graphical interface and a mouse.
+M It also used Ethernet networking and a what-you-see-is-what-you-get text editor. Xerox never sold it widely. After visits to PARC, Apple developed the Lisa and Macintosh, and the same ideas reached Microsoft Windows. The episode is a standard example of an inventor failing to profit from its own work.
+R Xerox Alto ; PARC (company)
+
+@ tech 5 historic g=rsa
+Q Which public-key algorithm, published in 1977, takes its name from three MIT researchers?
+A RSA
+O DES | MD5 | AES
+T The surnames are Rivest, Shamir and Adleman.
+X RSA is named after Ron Rivest, Adi Shamir and Leonard Adleman.
+M Its security rests on the difficulty of factoring the product of two very large prime numbers. Anyone can encrypt with the public key, but only the holder of the private key can decrypt. The British mathematician Clifford Cocks had found the same method at GCHQ in 1973, a fact kept secret until 1997.
+R RSA cryptosystem
+
+@ tech 5 historic g=halting
+Q What does Turing's halting problem, proved in 1936, establish?
+A No general algorithm can decide whether any given program will finish
+O Every program eventually stops | Computers cannot multiply primes | Faster chips make all problems solvable
+T It set the first firm limit on what computation can ever do.
+X Turing proved that no single procedure can tell, for every program and input, whether it will halt or run forever.
+M The proof imagines such a checker and builds a program that does the opposite of whatever the checker predicts about it, a contradiction. The result means some questions about software can never be fully automated. It was published in the same paper that introduced the Turing machine.
+R Halting problem ; Turing machine
+
+@ arch 2 g=12factor
+Q According to the Twelve-Factor App method, where should a service keep its configuration?
+A In environment variables
+O In constants in the source code | In the database schema | In the container image
+T Configuration is whatever differs between development, staging and production.
+X Twelve-factor apps read configuration from the environment, so the same build runs unchanged everywhere.
+M The method was written in 2011 by engineers at the hosting firm Heroku. Keeping settings and credentials out of the code means one build artefact can be promoted from test to production, and secrets do not end up in version control. In practice, platforms inject the values, often from a secrets manager.
+R Twelve-Factor App methodology
+
+@ arch 2 g=bluegreen
+Q In a blue-green deployment, how is a new version released?
+A Traffic is switched from the old environment to an identical new one
+O Servers are updated one at a time | Half the users are moved permanently | The database is copied every hour
+T Two complete production environments exist side by side.
+X Blue-green keeps two identical environments and moves all traffic to the new one in a single switch.
+M The idle environment receives the new version and is tested while the live one keeps serving users. Rolling back is as simple as switching the router again. The cost is running double capacity for a while, and database changes must work with both versions during the switch.
+R Blue–green deployment
+
+@ arch 2 g=scaling
+Q What is horizontal scaling?
+A Adding more machines to share the load
+O Giving one machine more memory and processors | Moving servers to a nearer region | Compressing responses
+T The alternative, making one server bigger, is called vertical scaling.
+X Scaling horizontally, or "scaling out", means adding more servers rather than a bigger server.
+M Vertical scaling is simple but hits a hardware ceiling and leaves a single point of failure. Scaling out has no fixed ceiling and survives the loss of a machine, but the application must cope with state spread across nodes. Stateless services behind a load balancer are the easiest thing to scale this way.
+R Scalability
+
+@ arch 2 g=cdn
+Q How does a content delivery network mainly reduce page load times?
+A It serves cached copies from locations close to each user
+O It compiles pages into machine code | It gives each user a private server | It blocks all advertisements
+T The delay it attacks comes from physical distance.
+X A CDN caches content at edge locations around the world, so requests travel a shorter distance.
+M Even at the speed of light in fibre, a round trip across an ocean costs over 100 milliseconds, and a page needs many round trips. Edge servers answer from nearby and take load off the origin. Modern CDNs also absorb denial-of-service attacks and run small pieces of application code at the edge.
+R Content delivery network
+
+@ arch 2 g=ratelimit
+Q What does a token bucket rate limiter allow that a strict fixed rate does not?
+A Short bursts, up to the size of the bucket
+O Unlimited requests for paying users | Requests without authentication | Slower responses under load
+T Tokens that are not spent can build up to a limit.
+X Tokens are added at a steady rate and saved up to a cap, so a client can spend several at once in a burst.
+M Each request removes a token; when the bucket is empty, requests are refused or delayed. The refill rate sets the long-term average and the bucket size sets the largest burst. The related leaky bucket smooths output to a constant rate instead.
+R Token bucket ; Rate limiting
+
+@ arch 3 g=locking
+Q How does optimistic locking detect that two users changed the same record?
+A It compares a version number or timestamp when saving
+O It locks the row as soon as it is read | It queues all writes through one thread | It merges both changes automatically
+T Nothing is blocked while the user is editing.
+X Each record carries a version; an update succeeds only if the version is still the one that was read.
+M If someone else saved first, the version no longer matches, the update affects no rows and the application asks the user to retry or merge. This suits systems where conflicts are rare, because readers never wait. Pessimistic locking, which holds a lock from read to write, suits frequent conflicts.
+R Optimistic concurrency control
+
+@ arch 3 g=sidecar
+Q In the sidecar pattern, where does a supporting function such as a proxy or log collector run?
+A In a separate container beside the service, sharing its lifecycle
+O Inside the service's own process as a library | On a central shared server | In the user's browser
+T The name comes from the small car attached to a motorcycle.
+X A sidecar is a helper container deployed alongside the main service and started and stopped with it.
+M It lets teams add networking, security or telemetry without changing the service's code or language. A service mesh places a proxy sidecar next to every service to handle encryption, retries and tracing. The price is more moving parts and extra memory for each instance.
+R Sidecar pattern ; Service mesh
+
+@ arch 3 g=dlq
+Q What is a dead letter queue for?
+A Holding messages that could not be processed, for inspection or retry
+O Storing messages for users who are offline | Archiving every message for audit | Delivering messages faster than the main queue
+T The name comes from undeliverable post.
+X Messages that keep failing are moved to a dead letter queue, so they neither block the main queue nor vanish.
+M Without one, a single malformed "poison" message can be retried forever and stall everything behind it. Moving it aside after a set number of attempts keeps the flow going. The queue needs an alarm and an owner, or it becomes a place where failures are quietly forgotten.
+R Dead letter queue
+
+@ arch 3 g=flags
+Q What do feature flags separate that are otherwise tied together?
+A Deploying code and releasing a feature to users
+O Reading data and writing data | Front-end work and back-end work | Testing and security review
+T The code can be live in production while nobody can see the feature.
+X A feature flag lets code ship switched off, so release becomes a separate decision from deployment.
+M Teams can merge small changes continuously, turn a feature on for a small percentage of users, and turn it off within seconds if something breaks. The debt is real: every flag doubles a code path, so finished flags should be removed on a schedule.
+R Feature toggle
+
+@ arch 3 g=rpo
+Q In disaster recovery planning, what does the recovery point objective (RPO) set?
+A The most data, measured in time, that may be lost
+O How long the service may stay down | The cost limit of a recovery | The number of backup sites
+T It is answered by how often you back up or replicate.
+X RPO is the acceptable amount of data loss, expressed as time: an RPO of one hour needs copies at least hourly.
+M Its partner, the recovery time objective, is how quickly service must be restored. The two are independent. Nightly backups give an RPO of up to 24 hours however fast you can restore them. Tighter targets cost more, so they should be set for each system by business impact.
+R Disaster recovery ; IT disaster recovery
+
+@ arch 3 g=adr
+Q What does an architecture decision record capture?
+A One significant decision, with its context and consequences
+O The full design of the system | Minutes of every team meeting | The list of open defects
+T It is short, and it is kept beside the code.
+X An ADR is a brief note recording a decision, why it was made, the options considered and what follows from it.
+M The format was popularised by Michael Nygard in 2011. Records are numbered and never rewritten; a later decision supersedes an earlier one. Their value appears months later, when someone asks why the system is the way it is and the people who chose have moved on.
+R Architectural decision
+
+@ arch 3 g=fallacies
+Q Which statement opens the well-known list of fallacies of distributed computing?
+A The network is reliable
+O Storage is free | Users read the manual | Code is self-documenting
+T Engineers new to distributed systems assume messages always arrive.
+X The first fallacy is "the network is reliable". Calls across a network can fail, hang or arrive twice.
+M The list was drawn up at Sun Microsystems in the 1990s, chiefly by Peter Deutsch. The others include zero latency, infinite bandwidth, a secure network and a single administrator. Designs that ignore them work in testing and fail in production, which is why timeouts, retries and idempotency exist.
+R Fallacies of distributed computing
+
+@ arch 3 g=shiftleft
+Q What does "shift left" mean in software delivery?
+A Doing testing and security checks earlier in the process
+O Moving servers to a cheaper region | Handing operations to the vendor | Reducing the size of each team
+T Picture the delivery pipeline drawn as a line from idea to production.
+X Shifting left moves testing, security and quality work towards the start, where problems are cheaper to fix.
+M A defect found while writing code costs minutes; the same defect found in production can cost days and reputation. In practice it means automated tests on every commit, security scanning in the pipeline and developers owning quality. It does not remove the need for monitoring once the software is live.
+R Shift-left testing
+
+@ arch 3 g=replica
+Q An application reads from a database replica just after writing to the primary and gets the old value. What is this called?
+A Replication lag causing a stale read
+O A deadlock | A phantom write | A split brain
+T The copy had not yet received the change.
+X With asynchronous replication, a replica can be slightly behind, so a read may miss a write that just happened.
+M Common remedies are to read your own writes from the primary for a short time, to wait until the replica has caught up to a known position, or to use synchronous replication at a cost in speed. The right choice depends on whether a user briefly seeing old data matters.
+R Replication (computing) ; Eventual consistency
+
+@ arch 4 g=raft
+Q In the Raft consensus algorithm, what must a candidate obtain to become leader?
+A Votes from a majority of the cluster
+O Votes from every node | The lowest network delay | Approval from the previous leader
+T With five nodes, three is enough.
+X A candidate becomes leader for a term when a majority of nodes vote for it.
+M Requiring a majority means two leaders can never be elected in the same term, because any two majorities overlap. A five-node cluster therefore tolerates two failures. Raft was designed in 2014 by Diego Ongaro and John Ousterhout to be easier to understand than Paxos, and it underlies etcd and Consul.
+R Raft (algorithm)
+
+@ arch 4 g=crdt
+Q What can conflict-free replicated data types (CRDTs) do that ordinary replicated data cannot?
+A Merge concurrent edits from different replicas without coordination
+O Guarantee one global order of all writes | Encrypt data on every node | Compress data without loss
+T They are behind many collaborative editors that work offline.
+X CRDTs are structures whose merge operation always converges, whatever order updates arrive in.
+M Each replica accepts writes locally and syncs later. Because the merge is commutative, associative and idempotent, all replicas reach the same state with no locking and no central server. The cost is extra metadata and data models limited to what can merge cleanly, such as counters, sets and text sequences.
+R Conflict-free replicated data type
+
+@ arch 4 g=hexagonal
+Q In hexagonal architecture, also called ports and adapters, what does the core domain logic depend on?
+A Nothing outside itself; the outside world plugs in through ports
+O The database schema | The web framework | The message broker
+T Dependencies point inwards.
+X The core defines ports, and adapters for databases, user interfaces and other systems implement them.
+M Alistair Cockburn described the pattern in 2005. Because the domain knows nothing of the technology around it, the same logic can be driven by a web request, a test or a batch job, and a database can be replaced by writing a new adapter. Clean and onion architecture follow the same rule.
+R Hexagonal architecture (software)
+
+@ arch 4 g=exactlyonce
+Q How is "exactly-once" processing usually achieved in practice in messaging systems?
+A At-least-once delivery combined with idempotent handling
+O Sending each message a single time and hoping | Using only one consumer | Turning off acknowledgements
+T The effect happens once even if the message arrives twice.
+X Messages may be delivered more than once; consumers make repeats harmless, so the outcome is as if each arrived once.
+M True exactly-once delivery across a network is impossible, because a sender cannot tell a lost message from a lost acknowledgement. So systems retry and the consumer deduplicates, for example by recording message identifiers in the same transaction as its work. Marketing material often blurs this distinction.
+R Idempotence ; Message queue
+
+@ arch 4 g=sharding
+Q What problem does a poorly chosen shard key most often cause?
+A A hot shard that receives most of the traffic
+O Longer backups | Loss of encryption | Slower compilation
+T Imagine splitting customers by country when most are in one country.
+X If the key spreads data unevenly, one shard carries a disproportionate load and becomes the bottleneck.
+M Keys that grow in one direction, such as timestamps or sequential identifiers, send every new write to the same shard. Hashing the key spreads load evenly but makes range queries expensive. Changing the key later means moving most of the data, so it is one of the harder decisions to reverse.
+R Shard (database architecture)
+
+@ arch 4 g=wal
+Q What is the purpose of a write-ahead log in a database?
+A To record changes durably before they are applied, so they survive a crash
+O To make queries run in parallel | To hide data from administrators | To compress old tables
+T After a power cut, the database replays it.
+X Changes are written to the log first; after a crash the database replays the log to restore a consistent state.
+M Appending to a log is a fast sequential write, while updating data pages in place is slow and scattered. So the log is flushed at commit and the pages are updated later. The same log can be shipped to replicas, which is how PostgreSQL streaming replication works.
+R Write-ahead logging
+
+@ arch 4 g=stampede
+Q A popular cache entry expires and hundreds of requests rebuild it at once. What is this called?
+A A cache stampede
+O A cold start | A memory leak | A race to idle
+T The image is a herd all running through one gate.
+X When a hot key expires, many requests miss together and all hit the database, which can overload it.
+M Remedies include letting only one request rebuild while others wait or serve the stale value, adding random jitter to expiry times so keys do not expire together, and refreshing popular entries before they expire. The same pattern at system scale is called the thundering herd.
+R Cache stampede ; Thundering herd problem
+
+@ arch 4 g=ddd
+Q In domain-driven design, what is a bounded context?
+A A boundary within which one model and its terms have a single meaning
+O A limit on the number of microservices | A database with a size quota | A network zone behind a firewall
+T "Customer" can mean different things to sales and to support.
+X A bounded context is the explicit boundary inside which a particular domain model applies consistently.
+M Eric Evans introduced the idea in his 2003 book. Large organisations do not share one model of the business, and forcing one produces a tangle. Drawing contexts, and deciding how they translate between each other, often gives better service boundaries than splitting by technical layer.
+R Domain-driven design
+
+@ arch 5 g=flp
+Q What does the FLP impossibility result of 1985 say about consensus?
+A In an asynchronous system, no deterministic algorithm can guarantee agreement if even one process may fail
+O Consensus needs at least seven nodes | Consensus is impossible over the internet | Consensus requires synchronised atomic clocks
+T The trouble is telling a crashed process from a very slow one.
+X Fischer, Lynch and Paterson proved that with no timing assumptions, one possible crash is enough to prevent guaranteed consensus.
+M Real systems get around it by weakening an assumption. Paxos and Raft stay safe always but may stall while the network misbehaves, relying on timeouts to make progress eventually. Others use randomness. The result explains why consensus algorithms speak of safety and liveness separately.
+R Consensus (computer science) ; Paxos (computer science)
+
+@ arch 5 g=linearizable
+Q What does linearizability guarantee that serializability alone does not?
+A Each operation appears to take effect at one moment, in real-time order
+O Transactions never abort | Data is encrypted in transit | Queries finish within a set time
+T It concerns what a client sees once a write has been acknowledged.
+X Linearizability means that once an operation completes, every later operation sees its effect.
+M Serializability is about transactions over many objects: the outcome matches some serial order, but not necessarily the order in which they really happened. Linearizability is about single operations and respects real time. A system offering both is called strictly serializable, the standard Google's Spanner aims for.
+R Linearizability ; Serializability
+
+@ arch 5 g=vectorclock
+Q What are vector clocks used for in distributed data stores?
+A Detecting whether two updates are causally ordered or concurrent
+O Synchronising server clocks to the millisecond | Scheduling batch jobs | Measuring network speed
+T Each node keeps a counter for every node it knows of.
+X A vector clock shows whether one version descends from another or whether they were written independently.
+M Each update carries a list of counters, one per node. If every counter in one version is at least as large as in the other, it is the newer one. If neither dominates, the writes were concurrent and must be reconciled. Amazon's Dynamo paper of 2007 made the technique widely known.
+R Vector clock ; Dynamo (storage system)
+
+@ arch 5 g=backoff
+Q Why is random jitter added to exponential backoff when clients retry?
+A So that clients which failed together do not all retry at the same instant
+O To make the retries harder to trace | To use less memory | To satisfy encryption standards
+T Without it, the retries arrive in synchronised waves.
+X Jitter spreads retries over time, so a recovering service is not hit by every client at once.
+M After an outage, clients using the same backoff schedule retry in lockstep and can knock the service over again. Choosing each wait at random within the backoff window flattens the peaks. Engineers at Amazon showed that "full jitter" both lowers load and finishes the work sooner.
+R Exponential backoff

@@ -31,9 +31,9 @@ const rideName=k=>k==='am'?'To work':'Home';
 function switcher(){return `<div class="switch" role="group" aria-label="Views">${HVS.map(v=>`<button data-act="hv" data-v="${v}" aria-pressed="${HV===v&&!HD}">${v[0].toUpperCase()+v.slice(1)}</button>`).join('')}</div>`}
 function questChip(d,label){return questFor(d)?`<span class="pill">${GL.check}${label}: ready</span>`:`<span class="pill dash">${label}: not yet</span>`}
 function questRow(){const t=today(),miss=!questFor(t)||!questFor(addDays(t,1));
-  return `<div class="chipsrow"><span class="kicker" style="font-size:.75rem">AI quest</span>${questChip(t,'Today')}${questChip(addDays(t,1),'Tomorrow')}</div>
-   ${miss?(online()?(relayReady()?'<p class="note">Missing quests download by themselves while you have signal.</p>':'<button class="btn dash wide" data-act="getquest">Get the AI quests · needs signal</button>')
-     :'<p class="note">The AI quest needs signal. Until then, rides use built-in questions.</p>'):''}`}
+  return `<div class="chipsrow"><span class="kicker" style="font-size:.75rem">Daily quest</span>${questChip(t,'Today')}${questChip(addDays(t,1),'Tomorrow')}</div>
+   ${miss?(online()?(relayReady()?'<p class="note">Missing quests download by themselves while you have signal.</p>':'<button class="btn dash wide" data-act="getquest">Get the daily quests · needs signal</button>')
+     :'<p class="note">Looking for new packs needs signal. Until then, rides use the questions on this phone.</p>'):''}`}
 function startCta(){const up=nextUp();if(up.preview)return mainBtn('tab','Both rides done · Open the Arcade','data-v="arcade"');
   const started=plan(up.k).some(id=>day().rides[up.k][id]);return mainBtn('start',(started?'Continue ':'Start ')+rideName(up.k),`data-k="${up.k}"`)}
 function viewHome(){if(HD)return viewDay(HD,true);return HV==='today'?viewDay(today()):HV==='week'?viewWeek():viewNow()}
@@ -45,8 +45,9 @@ function viewNow(){const up=nextUp(),info=stageInfo(up.id,up.k,up.d),p=plan(up.k
     <div class="pills"><span class="pill">${esc(info.tp)}</span><span class="pill">${esc(info.ty)}</span><span class="pill">${info.min} min</span><span class="pill line">+${info.xp} XP</span></div>
     <div class="segbar" role="img" aria-label="Stage ${i+1} of ${p.length}">${p.map(id=>`<span class="${dn(id)?'done':id===up.id?'next':''}"></span>`).join('')}</div>
     <p class="note">Stage ${i+1} of ${p.length} · ${left} min left in this ride</p></section>
+   ${freshStrip()}
    <div class="strip">${after?ico(after.ic,40):ico('ride',40)}<div class="grow"><p class="kicker" style="font-size:.75rem">${after?'Then':'After this'}</p><b>${after?esc(after.n)+' · '+after.min+' min':'This ride is complete'}</b></div><button class="link" data-act="hv" data-v="today">Full day</button></div>
-   ${questRow()}`,
+   ${goalRing()}${questRow()}`,
    up.preview?mainBtn('tab','Both rides done · Open the Arcade','data-v="arcade"'):mainBtn('start',started?'Continue':'Start',`data-k="${up.k}"`)]}
 /* The full programme of one day. Today can be played; past days show what was done; future days show the plan (FR-2.08, FR-2.12). */
 function viewDay(d,fromWeek){const t=today(),isT=d===t,past=d<t,D0=S.days[d],k0=kind();let nextK=null;if(isT){nextK=nextStage(k0)?k0:nextStage(k0==='am'?'pm':'am')?(k0==='am'?'pm':'am'):null}
@@ -60,14 +61,14 @@ function viewDay(d,fromWeek){const t=today(),isT=d===t,past=d<t,D0=S.days[d],k0=
       return `<li>${isT&&!isDone?`<button class="stage${id===nx?' next':''}" data-act="stage" data-id="${id}" data-k="${k}" aria-label="${esc(inf.n)}, ${ms[j]} minutes, ${id===nx?'next':'to come'}">${inner}</button>`:`<div class="stage${isDone?' done':''}">${inner}</div>`}</li>`}).join('')}</ol>
       ${isT&&!rdone&&k!==nextK&&p.some(id=>!dn(id))?`<div class="row" style="justify-content:flex-end;padding:0 8px"><button class="link" data-act="start" data-k="${k}">${done?'Continue':'Start'} ${rideName(k)}</button></div>`:''}</section>`};
   const qs=isT?todayQuests():[],DD=isT?day():null;const qd=qs.filter(q=>DD.q[q.id]).length;
-  const ai=past?'':d===t||d===addDays(t,1)?(questFor(d)?`<span class="pill">${GL.check}AI quest on this phone</span>`:`<span class="pill dash">AI quest not yet</span>`):`<span class="pill dash">AI quest arrives ${DOW[dow(addDays(d,-1))]}</span>`;
+  const ai=past?'':d===t||d===addDays(t,1)?(questFor(d)?`<span class="pill">${GL.check}Daily quest on this phone</span>`:`<span class="pill dash">Daily quest not yet</span>`):`<span class="pill dash">Daily quest arrives ${DOW[dow(addDays(d,-1))]}</span>`;
   const mins=rides.length*S.len;
   return[`${fromWeek?`<button class="link" data-act="hvback" style="align-self:flex-start;padding:0">${GL.back}&nbsp;Week</button>`:switcher()}
    ${head2(`${dlabel(d)} · ${rides.length} ride${rides.length>1?'s':''} · ${mins} min`,isT?'Today':relDay(d))}
    ${rides.map(card).join('')}
    <div class="chipsrow">${ai}${isT?`<span class="pill">Daily quests ${qd} of 3</span>`:''}${past&&D0?`<span class="pill">${D0.xp||0} XP earned</span>`:''}${!isT&&!past&&isRest(d)?'<span class="pill dash">Optional day</span>':''}</div>
    ${isT?`<section class="panel" aria-label="Today’s quests"><div class="spread"><h2>Today’s quests</h2><span class="small muted">+25 XP each</span></div>${qs.map(q=>{const dn=!!DD.q[q.id],pr=q.p?q.p(DD.c):null;return `<div class="quest${dn?' done':''}"><span class="ck">${dn?GL.checkBig.replace(/width="22" height="22"/,'width="12" height="12"'):''}</span><span class="qn grow">${esc(q.n)}</span>${pr&&!dn?`<span class="small muted">${Math.min(pr[0],pr[1])} of ${pr[1]}</span>`:dn?'<span class="sr">done</span>':''}</div>`}).join('')}</section>`:''}
-   ${isT&&!questFor(t)&&online()&&!relayReady()?'<button class="btn dash wide" data-act="getquest">Get the AI quests · needs signal</button>':''}`,
+   ${isT&&!questFor(t)&&online()&&!relayReady()?'<button class="btn dash wide" data-act="getquest">Get the daily quests · needs signal</button>':''}`,
    isT?startCta():fromWeek?`<button class="main" data-act="hvback">Back to the week</button>`:'']}
 function viewWeek(){const t=today(),mon=addDays(t,-((dow(t)+6)%7)),days=Array.from({length:7},(_,i)=>addDays(mon,i));const a=new Date(parse(days[0])),b=new Date(parse(days[6]));
   const range=a.getUTCMonth()===b.getUTCMonth()?`${a.getUTCDate()} to ${b.getUTCDate()} ${MONTHS[b.getUTCMonth()]}`:`${a.getUTCDate()} ${MON[a.getUTCMonth()]} to ${b.getUTCDate()} ${MON[b.getUTCMonth()]}`;
@@ -77,7 +78,7 @@ function viewWeek(){const t=today(),mon=addDays(t,-((dow(t)+6)%7)),days=Array.fr
     if(isT){sub=`${S.len*2} min · ${rd} of 2 rides done`;st='<span class="pill solid" style="min-height:24px">Today</span>'}
     else if(past){sub=D0&&(rd||D0.xp)?`${rd} ride${rd===1?'':'s'} done · ${D0.xp||0} XP`:'No rides';
       st=counts(d)?`${GL.check}Done`:S.frozen[d]?'Freeze used':d<S.start?'Before you joined':rest?'<span class="pill dash">Optional</span>':'Missed'}
-    else{sub=`${(rest?1:2)*S.len} min · ${d===tm?(questFor(d)?'AI quest ready':'AI quest not yet'):'quest arrives '+DOW[dow(addDays(d,-1))]}`;st=rest?'<span class="pill dash">Optional</span>':'Planned'}
+    else{sub=`${(rest?1:2)*S.len} min · ${d===tm?(questFor(d)?'Daily quest ready':'Daily quest not yet'):'quest arrives '+DOW[dow(addDays(d,-1))]}`;st=rest?'<span class="pill dash">Optional</span>':'Planned'}
     return `<li><button class="dayrow${isT?' today':''}" data-act="openday" data-d="${d}"${isT?' aria-current="date"':''}><span class="d"><span>${DOW[x.getUTCDay()]}</span><b>${x.getUTCDate()}</b></span><span class="t"><b>${esc(title)}</b><span>${esc(sub)}</span></span><span class="s">${st}</span></button></li>`};
   return[`${switcher()}${head2(range,'This week',`<span class="pill line lg" style="margin-bottom:4px">${s}-day streak</span>`)}
    <ol class="days">${days.map(row).join('')}</ol>
@@ -143,13 +144,14 @@ function libOpen(id){const r=LIB.get(id);if(!r)return;const it=itemById(id)||{id
   const T=TOP[it.t]||TOP.know,short=it.x||('The answer is '+it.a+'.'),long=it.more||'',can=itemPlayable(id),inDeck=!!S.deck[id];
   openSheet('Library');G.plain=true;G.say={};G.lib=id;G.sayLabel='Read the question and answer aloud';G.sayHead=()=>{const rd=S.voice.read,t=[];if(rd.q){if(it.qfa)t.push(it.qfa);t.push(it.q)}if(rd.a)t.push(it.a);return t};
   const fa=v=>it.optfa?`<span class="fa" lang="fa" dir="rtl">${esc(v)}</span>`:mixed(v);
-  body(`<div class="qmeta"><span class="tp">${ico(TICON[it.t]||'quiz',34)}${esc(T.n)}</span><span class="pill">${r.src==='ai'?'AI quest':r.src==='old'?'Fresh pack':'Built-in'}</span></div>
+  body(`<div class="qmeta"><span class="tp">${ico(TICON[it.t]||'quiz',34)}${esc(T.n)}</span><span class="pill">${r.feed?'New pack':r.src==='ai'?'AI quest':r.src==='old'?'Fresh pack':'Built-in'}</span>${it.lvl?lvChip(it):''}</div>
    ${it.qfa?`<div class="bigfa" lang="fa">${esc(it.qfa)}</div>`:''}<h1 class="qtext sm">${mixed(it.q)}</h1>
    <div class="qa"><p class="q">Your last answer</p><p class="a" style="font-size:1.0625rem">${r.lastAns?fa(r.lastAns)+' · '+(r.lastOk?'<span class="lime">Right</span>':'<span class="warn">Wrong</span>'):r.lastOk===true?'<span class="lime">Right</span>':r.lastOk===false?'<span class="warn">Wrong</span>':'Not recorded before version 2.0'}</p>
     <p class="q" style="margin-top:8px">Correct answer</p><p class="a">${fa(it.a)}</p></div>
    ${can?`<div class="tipbox"><p class="label">Tip</p><p>${mixedBlock(tipFor(it))}</p></div>`:''}
    <section class="xcard"><div class="xh"><h2 class="label">In short</h2>${spk('short',[short],'Read the short explanation aloud')}</div><p>${mixedBlock(short)}</p></section>
-   ${long?`<section class="xcard"><div class="xh"><h2 class="label">More</h2>${spk('long',[long],'Read the longer explanation aloud')}</div><p class="long">${mixedBlock(long)}</p></section>`:''}
+   ${long?`<section class="xcard"><div class="xh"><h2 class="label">More</h2>${spk('long',[long],'Read the longer explanation aloud')}</div><p class="long">${mixedBlock(long)}</p>${readLinks(it)}</section>`:''}
+   ${digBtn(id)?`${digBtn(id)}<span id="digslot"></span>`:''}
    <section class="panel"><h2>Past attempts</h2>${r.old?`<p class="small muted">Answered ${r.n} time${r.n===1?'':'s'} in all. Dates and results of each attempt are recorded from version 2.0.</p>`:''}
     ${r.at.length?`<ul class="plain">${r.at.slice(-12).reverse().map(a=>`<li class="spread small"><span>${dlabel(a[0])}</span><span>${a[1]?'<span class="lime">Right</span>':'<span class="warn">Wrong</span>'}${a[2]?' · tip used':''}</span></li>`).join('')}</ul>`:'<p class="small muted">No dated attempts yet.</p>'}</section>
    <div class="pair"><button class="btn" data-act="todeck" ${inDeck?'disabled':''}>${inDeck?'In your deck':'Add to deck'}</button>${askBtn(it)}</div>
@@ -165,6 +167,7 @@ function viewProgress(){const T=totalXP(),L=lvl(T,120),acc=S.stats.ans?Math.roun
    <div class="pbar" style="height:8px"><i style="width:${Math.round(L.pct*100)}%"></i></div><p class="note">${L.need} XP to level ${L.n+1}${nr?` · next rank: ${esc(nr[1])} at level ${nr[0]}`:''}</p>
    <div class="stats"><div class="stat"><b>${streak()}</b><span>day streak · best ${S.bestStreak}${S.freezes?` · ${S.freezes} freeze${S.freezes>1?'s':''}`:''}</span></div><div class="stat" style="display:flex;gap:10px;align-items:center">${ring(D0.xp,S.goal,44)}<div><b style="font-size:1.25rem">${D0.xp}</b><span>of ${S.goal} XP today</span></div></div>
     <div class="stat"><b>${acc}%</b><span>accuracy · ${S.stats.ans} answers</span></div><div class="stat"><b>${S.stats.rides}</b><span>rides · ${Object.keys(S.badges).length} of ${BADGES.length} badges</span></div></div>
+   <section class="panel"><h2>Question level by topic</h2><p class="small muted">Right answers without a tip raise a topic’s level. Harder questions earn more XP.</p>${levelsRow()}</section>
    <section class="panel"><h2>Skills</h2>${Object.keys(SK).map(k=>{const v=S.xp[k]||0,l=lvl(v,60);return `<div class="skill"><div class="spread"><span class="row" style="gap:8px">${ico(TICON[k]||'quiz',26)}${esc(SK[k].n)}</span><span class="small muted">Level ${l.n} · ${v} XP</span></div><div class="pbar"><i style="width:${Math.round(l.pct*100)}%"></i></div></div>`}).join('')}</section>
    <section class="panel"><h2>Last 7 days</h2><div class="bars" role="img" aria-label="XP for each of the last seven days">${wk.map((v,i)=>`<div><i class="${v>=S.goal?'goal':''}" style="height:${Math.round(v/mx*70)+2}px"></i><span class="small muted">${DOW[dow(addDays(t,i-6))][0]}</span></div>`).join('')}</div>
     <div class="spread small"><span class="muted">Daily goal</span><div class="seg" role="group" aria-label="Daily goal">${[100,150,250].map(g=>`<button aria-pressed="${S.goal===g}" data-act="goal" data-v="${g}">${g}</button>`).join('')}</div></div></section>
@@ -216,9 +219,9 @@ function renderOB(){const o=OB;const back=o.step>(D.welcomed?1:0)?`<button class
    <label class="setrow"><span class="grow"><b>Weekends are optional</b><span class="s">They never break your streak</span></span><input type="checkbox" id="obrest" ${o.rest?'checked':''}></label>
    <span class="grow"></span><button class="main" data-act="obdone">Start my first ride${GL.arrow}</button>`)}
 function obCreate(){const o=OB;const id='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-  S=norm({v:DATA,name:o.name.trim()||'Me',color:o.color,topics:o.topics,len:o.len,rest:o.rest,goal:o.goal},id);
+  S=norm({v:DATA,news:NEWS,name:o.name.trim()||'Me',color:o.color,topics:o.topics,len:o.len,rest:o.rest,goal:o.goal},id);
   D.profiles.push({id,name:S.name,color:S.color});D.last=id;D.welcomed=true;saveDevice();save();OB=null;hideLayer();HV='now';HD=null;
-  loadStore(id).then(()=>{if(location.hash!=='#ride')location.hash='#ride';route();toast('Welcome aboard, '+firstName()+'!')})}
+  Promise.all([loadStore(id),loadFeed()]).then(()=>{if(!S||S.id!==id)return;seedLevels();save();if(location.hash!=='#ride')location.hash='#ride';route();toast('Welcome aboard, '+firstName()+'!');ensureQuests().then(()=>hunt())})}
 
 /* picker + PIN */
 function showPicker(){S=null;Voice.stop();renderTop();$('#app').innerHTML='';$('#cta').innerHTML='';layer(`${brandRow}<h1>Who is riding?</h1>
@@ -241,13 +244,14 @@ function pinPress(v){if(PIN.buf.length>=4)return;PIN.buf+=v;renderPin();if(PIN.b
 let BAK=null;
 async function openProfile(id,unlocked){const m=D.profiles.find(p=>p.id===id);if(!m)return showPicker();if(m.pin&&!unlocked)return pinPad(id,'enter');
   const raw=readLS(pkey(id));S=norm(raw,id);if(!S.name)S.name=m.name||'';if(!S.color)S.color=m.color;D.last=id;saveDevice();hideLayer();$('#pinlayer').hidden=true;HV='now';HD=null;BAK=null;
-  await Promise.race([loadStore(id),new Promise(r=>setTimeout(r,2500))]);if(!S||S.id!==id)return;
+  await Promise.race([Promise.all([loadStore(id),loadFeed()]),new Promise(r=>setTimeout(r,2500))]);if(!S||S.id!==id)return;
   try{BAK=await Store.get('bak',id);if(BAK&&BAK.at<Date.now()-30*864e5){await Store.del('bak',id);BAK=null}}catch(e){}
   if(raw&&S.v<DATA){if(!BAK){BAK={k:id,pid:id,at:Date.now(),from:raw.ver||'1.0.0',state:JSON.parse(JSON.stringify(raw))};try{await Store.put('bak',BAK)}catch(e){}}upgrade(S)}
   if(!S||S.id!==id)return;
   if(S.lib<DATA&&storeReady)await buildLibrary();
-  if(!S||S.id!==id)return;applyFreeze();save();route();
-  purgeOld();ensureQuests();checkStorage();if(S.tour<DATA)showTour(0)}
+  if(!S||S.id!==id)return;seedLevels();applyFreeze();save();route();
+  purgeOld();ensureQuests().then(()=>hunt());checkStorage();
+  if(S.tour<DATA){S.news=NEWS;save();showTour(0)}else if(S.news!==NEWS)showNews()}
 /* NFR-08: when the phone's storage for the app is nearly full, warn and offer a backup. */
 async function checkStorage(){const f=await Store.fullness();if(f!=null&&f>=.9)storeTrouble()}
 
@@ -282,7 +286,7 @@ function shareCard(){layer(`<div class="spread"><span></span><button class="roun
 const TOUR=[[['ride','progress','library'],'A new look, built for the Tube','One clear action on every screen, big enough for one thumb. New 3D icons, each with its name beside it. A small marker shows when you are offline and that everything still works.'],
  [['deck','quiz','breathing'],'Now, Today and Week','Now shows your next exercise and starts it with one tap. Today lists both rides, stage by stage. Week shows what you have done and what is planned. Tap or swipe to switch.'],
  [['quiz','tech','talk'],'A daily AI quest, explained and read aloud','New questions written by Claude, with today and tomorrow kept on your phone. Every question has a tip, a short explanation and a longer one. The Library keeps every question you have met. Nothing you had before was lost.']];
-function showTour(i){const c=TOUR[i];layer(`${brandRow}<p class="kicker">What’s new in version ${VERSION.split('.').slice(0,2).join('.')} · ${i+1} of ${TOUR.length}</p><div class="tourart">${c[0].map(n=>ico(n,96)).join('')}</div><h1>${esc(c[1])}</h1><p>${esc(c[2])}</p>
+function showTour(i){const c=TOUR[i];layer(`${brandRow}<p class="kicker">What’s new in version 2 · ${i+1} of ${TOUR.length}</p><div class="tourart">${c[0].map(n=>ico(n,96)).join('')}</div><h1>${esc(c[1])}</h1><p>${esc(c[2])}</p>
   <span class="grow"></span><div class="tourdots" aria-hidden="true">${TOUR.map((_,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</div>
   <button class="main" data-act="tournext" data-i="${i}">${i<TOUR.length-1?'Next':'Start riding'}${GL.arrow}</button>${i<TOUR.length-1?'<button class="btn ghost wide" data-act="tourskip">Skip</button>':''}`)}
 function endTour(){if(S){S.tour=DATA;save()}hideLayer();render()}
@@ -300,12 +304,15 @@ function viewMe(){const m=D.profiles.find(p=>p.id===S.id)||{};const t=today();co
   <section class="panel"><h2>My commute</h2><div class="spread"><span>Ride length</span><div class="seg" role="group" aria-label="Ride length">${[10,20,30].map(x=>`<button aria-pressed="${S.len===x}" data-act="len" data-v="${x}">${x} min</button>`).join('')}</div></div>
    <div class="spread"><span>Daily goal</span><div class="seg" role="group" aria-label="Daily goal">${[100,150,250].map(g=>`<button aria-pressed="${S.goal===g}" data-act="goal" data-v="${g}">${g}</button>`).join('')}</div></div>
    <label class="setrow"><span class="grow"><b>Weekends are optional</b><span class="s">They never break my streak</span></span><input type="checkbox" id="restwk" ${S.rest?'checked':''}></label></section>
-  <section class="panel"><h2>Daily AI quest</h2><div class="chipsrow">${questChip(t,'Today')}${questChip(addDays(t,1),'Tomorrow')}</div>
-   <p class="small muted">${relayReady()?'This copy of the app asks Claude directly. Missing quests download by themselves whenever you open the app with signal.':relayOn()?'Enter the passcode you were given and quests will download by themselves.':'One request and one paste in your Claude app put today’s and tomorrow’s quests on your phone. Open the app with signal once a day to stay ahead.'} Unanswered AI questions are removed after ${KEEPDAYS} days; answered ones are kept for good.</p>
+  <section class="panel"><h2>New questions</h2><div class="chipsrow">${questChip(t,'Today')}${questChip(addDays(t,1),'Tomorrow')}</div>
+   <p class="small muted">${FEED.size?`${FEED.size} pack questions are on this phone, ${[...FEED.values()].filter(x=>S.topics.includes(x.t)&&!met(x.id)).length} of them still new to you.`:'No question packs are on this phone yet.'} The app looks for new packs whenever it has signal, and builds each day’s quest of ${QSIZE} from them. A question you have answered is not asked again; misses come back in your deck.</p>
+   <button class="btn" data-act="huntnow" ${online()?'':'disabled'}>Look for new packs${online()?'':' · needs signal'}</button>
+   <p class="small muted">${relayReady()?'This copy of the app asks Claude directly. Missing quests download by themselves whenever you open the app with signal.':relayOn()?'Enter the passcode you were given and quests will download by themselves.':'If the packs ever run out, a quest can still be made with one request and one paste in your Claude app.'} Unanswered AI questions are removed after ${KEEPDAYS} days; answered ones are kept for good.</p>
    ${relayOn()?`<label class="field" for="rpass">Claude passcode<input type="text" id="rpass" value="${esc(D.relayPass||'')}" autocomplete="off"></label><button class="btn" data-act="rpsave">Save passcode</button>`:''}
-   ${questFor(t)&&questFor(addDays(t,1))?'':`<button class="btn" data-act="getquest" ${online()?'':'disabled'}>Get the AI quests${online()?'':' · needs signal'}</button>`}</section>
+   ${questFor(t)&&questFor(addDays(t,1))?'':`<button class="btn" data-act="getquest" ${online()?'':'disabled'}>Get the daily quests${online()?'':' · needs signal'}</button>`}</section>
   <section class="panel"><h2>People on this phone</h2><p class="small muted">Everything stays on this phone: no accounts, no adverts, no tracking. Each person has their own topics, deck, Library and voice. A PIN stops others opening your profile by mistake.</p>
    <div class="row"><button class="btn" data-act="switch">Switch person</button><button class="btn" data-act="newperson">Add a person</button>${m.pin?`<button class="btn" data-act="pinoff">Remove my PIN</button>`:`<button class="btn" data-act="pinset">Add a PIN</button>`}</div></section>
+  ${accessPanel()}
   <section class="panel"><h2>Backup</h2><p class="small muted">A backup holds your progress, deck, voice settings, answer history and answered AI questions. Use it to move to a new phone or to keep your progress safe.${Store.isPersistent()?'':' This browser is in a private mode, so the Library may not be kept: save a backup.'}</p>
    <div class="row"><button class="btn" data-act="backup">Save a backup</button><button class="btn" data-act="restore">Restore from a backup</button></div>
    ${BAK?`<p class="small muted">A copy of your data as it was in version ${esc(BAK.from)} is kept on this phone until ${esc(dlabel(ymd(new Date(BAK.at+30*864e5))))}.</p><button class="btn${bakArm?' danger':''}" data-act="bakrestore">${bakArm?'Tap again to go back to that copy':'Go back to that copy'}</button>`:''}</section>
@@ -313,6 +320,8 @@ function viewMe(){const m=D.profiles.find(p=>p.id===S.id)||{};const t=today();co
   <section class="panel"><h2>How it works</h2>
    ${help('Now, Today and Week','Now shows your next exercise with one Start button. Today lists both rides stage by stage, and you can start either. Week shows the seven days from Monday; tap a day for its programme. Tap the switch at the top or swipe sideways to move between them.')}
    ${help('Tips and explanations','Before you answer, Show a tip gives one line to reason with and halves the XP for that question. After every answer you get a short explanation, and Tell me more opens a longer one. Both are stored on your phone.')}
+   ${help('New questions every week','Whenever the app has signal it looks for new question packs and keeps them on your phone. A question you have answered is not asked again; misses come back in your deck. Every question has a level from 1, Warm-up, to 5, Master, and so has each of your topics: right answers without a tip raise it, and harder questions earn more XP.')}
+   ${help('Dig deeper','With an access code from the person who shared the app, the Dig deeper button asks Claude for tips and further reading on a question. What comes back is saved in your Library.')}
    ${help('The daily AI quest','Each day Claude writes '+QSIZE+' new questions for your topics and level. The app keeps today’s and tomorrow’s quests on your phone, so you can play in a tunnel. Without a quest, rides use built-in questions and say so.')}
    ${help('The Library','Every question you have met is listed in the Library with your last answer. Search by word, or filter by topic, date, right, wrong and saved. Open one to read it again, try it again or add it to your deck.')}
    ${help('Voice','In Voice you choose an English and a Persian voice from the ones on your phone, the speed, and what is read. Tap a speaker to listen; tap it again to stop. It works with no signal.')}
@@ -347,7 +356,7 @@ function registerSW(){if(!('serviceWorker' in navigator)||location.protocol==='f
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;if(OB&&OB.step===0)renderOB();else if(S&&view==='me')render()});
 window.addEventListener('appinstalled',()=>{deferredPrompt=null;toast('Installed. Open it from your Home Screen.');if(OB)renderOB();else if(S)render()});
 /* Back at the front or back online: look for a new version and fetch any missing quest (FR-1.05). */
-function wake(){if(SWREG&&online())try{SWREG.update()}catch(e){}if(S){ensureQuests();if(!G&&!OB)render()}}
+function wake(){if(SWREG&&online())try{SWREG.update()}catch(e){}if(S){ensureQuests();hunt();if(!G&&!OB)render()}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')wake();else Voice.stop()});
 window.addEventListener('online',wake);
 window.addEventListener('offline',()=>{if(S&&!G)render();else renderTop()});
@@ -421,6 +430,10 @@ document.addEventListener('click',e=>{if(e.target.closest('#cele')){endCele();re
   case 'layerclose':return hideLayer();
   case 'tournext':{const i=+t.dataset.i;return i<TOUR.length-1?showTour(i+1):endTour()}
   case 'tourskip':return endTour();
+  case 'newsdone':if(S){S.news=NEWS;save()}hideLayer();return render();
+  case 'dig':return digDeeper(t.dataset.id);
+  case 'acsave':return accessSave();
+  case 'huntnow':t.disabled=true;t.textContent='Looking…';return hunt(true).then(n=>{if(!n)toast('No new packs yet. New ones arrive each week.');if(S&&view==='me'&&!G)render()});
   case 'tourshow':return showTour(0);
   case 'vsample':Voice.sample(t.dataset.l,t.dataset.u,S.voice);return;
   case 'vall':voiceAll=true;return render();

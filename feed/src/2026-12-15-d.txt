@@ -1,0 +1,398 @@
+# Commute Quest question pack: music and sport
+# date: 2026-12-15
+
+@ music 1 g=vivaldi
+Q Who composed The Four Seasons?
+A Antonio Vivaldi
+O Johann Sebastian Bach | Wolfgang Amadeus Mozart | Franz Schubert
+T He was a red-haired priest in Venice.
+X Vivaldi published The Four Seasons in 1725: four violin concertos, one for each season.
+M Each concerto came with a sonnet describing what the music paints: birdsong, a summer storm, a hunt, chattering teeth. This makes it an early example of programme music. Vivaldi wrote hundreds of concertos, many for the girls' orchestra of a Venetian orphanage where he taught.
+R The Four Seasons (Vivaldi)
+
+@ music 1 g=violin
+Q How many strings does a standard violin have?
+A Four
+O Three | Five | Six
+T The viola and the cello have the same number.
+X A violin has four strings, tuned in fifths: G, D, A and E.
+M The modern violin took shape in northern Italy in the sixteenth century. The strings were once made of sheep gut and are now mostly synthetic or steel. The bow is strung with horsehair, rubbed with rosin so that it grips the string.
+R Violin
+
+@ music 1 g=acappella
+Q What does it mean to sing a cappella?
+A Without instrumental accompaniment
+O Very quietly | In a foreign language | Faster than written
+T The Italian phrase means "in the manner of the chapel".
+X A cappella is singing with voices alone.
+M The term comes from church choirs that sang unaccompanied. Today it covers everything from barbershop quartets to vocal groups that imitate drums and bass with the mouth. Much of the world's oldest surviving written music, such as Gregorian chant, is for voices only.
+R A cappella
+
+@ music 2 g=tar
+Q How many strings does the modern Persian «تار» have?
+A Six
+O Three | Four | Twelve
+T They are arranged in three pairs.
+X The tar has six strings in three double courses. Its name simply means "string".
+M Its body is carved from mulberry wood in a double-bowl shape and covered with thin lambskin. The sixth string was added around 1900 by the master Darvish Khan. The instrument is central to Persian classical music, and its name survives in "guitar" and "sitar".
+R Tar (string instrument)
+
+@ music 2 g=tombak
+Q What kind of instrument is the «تنبک»?
+A A goblet-shaped hand drum
+O A bowed fiddle | A reed pipe | A plucked harp
+T It is played with the fingers of both hands and rests across the lap.
+X The tombak, also called the zarb, is the main drum of Persian classical music.
+M It is carved from a single block of wood, usually walnut or mulberry, with skin stretched over the wide end. Its name imitates its two basic sounds: the deep "tom" from the centre and the sharp "bak" from the rim. The master Hossein Tehrani raised it from accompaniment to a solo instrument.
+R Tombak
+
+@ music 2 g=daf
+Q What kind of instrument is the «دف»?
+A A large frame drum with metal rings inside the rim
+O A long-necked lute | A double-reed pipe | A set of small cymbals
+T It is strongly linked with Kurdish and Sufi music.
+X The daf is a wide, shallow frame drum; rings fixed inside the frame add a shimmering jingle.
+M It is held upright in both hands and can be shaken, tilted and tossed as well as struck. For centuries it accompanied Sufi ceremonies. Since the 1970s players such as Bijan Kamkar have brought it into Persian classical ensembles.
+R Daf
+
+@ music 2 g=ney
+Q The «نی», the instrument whose lament opens Rumi's Masnavi, is what?
+A An end-blown reed flute
+O A bowed spike fiddle | A hammered dulcimer | A brass horn
+T It is cut from a plant that grows by the water.
+X The ney is a flute made from a length of reed with seven sections.
+M The Persian ney is played with a distinctive technique: the top is held between the upper teeth and the tongue directs the air, which gives its breathy tone. In Rumi's poem the reed, cut from the reed bed, stands for the soul longing for its source.
+R Ney
+
+@ music 2 g=waltz
+Q A waltz is written with how many beats in a bar?
+A Three
+O Two | Four | Five
+T Dancers count a strong step followed by two light ones.
+X A waltz is in three-four time, with the stress on the first beat.
+M The dance grew out of Austrian country dances and conquered Vienna around 1800, where holding one's partner so closely was thought scandalous. Johann Strauss the Younger, composer of The Blue Danube, was known as the Waltz King.
+R Waltz
+
+@ music 2 g=octave
+Q Two notes an octave apart have frequencies in which ratio?
+A 2 to 1
+O 3 to 2 | 4 to 3 | 10 to 1
+T The A above the standard tuning A of 440 hertz is 880 hertz.
+X Doubling a frequency raises a note by exactly one octave.
+M Notes an octave apart sound so alike that nearly every musical culture gives them the same name. The discovery that simple ratios give consonant intervals is credited to Pythagoras. Cultures differ in how they divide the octave: twelve equal steps in Western music, with finer intervals in Persian music.
+R Octave
+
+@ music 3 g=radif
+Q In Persian classical music, what is the «ردیف»?
+A The traditional repertoire of melodic models that every musician learns
+O The drum pattern that opens a concert | The singer's highest note | The tuning of the open strings
+T It was handed down by ear from master to pupil.
+X The radif is the ordered collection of melodies, some 250 short pieces called gusheh, grouped into the dastgahs.
+M The version taught today goes back mainly to the nineteenth-century court musician Mirza Abdollah. A student spends years memorising it, then uses it as the basis for improvisation. The radif was added to UNESCO's list of intangible cultural heritage in 2009.
+R Radif (music)
+
+@ music 3 g=wagner
+Q The leitmotif, a recurring musical theme tied to a character or idea, is most associated with which composer?
+A Richard Wagner
+O Claude Debussy | Antonio Vivaldi | Frédéric Chopin
+T His four-opera cycle about a ring uses dozens of them.
+X Wagner built his operas, above all the Ring cycle, from a web of leitmotifs.
+M A motif for a sword, a curse or a hero returns and changes as the story develops, so the orchestra can tell the audience what a character is thinking. Film composers adopted the technique wholesale: John Williams's themes for Star Wars work in exactly this way.
+R Leitmotif ; Richard Wagner
+
+@ music 3 g=parker
+Q Which alto saxophonist, nicknamed "Bird", was a founder of bebop?
+A Charlie Parker
+O Louis Armstrong | Benny Goodman | Dave Brubeck
+T He came from Kansas City and worked closely with the trumpeter Dizzy Gillespie.
+X Charlie Parker and Dizzy Gillespie created bebop in New York in the early 1940s.
+M Bebop was fast, harmonically complex and meant for listening rather than dancing, a break with the big swing bands. Parker's improvisations over tunes such as Ko-Ko redefined what a soloist could do. He died in 1955 at the age of 34.
+R Charlie Parker ; Bebop
+
+@ music 3 g=blues
+Q The standard twelve-bar blues is built on how many chords?
+A Three
+O Two | Five | Seven
+T Musicians call them the one, the four and the five.
+X A twelve-bar blues uses the chords on the first, fourth and fifth notes of the scale.
+M The pattern grew up among African Americans in the southern United States around 1900. Its simplicity makes it a common language: musicians who have never met can play together at once. Rock and roll took it over almost unchanged, from Johnny B. Goode to much of the early Beatles and Rolling Stones.
+R Twelve-bar blues
+
+@ music 3 g=cremona
+Q In which Italian city did Antonio Stradivari make his violins?
+A Cremona
+O Venice | Florence | Naples
+T The Amati and Guarneri families worked in the same town.
+X Stradivari worked in Cremona, in Lombardy, until his death in 1737.
+M About 650 of his instruments survive, and the best sell for many millions. Explanations offered for their sound include the dense wood grown during a cold period, the varnish and chemical treatment of the timber. In blind tests, however, soloists have often preferred fine modern violins.
+R Antonio Stradivari ; Cremona
+
+@ music 3 g=rite
+Q Which ballet score by Stravinsky provoked uproar at its Paris premiere in 1913?
+A The Rite of Spring
+O Swan Lake | The Nutcracker | Boléro
+T It depicts a pagan ritual in ancient Russia.
+X The Rite of Spring caused a near-riot at the Théâtre des Champs-Élysées on 29 May 1913.
+M The pounding, irregular rhythms and harsh harmonies were unlike anything the audience had heard, and Nijinsky's stamping choreography shocked them as much. Within a year the music was acclaimed in concert. It is often called the most influential score of the twentieth century.
+R The Rite of Spring
+
+@ music 3 g=kalhor
+Q Kayhan Kalhor is an internationally known master of which instrument?
+A The kamancheh
+O The santur | The oud | The tombak
+T It is a small fiddle held upright on a spike.
+X Kalhor plays the kamancheh, the bowed spike fiddle of Iran.
+M Born in Tehran in 1963 to a Kurdish family, he has recorded with Mohammad-Reza Shajarian and performed widely with Western ensembles, including Yo-Yo Ma's Silk Road project. The player turns the instrument on its spike to meet the bow, rather than changing the angle of the bow.
+R Kayhan Kalhor ; Kamancheh
+
+@ music 4 g=shur
+Q Which dastgah is often called the mother of the Persian dastgahs?
+A Shur
+O Mahur | Chahargah | Segah
+T Abu Ata, Dashti, Afshari and Bayat-e Tork all branch from it.
+X Shur is the largest dastgah, and four of the five secondary modes, the avaz, derive from it.
+M Much Iranian folk music is in Shur or its offshoots, which is part of why it sounds like home to Iranian ears. Its scale includes a neutral second, between a semitone and a whole tone. Mahur, by contrast, is close to the Western major scale.
+R Dastgah ; Shur (mode)
+
+@ music 4 g=morgh
+Q The words of the famous song «مرغ سحر» were written by which poet?
+A Mohammad-Taqi Bahar
+O Aref Qazvini | Rahi Mo'ayyeri | Fereydoon Moshiri
+T He held the title Malek o-Sho'ara.
+X Bahar wrote the lyric of "Morgh-e Sahar"; Morteza Neydavud composed the music in the 1920s.
+M The dawn bird is urged to sing so that the night of oppression will end, and the song has been an unofficial anthem of freedom for a century. It is in the dastgah Mahur. Mohammad-Reza Shajarian often sang it as an encore, with the audience joining in.
+R Morgh-e Sahar
+
+@ music 4 g=coltrane
+Q Which 1965 album by John Coltrane is a four-part suite of thanks to God?
+A A Love Supreme
+O Kind of Blue | Giant Steps | Bitches Brew
+T Its title is chanted in the first movement.
+X A Love Supreme was recorded in a single session in December 1964 and released early in 1965.
+M Coltrane wrote it after overcoming addiction, and its four parts are named Acknowledgement, Resolution, Pursuance and Psalm. In the last, the saxophone "recites" a poem he printed on the sleeve. The quartet included McCoy Tyner on piano and Elvin Jones on drums.
+R A Love Supreme
+
+@ music 4 g=midi
+Q The MIDI standard of 1983 lets electronic instruments do what?
+A Exchange performance instructions such as which note to play and how hard
+O Share recorded audio over the internet | Compress songs into small files | Tune themselves automatically
+T It carries no sound at all, only messages.
+X MIDI is a common language of note and control messages between synthesisers, computers and other devices.
+M Before it, instruments from different makers could not be connected. Dave Smith of Sequential Circuits and Ikutaro Kakehashi of Roland led the agreement and later shared a technical Grammy for it. A MIDI file is tiny because it stores instructions, like a piano roll, not the sound itself.
+R MIDI
+
+@ music 5 g=vaziri
+Q Ali-Naqi Vaziri, who founded a music school in Tehran in 1924, is known for introducing what to Persian music?
+A Staff notation with the signs sori and koron for quarter-tones
+O The electric guitar | The piano accordion | The twelve-tone method
+T He had studied in France and Germany.
+X Vaziri adapted Western notation to Persian music, adding signs for notes raised or lowered by about a quarter-tone.
+M A colonel and a virtuoso of the tar, he wanted Persian music to be taught systematically from the page rather than only by ear. His theory of a scale of 24 quarter-tones has been disputed ever since, but the two signs he invented are still in use.
+R Ali-Naqi Vaziri
+
+@ music 5 g=dashti
+Q The avaz of Dashti, known for its plaintive sound, belongs to which dastgah?
+A Shur
+O Homayun | Nava | Rast-Panjgah
+T The same dastgah is the parent of Abu Ata and Afshari.
+X Dashti is one of the four avaz derived from Shur.
+M It is named after the Dashti district near Bushehr and is close to the folk songs of the south and of Gilan. Many well-known melodies are in Dashti, which is often described as the sound of longing. The fifth avaz, Bayat-e Esfahan, belongs to Homayun.
+R Dastgah
+
+@ sport 1 g=eleven
+Q How many players does a football team have on the pitch at kick-off?
+A Eleven
+O Nine | Ten | Twelve
+T One of them is the goalkeeper.
+X Each side starts with eleven players, including the goalkeeper.
+M The number was settled in the nineteenth century, probably borrowed from cricket, whose teams also field eleven. A match is abandoned if a side is reduced below seven. The laws of the game are kept by the International Football Association Board, founded in 1886.
+R Association football
+
+@ sport 1 g=rings
+Q How many rings are there in the Olympic symbol?
+A Five
+O Four | Six | Seven
+T They stand for the inhabited continents taking part.
+X The five interlocking rings were designed by Pierre de Coubertin in 1913.
+M The colours blue, yellow, black, green and red, with the white background, were chosen because at least one of them appeared in every national flag of the time. No ring stands for a particular continent. The symbol first flew at the Antwerp Games of 1920.
+R Olympic symbols
+
+@ sport 1 g=yellow
+Q What colour jersey does the overall leader of the Tour de France wear?
+A Yellow
+O Green | Red | White
+T It matched the paper of the newspaper that founded the race.
+X The leader on overall time wears the maillot jaune, the yellow jersey.
+M It was introduced in 1919. The organising newspaper, L'Auto, was printed on yellow paper. The green jersey goes to the points leader, usually a sprinter, the polka-dot jersey to the best climber and the white to the best young rider.
+R General classification in the Tour de France
+
+@ sport 1 g=wimbledon
+Q On what surface is Wimbledon played?
+A Grass
+O Clay | Hard court | Carpet
+T The players traditionally wear white on it.
+X Wimbledon is the only one of the four major tennis championships still played on grass.
+M Grass is the fastest of the main surfaces and keeps the ball low, which rewards a strong serve. The French Open is on clay, and the Australian and US Opens are on hard courts. The grass at Wimbledon is cut to a height of exactly eight millimetres.
+R The Championships, Wimbledon
+
+@ sport 2 g=athens
+Q Which city hosted the first modern Olympic Games in 1896?
+A Athens
+O Paris | London | Rome
+T The ancient Games were held in the same country.
+X The first modern Games opened in Athens in April 1896, with about 240 athletes from 14 nations.
+M All the competitors were men. The marathon, invented for the occasion, was won by the Greek water-carrier Spyridon Louis. Winners received a silver medal and an olive branch; gold medals came later. The revival was led by the Frenchman Pierre de Coubertin.
+R 1896 Summer Olympics
+
+@ sport 2 g=uruguay
+Q Which country hosted, and won, the first FIFA World Cup in 1930?
+A Uruguay
+O Brazil | Italy | Argentina
+T It was the reigning Olympic football champion and was celebrating 100 years of independence.
+X Uruguay hosted the first World Cup and beat Argentina 4–2 in the final in Montevideo.
+M Only thirteen teams took part, and just four made the two-week sea voyage from Europe. All the matches were played in one city. The two finalists could not agree on a ball, so each half was played with a different one.
+R 1930 FIFA World Cup
+
+@ sport 2 g=iranusa
+Q Iran's first ever win at a FIFA World Cup came in 1998 against which team?
+A The United States
+O Germany | Yugoslavia | Scotland
+T The players handed white roses to their opponents before kick-off.
+X Iran beat the United States 2–1 in Lyon on 21 June 1998.
+M Hamid Estili scored with a header and Mehdi Mahdavikia added a second on the break. Before the match the two teams posed together for a joint photograph. Iran had qualified through a dramatic play-off against Australia in Melbourne the previous November.
+R United States v Iran (1998 FIFA World Cup)
+
+@ sport 2 g=comaneci
+Q At the 1976 Montreal Olympics, the gymnast Nadia Comăneci became the first to be awarded what?
+A A perfect score of 10
+O Five gold medals in one Games | A medal at the age of twelve | A gold medal in both gymnastics and diving
+T The scoreboard could not display it and showed 1.00 instead.
+X Comăneci, aged 14, scored the first perfect 10 in Olympic gymnastics, on the uneven bars.
+M The scoreboards had only three digits, because a 10 was thought impossible. She went on to score six more in Montreal and won three gold medals. The scoring system was changed in 2006, and a perfect 10 is no longer possible.
+R Nadia Comăneci
+
+@ sport 2 g=owens
+Q How many gold medals did Jesse Owens win at the 1936 Berlin Olympics?
+A Four
+O Two | Three | Six
+T He won two sprints, the long jump and a relay.
+X Owens won the 100 metres, the 200 metres, the long jump and the 4 × 100 metres relay.
+M His victories, as a Black American, undercut the Nazi claims of racial superiority that the Games were meant to display. The German long jumper Luz Long gave him advice during qualifying, and the two became friends. No one matched his four athletics golds at one Games until Carl Lewis in 1984.
+R Jesse Owens
+
+@ sport 2 g=takhti
+Q The wrestler Gholamreza Takhti is known in Iran by which title?
+A Jahan Pahlavan, champion of the world
+O Shir-e Iran, lion of Iran | Sardar-e Melli, national commander | Aqa-ye Gol, Mr Goal
+T It is the title given to Rostam in the Shahnameh.
+X Takhti, Olympic champion in 1956, is remembered as «جهان پهلوان» for his character as much as his medals.
+M He won Olympic gold in Melbourne and silver in 1952 and 1960, plus two world titles. He was loved for his fairness and generosity, including raising money for the victims of the 1962 Buin Zahra earthquake. In one famous bout he avoided attacking an opponent's injured leg.
+R Gholamreza Takhti
+
+@ sport 2 g=ashes
+Q "The Ashes" is a cricket series between which two countries?
+A England and Australia
+O India and Pakistan | South Africa and New Zealand | England and the West Indies
+T The name comes from a mock obituary for English cricket printed in 1882.
+X England and Australia play Test series for the Ashes, usually every two years.
+M After Australia won in England for the first time, a newspaper announced that English cricket had died and its ashes would be taken to Australia. The trophy is a terracotta urn about eleven centimetres tall. It stays at Lord's in London whoever wins.
+R The Ashes
+
+@ sport 3 g=asiancup
+Q Iran won the AFC Asian Cup three times in a row. In which years?
+A 1968, 1972 and 1976
+O 1956, 1960 and 1964 | 1980, 1984 and 1988 | 1992, 1996 and 2000
+T Two of the three tournaments were held in Tehran.
+X Iran were Asian champions in 1968 and 1976 at home, and in 1972 in Thailand.
+M Iran did not lose a match across those three tournaments. The 1976 final against Kuwait at the Aryamehr Stadium, now Azadi, was decided by a goal from Ali Parvin. No other country has won three Asian Cups in succession.
+R Iran at the AFC Asian Cup
+
+@ sport 3 g=bannister
+Q In 1954 Roger Bannister became the first person to do what?
+A Run a mile in under four minutes
+O Run a marathon in under three hours | Swim the English Channel | Run 100 metres in under ten seconds
+T He was a medical student, and the race was in Oxford.
+X Bannister ran the mile in 3 minutes 59.4 seconds at Iffley Road, Oxford, on 6 May 1954.
+M Many had thought the barrier physically impossible. Bannister trained in his lunch breaks and was paced by two friends. His record lasted only 46 days, and within a few years many runners had broken four minutes. He went on to a distinguished career as a neurologist.
+R Four-minute mile ; Roger Bannister
+
+@ sport 3 g=fosbury
+Q The "Fosbury flop" changed the technique of which athletics event?
+A The high jump
+O The pole vault | The long jump | The hurdles
+T The athlete goes over the bar backwards and head first.
+X Dick Fosbury won the 1968 Olympic high jump by going over the bar on his back.
+M Earlier jumpers used a straddle or scissors style. Arching backwards keeps the body's centre of mass lower than the bar itself, so the same spring clears a greater height. Soft foam landing mats, new at the time, made the technique safe. Almost every high jumper has used it since.
+R Fosbury flop
+
+@ sport 3 g=rumble
+Q In which city did Muhammad Ali beat George Foreman in the 1974 "Rumble in the Jungle"?
+A Kinshasa
+O Manila | Lagos | Nairobi
+T It was the capital of Zaire, now the Democratic Republic of the Congo.
+X Ali knocked out Foreman in the eighth round in Kinshasa on 30 October 1974.
+M Foreman was younger, unbeaten and a heavy favourite. Ali leaned on the ropes and let him punch himself out, a tactic he called rope-a-dope, then struck. The fight began at four in the morning so that it could be shown in the evening in the United States.
+R The Rumble in the Jungle
+
+@ sport 3 g=alizadeh
+Q At the 2016 Rio Olympics, Kimia Alizadeh became the first Iranian woman to win an Olympic medal. In which sport?
+A Taekwondo
+O Archery | Shooting | Weightlifting
+T It is a Korean martial art known for its high kicks.
+X Alizadeh won bronze in the 57 kilogram class of taekwondo at Rio, aged 18.
+M She had already won gold at the 2014 Youth Olympics in Nanjing. Her medal in Rio came 68 years after Iran's first Olympic medal for men. She later left Iran and has competed for the Refugee Olympic Team and for Bulgaria.
+R Kimia Alizadeh
+
+@ sport 3 g=mil
+Q In the zurkhaneh, what are «میل»?
+A Heavy wooden clubs swung in rhythm
+O Iron chains worn on the shoulders | The rules of the house | The opening prayers
+T They are shaped like large skittles, and athletes swing one in each hand.
+X The mil are club-shaped wooden weights, swung around the shoulders to build strength.
+M They are thought to descend from battle maces. Other tools of the zurkhaneh are the «سنگ», heavy wooden shields pressed while lying down, and the «کباده», an iron bow hung with chain. British officers took club swinging from Persia and India to Europe as "Indian clubs".
+R Zurkhaneh ; Indian club
+
+@ sport 4 g=fischer
+Q In which city did Bobby Fischer beat Boris Spassky for the world chess title in 1972?
+A Reykjavik
+O Moscow | Belgrade | Havana
+T The city is the capital of an island in the North Atlantic.
+X The "Match of the Century" was played in Reykjavik, Iceland, in the summer of 1972.
+M It was treated as a Cold War contest between the United States and the Soviet Union, which had held the title since 1948. Fischer lost the first game, forfeited the second by not appearing, and still won by 12.5 points to 8.5. He never defended the title.
+R World Chess Championship 1972
+
+@ sport 4 g=morshed
+Q In the zurkhaneh, what does the «مرشد» do?
+A Leads the session by drumming and chanting verse
+O Referees the wrestling bouts | Guards the entrance | Trains the youngest members
+T He sits on a raised platform beside the door.
+X The morshed sets the rhythm of the exercises on a drum and sings poetry, often from the Shahnameh.
+M He sits on the «سردم», a raised seat, and rings a bell to honour senior athletes as they enter. The athletes exercise in the «گود», a sunken octagonal pit. The entrance door is low, so that everyone bows on the way in. The rituals were recognised by UNESCO in 2010.
+R Zurkhaneh ; Pahlevani and zoorkhaneh rituals
+
+@ sport 4 g=webbellis
+Q What is the trophy of the men's Rugby World Cup called?
+A The Webb Ellis Cup
+O The Calcutta Cup | The Bledisloe Cup | The Claret Jug
+T It is named after a schoolboy said to have picked up the ball and run with it.
+X The Webb Ellis Cup is named after William Webb Ellis, a pupil at Rugby School in the 1820s.
+M The story that he invented the game by running with the ball during a football match is almost certainly a legend, first told after his death. The gilded silver cup was made in 1906 and chosen for the first Rugby World Cup in 1987.
+R Webb Ellis Cup
+
+@ sport 4 g=saei
+Q Hadi Saei, one of Iran's most successful Olympians, won two gold medals in which sport?
+A Taekwondo
+O Freestyle wrestling | Weightlifting | Judo
+T It is the same martial art in which Kimia Alizadeh later won bronze.
+X Saei won Olympic gold in taekwondo in Athens in 2004 and Beijing in 2008, after a bronze in Sydney in 2000.
+M After the Bam earthquake of December 2003 he auctioned his medals to raise money for the survivors. With three Olympic medals he was for years Iran's most decorated Olympian. Most of Iran's Olympic golds have come in wrestling, weightlifting and taekwondo.
+R Hadi Saei
+
+@ sport 5 g=salmasi
+Q Who won Iran's first ever Olympic medal, at the 1948 London Games?
+A Jafar Salmasi, in weightlifting
+O Gholamreza Takhti, in wrestling | Emam-Ali Habibi, in wrestling | Mahmoud Namjoo, in weightlifting
+T He was a featherweight, and the medal was bronze.
+X Jafar Salmasi won bronze in featherweight weightlifting in London in 1948.
+M The London Games were the first to which Iran sent a full team. Salmasi, born in Iraq to an Iranian family, lifted in the 60 kilogram class. Iran's first Olympic golds came eight years later in Melbourne, in freestyle wrestling, through Emam-Ali Habibi and Gholamreza Takhti.
+R Jafar Salmasi ; Iran at the 1948 Summer Olympics

@@ -4,11 +4,44 @@ Every released version has a tag on GitHub (for example `v2.0.0`), created autom
 
 | Version | Released | Tag | Built on branch | Stored data format |
 | --- | --- | --- | --- | --- |
+| 2.1.0 | 2026-12-16 | `v2.1.0` | `feature/the-hunt-and-levels` | 2 |
 | 2.0.1 | 2026-12-14 | `v2.0.1` | `fix/first-visit-reload` | 2 |
 | 2.0.0 | 2026-12-14 | `v2.0.0` | `feature/daily-quest-and-programme-views` | 2 |
 | 1.0.0 | 2026-12-13 | `v1.0.0` | `main` | 1 |
 
 Version numbers: the first number changes for a big change, the second for a new feature, the third for a bug fix. An upgrade never changes or removes what a person's phone has stored; it only adds new settings.
+
+## 2.1.0 · 2026-12-16 · New questions every week, levels and Dig deeper
+
+**Open the app:** https://shahin-execloud.github.io/commute-quest/
+
+This version delivers the user stories for version 2.1 (US-3.1 to US-3.10).
+
+### New
+- **The hunt.** Whenever the app has a connection it looks on its own site for new question packs, downloads them in the background and keeps them for offline play. Home shows what it found that day. A new pack is published every week.
+- **255 new questions** in the first set: technology split evenly between recent and historic, software architecture, general knowledge, people, music and sport.
+- **Persian beyond the basics.** Formal and literary vocabulary, idioms and proverbs at levels 2 to 5, and poetry from Rudaki to the twentieth century: who wrote it, how the couplet ends, what it means, the forms and the devices.
+- **No repeats.** A question you have answered is not asked again in rides, quests or packs. Misses return only in the deck. When a topic has nothing new left, the round is marked as a replay.
+- **Levels.** Every question has a level from 1 (Warm-up) to 5 (Master), and so has each of your topics. Right answers without a tip raise a topic's level; harder questions earn more XP. A new level is celebrated.
+- **Daily quest with nothing to paste.** The quest of 12 is now built from packs for today and tomorrow. The route through Claude is used only if packs cannot fill it.
+- **Dig deeper** for people with an access code: one tap after an answer, or on any Library question, returns why it matters, a way to remember it, a related fact and three things to read. It is saved with the question and opens offline. Codes are given out by the host and checked by the relay.
+- **Further reading for everyone.** Every pack question has a link under Tell me more.
+- **A livelier app.** A combo meter, sparks for a right answer and a gentle shake for a miss, varied words of encouragement, a ring for the daily goal on Home, stars and a personal best at the end of a ride, and each topic's level on Progress. Reduce Motion turns the movement off.
+
+### Kept
+- Everything a person has stored is unchanged. The stored format stays at 2: the new values (levels, access code, markers) are added with defaults.
+- People who already have the app see "A new version is ready" and tap Update. A What's new card appears once.
+
+### For hosts
+- **Relay.** `relay/worker.js` now accepts `ACCESS_CODES`, an optional daily cap per code (`DIG_DAILY` with a `LIMITS` counter store) and writes the Dig deeper prompt itself. Deploy the new file to switch Dig deeper on. Steps are in `relay/README.md`.
+- **Packs.** `docs/FEED.md` explains how to write one; `node feed/build.js` checks and builds it. Packs change only `feed/` and need no version change.
+
+### For maintainers
+- 35 new checks named after FR-3.xx and NFR-26 to NFR-33, in `tests/v21.js`, and eight new browser checks. Totals: 135 checks and 44 browser checks.
+
+### Not in this version
+- Questions written live for each person through the relay remain available but are not the main source.
+- The design file is not redrawn; the app keeps its colours, fonts and icons.
 
 ## 2.0.1 · 2026-12-14 · No reload during a first visit
 

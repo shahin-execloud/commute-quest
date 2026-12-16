@@ -124,11 +124,16 @@ with sync_playwright() as p:
         ok('NFR-03 FR-1.28 every value stored by 1.0.0 is unchanged after the real update',kept==[] and after['id']==sid,kept)
         ok('FR-1.29 questions answered in 1.0.0 are in the Library',pg.evaluate("LIB.size")>=10 and pg.evaluate("Object.keys(S.seen).filter(k=>/^(tech|know|arch|people|sport|music|w|wr|c|cp)\\d+$/.test(k)).every(k=>LIB.has(k))"))
         ok('FR-1.30 a copy of the 1.0.0 data is kept on the phone',pg.evaluate("Store.get('bak',S.id).then(b=>!!b&&b.from==='1.0.0'&&b.state.v===1)"))
-        ok('FR-2.27 the What’s new tour appears after the update',not pg.evaluate("document.querySelector('#layer').hidden") and 'What’s new in version '+VER.rsplit('.',1)[0]+' ·' in pg.inner_text('#layer'))
+        ok('FR-2.27 the What’s new tour appears after the update',not pg.evaluate("document.querySelector('#layer').hidden") and 'What’s new in version 2 ·' in pg.inner_text('#layer'))
         shot(pg,'01-whats-new-tour')
         pg.click('[data-act=tourskip]')
         ok('the new offline copy replaced the old one',pg.evaluate("caches.keys()")==['commute-quest-v'+VER],pg.evaluate("caches.keys()"))
     pg.evaluate("S.days={};S.start=today();save();render()") if not old else None
+    # ---------- 1b. version 2.1: the hunt finds the packs published with the site ----------
+    pg.wait_for_function("typeof FEED!=='undefined'&&FEED.size>=240&&!HUNT.busy&&!!questFor(today())",timeout=20000)
+    ok('US-3.1 FR-3.02 after the update the app finds and stores the question packs by itself',pg.evaluate("FEED.size")>=240 and pg.evaluate("Store.byPid('q','*feed').then(r=>r.length)")>=4,pg.evaluate("FEED.size"))
+    ok('FR-3.06 packs are kept by the app, not in the offline file cache',pg.evaluate("caches.open('commute-quest-v'+VERSION).then(c=>c.keys()).then(k=>k.every(r=>!r.url.includes('/feed/')))"))
+    ok('FR-3.07 today’s and tomorrow’s quests were built from the packs',pg.evaluate("questFor(today()).via==='feed'&&!!questFor(addDays(today(),1))"))
     # ---------- 2. screens (for review) and layout ----------
     pg.evaluate("()=>{const d=today();delete S.days[d];S.len=20;save();HV='now';HD=null;render()}")
     ok('FR-2.03 the app opens on Now with the app’s name and one Start button',pg.inner_text('#app h1')=='Next up' and pg.inner_text('#top .brand').strip()=='Commute Quest' and pg.locator('#cta .main').count()==1)
@@ -168,6 +173,20 @@ with sync_playwright() as p:
     pg.evaluate("PLAY.match()"); shot(pg,'19-word-match'); check('match'); pg.evaluate("closeSheet();PLAY.pairs()"); check('pairs'); pg.evaluate("closeSheet();PLAY.estimate()"); shot(pg,'20-estimate'); check('estimate'); pg.evaluate("closeSheet();PLAY.review()"); check('review'); pg.evaluate("G&&closeSheet()")
     pg.evaluate("newPerson()"); shot(pg,'21-setup-name'); check('setup 1'); pg.evaluate("OB.name='x';OB.step=2;renderOB()"); shot(pg,'22-setup-topics'); check('setup 2'); pg.evaluate("OB.step=3;renderOB()"); check('setup 3'); pg.evaluate("OB=null;hideLayer()")
     pg.evaluate("pinPad(S.id,'set1')"); check('pin'); pg.evaluate("document.querySelector('#pinlayer').hidden=true")
+    # ---------- 2b. version 2.1 screens ----------
+    pg.evaluate("closeSheet&&G&&closeSheet()"); go(pg,'ride'); pg.evaluate("()=>{document.querySelector('#toasts').innerHTML='';HV='now';HD=null;render()}")
+    ok('FR-3.05 FR-3.30 Home shows the goal ring and what the hunt found today',pg.locator('#app .goal svg').count()==1 and 'new questions found today' in pg.inner_text('#app .fresh'))
+    shot(pg,'40-now-2.1'); check('now 2.1')
+    pg.evaluate("()=>{S.lvl.tech=3;runQuiz('Tech & AI',[...FEED.values()].filter(x=>x.t==='tech'&&!met(x.id)).slice(0,5));for(let i=0;i<3;i++){const st=G.quiz,it=st.items[st.i];pickAns(it._o.indexOf(it.a));if(i<2)nextQ()}}")
+    ok('FR-3.29 a right answer shows sparks and a line of encouragement',pg.locator('.verdict .sparks i').count()==12 and len(pg.inner_text('.cheer'))>4)
+    shot(pg,'41-answer-sparks'); pg.click('[data-act=more]'); pg.evaluate("document.querySelector('.readmore').scrollIntoView()"); shot(pg,'42-read-more'); check('answer 2.1')
+    r=pg.evaluate("(()=>{const a=document.querySelector('.readmore a'),b=a.getBoundingClientRect();return [a.href,b.height]})()")
+    ok('FR-3.27 the further-reading link opens a search and is 48 px tall',r[0].startswith('https://en.wikipedia.org/w/index.php?search=') and r[1]>=47.5,r)
+    pg.click('[data-act=nextq]')
+    ok('FR-3.19 FR-3.28 the next question shows its level and the combo meter with the multiplier',pg.inner_text('#gb .pill.lv').startswith('Level ') and '3 in a row' in pg.inner_text('.combo') and '×1.5 XP' in pg.inner_text('.combo'))
+    shot(pg,'43-question-level-combo'); check('question 2.1'); pg.evaluate("closeSheet()")
+    go(pg,'progress'); ok('FR-3.30 Progress shows a level for each topic',pg.locator('#app .lvrow').count()==8); shot(pg,'44-progress-levels'); check('progress 2.1')
+    go(pg,'me'); pg.evaluate("document.querySelector('[data-act=huntnow]').scrollIntoView({block:'center'})"); shot(pg,'45-me-new-questions'); check('me 2.1'); go(pg,'ride')
     ok('NFR-10 every control a thumb must hit is at least 48 px in both directions, and nothing scrolls sideways',not small,json.dumps(small)[:1500])
     # ---------- 3. offline ----------
     pg.evaluate("navigator.serviceWorker.ready.then(()=>true)"); pg.reload(); pg.wait_for_function("typeof storeReady!=='undefined'&&storeReady&&view==='ride'&&!!navigator.serviceWorker.controller")

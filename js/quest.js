@@ -87,7 +87,7 @@ function checkQuestions(arr,allowed,seen){const out=[];if(!Array.isArray(arr))re
   return out}
 /* The questions and the quest record are written in one step, so a part-downloaded quest is never kept (NFR-04). */
 async function storeQuest(d,items,via,kind,topic){const pid=S.id,now=Date.now();
-  const qs=items.map(it=>{const id='ai'+hash(normQ(it.q)).toString(36);return Object.assign({k:pid+'|'+id,pid,id,src:'ai',kind,date:d,added:now},it)});
+  const qs=items.map(it=>{const id=it.id||('ai'+hash(normQ(it.q)).toString(36));return Object.assign({k:pid+'|'+id,pid,id,src:'ai',kind,date:d,added:now},it)});
   const k=kind==='daily'?pid+'|'+d+'|daily':pid+'|x'+now.toString(36);const quest={k,pid,date:d,kind,topic:topic||'',ids:qs.map(q=>q.id),got:now,via};
   await Store.batch(qs.map(q=>['q','put',q]).concat([['quest','put',quest]]));
   if(S&&S.id===pid){qs.forEach(q=>AIQ.set(q.id,q));QUESTS=QUESTS.filter(x=>x.k!==k).concat([quest])}
@@ -95,8 +95,11 @@ async function storeQuest(d,items,via,kind,topic){const pid=S.id,now=Date.now();
 /* FR-1.05: each time the app opens or returns to the front with a connection, it fetches any missing quest for today
    and tomorrow. With the relay ready this needs no action. It never delays a ride: rides start from what is on the phone. */
 let QBUSY=false;
-async function ensureQuests(){if(!S||QBUSY||!storeReady||!online()||!relayReady())return false;QBUSY=true;const pid=S.id;let got=false;
-  try{for(const d of [today(),addDays(today(),1)]){if(!S||S.id!==pid)break;if(!questFor(d)&&await fetchQuest(d))got=true}}catch(e){}
+async function ensureQuests(){if(!S||QBUSY||!storeReady)return false;QBUSY=true;const pid=S.id;let got=false;
+  /* FR-3.07: packs first, with no signal needed. The relay is asked only when packs cannot fill a quest. */
+  try{for(const d of [today(),addDays(today(),1)]){if(!S||S.id!==pid)break;if(questFor(d))continue;
+      if(await feedQuest(d)){got=true;continue}
+      if(online()&&relayReady()&&S&&S.id===pid&&await fetchQuest(d))got=true}}catch(e){}
   finally{QBUSY=false;if(got&&S&&S.id===pid&&view==='ride'&&!G)render()}
   return got}
 async function relayQuestions(topics,label,seen,avoid){const chunks=[];for(let i=0;i<topics.length;i+=3)chunks.push(topics.slice(i,i+3));

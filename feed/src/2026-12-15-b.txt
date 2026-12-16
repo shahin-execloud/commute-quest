@@ -1,0 +1,827 @@
+# Commute Quest question pack: Persian beyond the basics (formal words, idioms, proverbs) and Persian poetry
+# Only poets whose work is out of copyright are quoted. Questions about modern poets are factual.
+# date: 2026-12-15
+
+@ fa 2 g=moghtanam
+F مغتنم
+Q What does this word mean?
+A Precious; worth making the most of
+O Forbidden; not allowed | Delayed; put off | Shared; held in common
+T You hear it with «فرصت» and the verb «شمردن».
+X مغتنم is something worth seizing. «فرصت را مغتنم شمردن» means to make the most of an opportunity.
+M The word comes from the Arabic root that also gives غنیمت, a windfall or the spoils of war. Formal letters and speeches often begin by saying the writer counts the occasion as مغتنم in order to thank someone. Khayyam's advice to treat this one moment of life as غنیمت rests on the same idea.
+R Persian vocabulary
+
+@ fa 2 g=kamakan
+F کماکان
+Q What does this word mean?
+A Still; as before
+O From now on | Once in a while | At the very last moment
+T «وضع کماکان همان است.»
+X کماکان means still, just as it was.
+M It is the Arabic phrase kamā kāna, literally "as it was", borrowed whole. It belongs to news and official writing: «مذاکرات کماکان ادامه دارد», the talks are still going on. In conversation people say «هنوز» or «همچنان», so choosing کماکان marks a formal register.
+R Persian vocabulary
+
+@ fa 2 g=biderang
+F بی‌درنگ
+Q What does this word mean?
+A At once; without delay
+O Without colour | Without a sound | Without a reason
+T «درنگ» is a pause or a moment of hesitation.
+X بی‌درنگ means immediately, literally "without pause".
+M درنگ is a pure Persian word for a pause, and «درنگ کردن» is to hesitate or linger. Writers who prefer Persian roots use بی‌درنگ where others use the Arabic loan «فوراً». The lookalike «رنگ», colour, has nothing to do with it, although the spelling tempts learners.
+R Persian vocabulary
+
+@ fa 2 g=durandishi
+F دوراندیشی
+Q What does this word mean?
+A Foresight
+O Homesickness | Suspicion | Daydreaming
+T It is built from «دور» and the stem of «اندیشیدن».
+X دوراندیشی is foresight: thinking far ahead.
+M Persian builds many abstract nouns this way, from an adverb plus a verb stem plus «ی». Compare «نزدیک‌بینی», short-sightedness, and «ژرف‌نگری», looking deeply. The Arabic-derived synonym in formal writing is «مآل‌اندیشی», thinking of the outcome. A person who has the quality is «دوراندیش».
+R Persian grammar
+
+@ fa 2 g=taviq
+Q Which phrase means "to postpone"?
+A به تعویق انداختن
+O به اجرا گذاشتن | به پایان رساندن | به کار بستن
+T It shares a root with «معوقه», used of overdue payments.
+X «به تعویق انداختن» is to postpone. The others mean to put into effect, to bring to an end, and to apply.
+M Formal Persian is full of compound verbs made from an Arabic verbal noun plus a simple Persian verb. تعویق is delay, and «انداختن», to throw, supplies the action. The passive is «به تعویق افتادن»: «جلسه به تعویق افتاد», the meeting was postponed.
+R Persian verbs
+
+@ fa 2 g=havan
+F آب در هاون کوبیدن
+Q What does this expression mean?
+A To work hard at something pointless
+O To cook a large meal | To calm an angry person | To spend money freely
+T However long you pound it in a mortar, it stays what it was.
+X "Pounding water in a mortar" is effort that can never produce a result.
+M هاون is the heavy mortar used to grind spices. Grinding water leaves you with water. Persian has several images for futile work: «باد در قفس کردن», caging the wind, and «مشت بر سندان کوبیدن», punching an anvil. Each one pairs real effort with a material that cannot be changed.
+R Persian language ; Amsal o Hekam
+
+@ fa 2 g=zireh
+F زیره به کرمان بردن
+Q What does this expression mean?
+A To take something to a place that already has plenty of it
+O To sell goods at a loss | To bring a present for the host | To keep a family recipe secret
+T Kerman is famous for this spice.
+X "Carrying cumin to Kerman" is supplying what is already abundant, like coals to Newcastle.
+M Kerman province has long been Iran's best-known source of cumin, so taking cumin there is wasted effort. Many languages have the same idea with a local product: owls to Athens in Greek, coals to Newcastle in English. It is also said politely when offering knowledge to an expert.
+R Amsal o Hekam ; Kerman
+
+@ fa 2 g=kah
+F از کاه کوه ساختن
+Q What does this expression mean?
+A To blow a small matter out of all proportion
+O To become rich very quickly | To save a little every day | To hide the truth
+T «کاه» is a wisp of straw and «کوه» is a mountain.
+X "Making a mountain out of a straw" is exaggerating something trivial.
+M The two words differ by a single letter, which gives the saying its bite. English makes a mountain out of a molehill; Persian uses a blade of straw, the lightest thing in the barn. The same contrast appears in «کاه را کوه دیدن», to see a straw as a mountain.
+R Amsal o Hekam
+
+@ fa 2 g=por
+F کار نیکو کردن از …
+Q Complete the proverb.
+A پر کردن است
+O دل بستن است | زود رفتن است | کم گفتن است
+T The English equivalent begins "Practice makes".
+X «کار نیکو کردن از پر کردن است»: doing a thing well comes from doing it many times.
+M Here «پر کردن» has its older sense of doing something much or often, not filling. The saying is quoted by teachers, coaches and craftsmen alike. Its message is that skill is a matter of repetition rather than talent.
+R Amsal o Hekam
+
+@ fa 2 g=juyandeh
+F عاقبت جوینده …
+Q Complete the proverb.
+A یابنده است
+O بازنده است | خواننده است | ماننده است
+T It promises a reward to those who keep looking.
+X «عاقبت جوینده یابنده است»: in the end, the one who seeks will find.
+M The saying comes from Rumi's Masnavi, where the line ends «یابنده بود». Both words are active participles, جوینده from «جستن», to seek, and یابنده from «یافتن», to find. The rhyme of the two participles makes it easy to remember, which is one reason it passed into everyday speech.
+R Masnavi ; Amsal o Hekam
+
+@ fa 3 g=momashat
+F مماشات
+Q What does this word mean?
+A Going along leniently with someone; appeasement
+O Fierce competition | Careful measurement | Public celebration
+T «با متخلفان مماشات نکنید.»
+X مماشات is indulgent leniency toward someone who deserves firmness.
+M It comes from an Arabic root meaning to walk, so the picture is of walking along beside someone. «سیاست مماشات» is the standard Persian term for the appeasement of Hitler in the 1930s. In an office it describes a manager who lets poor work pass in order to avoid a quarrel.
+R Appeasement ; Persian vocabulary
+
+@ fa 3 g=estisal
+F استیصال
+Q What does this word mean?
+A Desperation; having run out of options
+O Independence | Curiosity | Exaggeration
+T Someone in this state is described as «مستأصل».
+X استیصال is the helplessness of a person with no way left to turn.
+M The Arabic root means to tear something out at the root. In Persian the noun is used for a state of mind: «از سر استیصال», out of sheer desperation. The adjective مستأصل is common in speech: «مستأصل شده‌ام», I am at my wits' end.
+R Persian vocabulary
+
+@ fa 3 g=tasamoh
+F تسامح
+Q What does this word mean?
+A Tolerance; easygoing leniency
+O Rivalry | Haste | Thrift
+T It is often paired with «تساهل».
+X تسامح is leniency and tolerance toward others.
+M «تساهل و تسامح» is the usual Persian phrase for tolerance of other beliefs and became a political slogan in the late 1990s. Scholars also write «با تسامح» to mean "loosely speaking", when a term is being used less strictly than it should be.
+R Toleration ; Persian vocabulary
+
+@ fa 3 g=ehtemam
+F اهتمام
+Q What does this word mean?
+A Serious effort and care given to a task
+O Accusation | Hesitation | Imitation
+T On a title page, «به اهتمامِ» introduces the person who prepared the edition.
+X اهتمام is diligent effort. «به اهتمام» on a book means "edited by" or "through the efforts of".
+M Learners confuse it with «اتهام», accusation, which looks similar and has an entirely different root. اهتمام is related to «همت», resolve, and «مهم», important. «اهتمام ورزیدن» is a formal way to say that someone has applied themselves seriously to something.
+R Persian vocabulary
+
+@ fa 3 g=lajaram
+F لاجرم
+Q What does this word mean?
+A Inevitably; of necessity
+O Without blame | In secret | At random
+T «درس نخواند و لاجرم مردود شد.»
+X لاجرم means consequently and unavoidably.
+M It is the Arabic phrase lā jarama, "without doubt", which in Persian came to mark an unavoidable result. Saadi uses it often in the prose of the Golestan. Modern writers who want a Persian word choose «ناگزیر» or «ناچار» instead, so لاجرم now sounds literary.
+R Golestan (Saadi) ; Persian vocabulary
+
+@ fa 3 g=bedaheh
+F فی‌البداهه
+Q What does this word mean?
+A Improvised; on the spur of the moment
+O By heart, from memory | Word for word | Behind closed doors
+T «شاعر فی‌البداهه بیتی سرود.»
+X فی‌البداهه describes something composed or said on the spot, without preparation.
+M The Arabic phrase means "in the first sudden moment". From the same word, Persian classical music has «بداهه‌نوازی», improvised playing, which is the heart of a performance in the dastgah system. Court poets were once tested by being asked for a verse فی‌البداهه on a given subject.
+R Dastgah ; Persian traditional music
+
+@ fa 3 g=riya
+Q Which word means hypocrisy: doing good only in order to be seen?
+A ریا
+O حیا | وفا | صفا
+T Hafez attacks it again and again, above all in preachers.
+X ریا is hypocrisy or show-piety. حیا is modesty, وفا is loyalty and صفا is sincerity.
+M The word comes from the Arabic for seeing: the act is done for the eyes of others. A person who practises it is «ریاکار». In Hafez the ریاکار is usually the ascetic or the preacher, set against the honest drinker who at least does not pretend.
+R Hafez ; Riya (Islam)
+
+@ fa 3 g=qanaat
+Q Which word means being content with what one has?
+A قناعت
+O شجاعت | اطاعت | شفاعت
+T Saadi says that it makes a person rich.
+X قناعت is contentment with little. شجاعت is courage, اطاعت is obedience and شفاعت is intercession.
+M Saadi gives it a whole chapter of the Golestan, «در فضیلت قناعت». His line «قناعت توانگر کند مرد را» says that contentment is what makes a man wealthy. The four options share the Arabic pattern ending in «ـاعت», which is why they are easy to mix up.
+R Golestan (Saadi)
+
+@ fa 3 g=kaseh
+F کاسهٔ داغ‌تر از آش
+Q What does this expression mean?
+A Someone more worked up about a matter than the person it actually concerns
+O A meal that is too hot to eat | A guest who arrives too early | A cheap copy of a good thing
+T A bowl should not be hotter than what is in it.
+X "A bowl hotter than the soup" is a bystander who shows more zeal than the person involved.
+M It is said of the official who is stricter than the law requires, or the relative who is more offended than the person who was insulted. A close cousin is «دایهٔ مهربان‌تر از مادر», the nurse who is kinder than the mother, which carries the same suspicion of excessive concern.
+R Amsal o Hekam
+
+@ fa 3 g=asa
+F دست به عصا راه رفتن
+Q What does this expression mean?
+A To act with great caution
+O To grow old gracefully | To depend on one's children | To walk long distances
+T Picture someone testing the ground with a stick before each step.
+X "Walking with a hand on the stick" is proceeding very carefully.
+M It is used of governments, companies and individuals who move slowly because the ground is uncertain. The image is of someone on a dark or slippery path. A newspaper might write that the central bank is moving دست به عصا on interest rates.
+R Amsal o Hekam
+
+@ fa 3 g=gorbeh
+F گربه را دم حجله کشتن
+Q What does this expression mean?
+A To show who is in charge right at the start
+O To ruin a celebration | To be cruel to animals | To keep a secret from one's spouse
+T «حجله» is the bridal chamber on the wedding night.
+X "Killing the cat at the door of the bridal chamber" is establishing authority at the very beginning.
+M In the folk tale behind it, a bridegroom kills a cat in front of his bride on the first night, so that she will fear to cross him. Today it is used with some irony for a new manager or teacher who is severe on the first day to prevent trouble later.
+R Amsal o Hekam
+
+@ fa 3 g=shotor
+F شتر دیدی، ندیدی
+Q What does this expression mean?
+A Act as if you saw nothing, and keep quiet
+O You missed a great chance | Looks can deceive | Big things are easy to find
+T It is said to someone who has witnessed something awkward.
+X "You saw a camel? You did not" tells someone to forget what they have seen.
+M The joke is that a camel is too large to miss. In the tale attached to it, a man describes a lost camel so exactly from its tracks that he is accused of stealing it, and learns to say he saw nothing. The phrase is advice to stay out of other people's business.
+R Amsal o Hekam
+
+@ fa 3 g=hendevaneh
+F با یک دست دو هندوانه برداشتن
+Q What does this expression mean?
+A To take on two big tasks at once and manage neither
+O To be unusually strong | To share fairly between two people | To buy more than one needs
+T Watermelons are large, and one hand is small.
+X "Lifting two watermelons with one hand" is attempting too much at once.
+M It usually comes as advice in the negative: «با یک دست نمی‌شود دو هندوانه برداشت». Try it and both melons end up on the floor. The saying is the Persian answer to the modern praise of multitasking, and it is often used about someone holding two jobs.
+R Amsal o Hekam
+
+@ fa 3 g=ghaz
+F مرغ همسایه …
+Q Complete the proverb.
+A غاز است
+O باز است | ناز است | ساز است
+T English says the grass is always greener on the other side.
+X «مرغ همسایه غاز است»: the neighbour's hen looks like a goose.
+M A goose is bigger and more valuable than a hen, so the proverb mocks our habit of rating what others have above what is ours. It is often said of people who prize foreign goods, foreign universities or other people's children over their own.
+R Amsal o Hekam
+
+@ fa 3 g=bam
+F هر که بامش بیش، …
+Q Complete the proverb.
+A برفش بیشتر
+O بادش بیشتر | نامش بیشتر | راهش بیشتر
+T Think of what gathers on a flat roof in winter.
+X «هر که بامش بیش، برفش بیشتر»: the bigger your roof, the more snow you have to clear.
+M On the flat roofs of the Iranian plateau, snow must be shovelled off before it melts and leaks through. A bigger house means more of that work. The proverb says that wealth and position bring their own burdens, and it is offered as comfort to those who have less.
+R Amsal o Hekam
+
+@ fa 4 g=estenkaf
+F استنکاف
+Q What does this word mean?
+A Refusing or declining to do something
+O Asking for a discount | Seeking revenge | Requesting a transfer
+T A witness may do this when called to testify.
+X استنکاف is a refusal, especially to carry out a duty or request.
+M It belongs to legal and administrative Persian: «استنکاف از ادای شهادت» is refusing to give evidence, and a judge's «استنکاف از رسیدگی», refusing to hear a case, is itself an offence in Iranian law. The person who refuses is «مستنکف». Everyday speech uses «خودداری» or «امتناع».
+R Persian vocabulary
+
+@ fa 4 g=modahaneh
+F مداهنه
+Q What does this word mean?
+A Insincere flattery; smooth-tongued fawning
+O Stubborn resistance | Quiet meditation | Fair arbitration
+T Its root is the Arabic word for oil.
+X مداهنه is oily flattery used to please someone powerful.
+M The picture is of rubbing with oil to make things smooth. Everyday synonyms are «چاپلوسی» and «تملق». Classical advice literature, including Saadi's, warns rulers that the courtier who practises مداهنه is more dangerous than an open enemy, because he hides the truth they need to hear.
+R Persian vocabulary
+
+@ fa 4 g=tajahol
+F تجاهل
+Q What does this word mean?
+A Pretending not to know
+O Learning by heart | Showing off knowledge | Forgetting by accident
+T The classical device «تجاهل‌العارف» is built on it.
+X تجاهل is feigned ignorance.
+M The Arabic verb pattern used here often adds the sense of pretending, as in «تمارض», feigning illness. In rhetoric, تجاهل‌العارف is when a poet asks a question whose answer he knows, such as whether he is looking at the moon or at the beloved's face.
+R Persian vocabulary ; Rhetorical question
+
+@ fa 4 g=mostamsak
+F مستمسک
+Q What does this word mean?
+A A pretext; something seized on as an excuse
+O A reward | A witness | A shelter
+T «دنبال مستمسکی می‌گشت تا قرارداد را لغو کند.»
+X مستمسک is a pretext, literally "something to hold on to".
+M The root means to grasp. «مستمسک قرار دادن» is to use something as a pretext. Persian synonyms are «بهانه» and the vivid «دستاویز», literally a thing to hang one's hand on. All three describe a reason that is convenient rather than true.
+R Persian vocabulary
+
+@ fa 4 g=maalvasf
+F مع‌الوصف
+Q What does this word mean?
+A Nevertheless; even so
+O For example | In short | Above all
+T It joins a sentence to one that seems to contradict it.
+X مع‌الوصف means nevertheless.
+M It is Arabic for "with that description", meaning despite what has just been said. It belongs to bureaucratic and legal prose, alongside «مع‌هذا» and «مع‌ذلک». In ordinary writing «با این حال» or «با وجود این» do the same work and sound less stiff.
+R Persian vocabulary
+
+@ fa 4 g=eghmaz
+F اغماض
+Q What does this word mean?
+A Overlooking a fault; turning a blind eye
+O Deep sleep | Sharp criticism | Sudden anger
+T It comes from an Arabic verb for closing the eyes.
+X اغماض is deliberately overlooking something.
+M «قابل اغماض» means negligible: an error small enough to be ignored. «با اغماض» means leniently. The pure Persian equivalent, «چشم‌پوشی», says exactly the same thing with native words: covering the eyes. Formal Persian often has such pairs, one Arabic and one Persian.
+R Persian vocabulary
+
+@ fa 4 g=hasrat
+Q Which word means a bitter longing for something lost or never had?
+A حسرت
+O حیرت | عبرت | غیرت
+T People are said to «eat» it, and it can be left in the heart.
+X حسرت is regretful longing. حیرت is astonishment, عبرت is a lesson drawn from experience and غیرت is zeal or honour.
+M «حسرت خوردن» is to pine or to envy wistfully, and «حسرت به دل ماندن» is to be left with an unfulfilled wish. The four options differ by one or two letters and all end in the same Arabic pattern, which makes them a classic trap in reading.
+R Persian vocabulary
+
+@ fa 4 g=pateh
+F پته‌اش روی آب افتاد
+Q What does this expression mean?
+A His secret was exposed
+O He lost his job | He fell seriously ill | He inherited a fortune
+T «پته» was a written permit or receipt.
+X "His slip of paper fell on the water" means that what he was hiding came out.
+M پته was a pass or customs receipt. One explanation is that a forged or hidden paper floating into view gave its owner away. The active form is «پتهٔ کسی را روی آب ریختن», to expose someone. It is used for scandals, exposed lies and unmasked frauds.
+R Amsal o Hekam
+
+@ fa 4 g=nushdaru
+F نوشدارو پس از مرگ سهراب
+Q What does this expression mean?
+A Help that arrives too late to be of any use
+O A cure worse than the disease | Revenge taken on an innocent person | A gift given to the wrong person
+T The story is in the Shahnameh.
+X "The antidote after Sohrab's death" is a remedy that comes when nothing can be done.
+M In Ferdowsi's epic, Rostam mortally wounds a young warrior and then learns it is his son. He sends to King Kavus for the نوشدارو, a cure-all, but the king delays out of fear of two such heroes, and Sohrab dies before it arrives.
+R Rostam and Sohrab ; Shahnameh
+
+@ fa 4 g=ash
+F آش نخورده و دهان سوخته
+Q What does this expression mean?
+A To suffer the blame or the cost of something one never did or enjoyed
+O To be greedy at the table | To speak before thinking | To fear something harmless
+T The mouth is burnt, yet no soup was eaten.
+X "Soup not eaten, mouth burnt" is paying for something you had no part in.
+M It describes the person who is punished for another's deed, or who bears the cost of a pleasure they never had. In the usual telling, a servant holding his aching jaw is accused of stealing a taste of the master's hot soup, although he never touched it.
+R Amsal o Hekam
+
+@ fa 4 g=divar
+F دیوار موش دارد، موش هم …
+Q Complete the proverb.
+A گوش دارد
+O هوش دارد | جوش دارد | دوش دارد
+T English says that walls have these.
+X «دیوار موش دارد، موش هم گوش دارد»: walls have mice, and mice have ears.
+M The proverb warns that someone may be listening. Persian adds a step to the English version: the wall has a mouse, and the mouse has ears. The rhyme of «موش» and «گوش» makes it memorable. It is said in a lowered voice when a conversation turns to something private.
+R Amsal o Hekam
+
+@ fa 4 g=azmast
+F از ماست که …
+Q Complete the saying.
+A بر ماست
+O در ماست | با ماست | بی ماست
+T An eagle says it on seeing its own feather on the arrow that struck it.
+X «از ماست که بر ماست»: what befalls us comes from ourselves.
+M It is the last line of Naser Khosrow's poem about a proud eagle brought down by an arrow fletched with eagle feathers. The phrase is now a proverb for self-inflicted harm, said when a group is undone by its own members or its own mistakes.
+R Nasir Khusraw
+
+@ fa 5 g=zhazh
+F ژاژخایی
+Q What does this word mean?
+A Talking nonsense; idle babble
+O Hard physical labour | Careful bookkeeping | Secret plotting
+T Literally, it is chewing a tasteless desert plant.
+X ژاژخایی is talking rubbish, from «ژاژ» and «خاییدن», to chew.
+M ژاژ is a dry, thorny plant that a camel can chew for a long time without getting anything from it. So «ژاژ خاییدن» came to mean producing words with no substance. It is pure Persian, has the rare letter ژ twice, and appears in classical verse as an insult.
+R Persian vocabulary ; Dehkhoda Dictionary
+
+@ fa 5 g=mostazhar
+F مستظهر
+Q What does this word mean?
+A Relying on someone's backing; supported
+O Exposed to danger | Awaiting a verdict | Free of debt
+T Its root is the Arabic word for the back.
+X مستظهر means having support behind you, with the preposition «به».
+M The root is «ظهر», the back, so the sense is of having someone at your back. «مستظهر به حمایت مردم» is "backed by the support of the people". It appears mainly in formal letters and political statements, and sounds ceremonious in everyday speech.
+R Persian vocabulary
+
+@ fa 5 g=talammoz
+F تلمذ
+Q What does this word mean?
+A Studying under a teacher
+O Teaching a large class | Copying a manuscript | Travelling for trade
+T It shares a root with «تلمیذ», an old word for a pupil.
+X تلمذ is being someone's student: «نزد او تلمذ کرد», he studied under him.
+M The word is found in biographies of scholars, poets and musicians, where naming one's teachers is a matter of pride. تلمیذ, pupil, came into Arabic from Aramaic and is related to the Hebrew word talmid. Everyday Persian would say «شاگردی کردن» instead.
+R Persian vocabulary
+
+@ fa 5 g=quz
+F قوز بالا قوز
+Q What does this expression mean?
+A One trouble piled on top of another
+O A reward for patience | A promise that was kept | An unexpected visitor
+T «قوز» is a hump on the back.
+X "A hump on top of a hump" is a second misfortune added to the first.
+M In the folk tale, a hunchback stumbles on spirits dancing in a bathhouse, joins in cheerfully, and they take his hump away. A second hunchback tries the same on a night when they are mourning. Annoyed, they add the first man's hump to his own.
+R Amsal o Hekam
+
+@ fa 5 g=khar
+F خر ما از کرگی دم نداشت
+Q What does this expression mean?
+A I give up my claim, because pursuing it only brings more trouble
+O We were poor from the beginning | Our family has always been stubborn | The fault was there from birth
+T The speaker is withdrawing a complaint.
+X "Our donkey had no tail even as a foal" is said when dropping a claim to escape something worse.
+M In the tale, a man who tried to help pull a donkey from the mud tears off its tail, and a chain of accidents brings several accusers to court with him. The judge's rulings are so absurd that each accuser withdraws. The donkey's owner declares that the animal never had a tail.
+R Amsal o Hekam
+
+@ poet 1 g=hafez
+Q The pen name «حافظ» means what?
+A One who knows the Quran by heart
+O Guardian of the city gate | Keeper of the royal library | Singer of the dawn prayer
+T He says in one poem that he knows it in fourteen versions.
+X A hafez is someone who has memorised the Quran, which Shams al-Din Mohammad of Shiraz had.
+M His given name was Shams al-Din Mohammad, and he lived in Shiraz in the fourteenth century. The pen name signs the last couplet of almost every ghazal. His learning matters to the poems: many of his sharpest lines about hypocrisy turn on Quranic language used against those who misuse it.
+R Hafez
+
+@ poet 2 g=rudaki
+F بوی جوی مولیان آید همی / یاد یار مهربان آید همی
+Q Who wrote this?
+A Rudaki · رودکی
+O Ferdowsi · فردوسی | Saadi · سعدی | Khayyam · خیام
+T He is called the father of Persian poetry and served the Samanid court.
+X Rudaki composed it in the tenth century to draw the Samanid emir back to Bukhara.
+M The story, told by Nezami Aruzi, is that the emir had lingered too long in Herat and his homesick courtiers begged Rudaki to help. He sang these lines to the harp, and the emir rode for Bukhara without stopping to put on his boots. The Juy-e Mulian was a stream there.
+R Rudaki
+
+@ poet 2 g=hafez
+F درخت دوستی بنشان که کام دل به بار آرد
+Q Finish the couplet by Hafez.
+A نهال دشمنی برکن که رنج بی‌شمار آرد
+O که عشق آسان نمود اول ولی افتاد مشکل‌ها | ببین تفاوت ره کز کجاست تا به کجا | ثبت است بر جریده عالم دوام ما
+T The second half gives the opposite advice, about enmity.
+X "Plant the tree of friendship, for it bears the heart's desire; pull up the sapling of enmity, for it brings countless pains."
+M The couplet opens one of Hafez's most quoted ghazals and is balanced like a proverb: tree against sapling, plant against uproot, joy against pain. It is often inscribed on gifts and read at gatherings. The three wrong options are the second halves of other famous lines by Hafez.
+R Hafez ; The Divan of Hafez
+
+@ poet 2 g=saadi
+F تو نیکی می‌کن و در دجله انداز / که ایزد در بیابانت دهد باز
+Q What does this couplet by Saadi advise?
+A Do good without expecting anything back
+O Never travel through the desert alone | Save your wealth for hard times | Avoid the company of the powerful
+T The good deed is thrown into a river, yet it comes back.
+X "Do good and cast it into the Tigris; God will return it to you in the desert."
+M The Tigris carries the deed away, so the giver cannot follow it or claim credit. The reward arrives where it is least expected and most needed, in the desert. The line is quoted so often that its first half works as a proverb on its own.
+R Saadi Shirazi
+
+@ poet 2 g=rumi
+F هر کسی از ظن خود شد یار من / از درون من نجست اسرار من
+Q What does this couplet from the opening of the Masnavi say?
+A Everyone befriended me through their own idea of me; no one looked for my inner secret
+O Everyone left me when my fortune changed | I trusted my friends and they kept my secrets | I searched within myself and found no one
+T «ظن» is a guess or an assumption.
+X The reed flute complains that each listener hears only what they already imagine.
+M The speaker is the reed, cut from the reed bed and crying to return, Rumi's image for the soul separated from its origin. This couplet says that happy and unhappy listeners alike take the song for their own mood. It is quoted whenever someone feels understood only on the surface.
+R Masnavi ; Rumi
+
+@ poet 2 g=ferdowsi
+F بسی رنج بردم در این سال سی
+Q Finish the couplet traditionally attributed to Ferdowsi.
+A عجم زنده کردم بدین پارسی
+O که از باد و باران نیابد گزند | که تخم سخن را پراکنده‌ام | ز دانش دل پیر برنا بود
+T He names the language he wrote in.
+X "I suffered much in these thirty years; I brought the Persians back to life with this Persian."
+M Ferdowsi finished the Shahnameh around 1010 after some three decades of work. The poem's fifty thousand couplets use very few Arabic words, and it is credited with fixing New Persian as a literary language. The wrong options are also second halves of well-known lines from the epic.
+R Shahnameh ; Ferdowsi
+
+@ poet 2 g=forms
+Q What is a poet's «تخلص»?
+A The pen name placed in the closing couplet of a ghazal
+O The opening couplet of a poem | The refrain repeated after the rhyme | A dedication to a patron
+T «حافظ» and «سعدی» are both examples.
+X The takhallos is the pen name with which a poet signs a poem, usually in the last couplet.
+M The custom became standard in the ghazal from about the twelfth century. Poets often address themselves by the name, with advice or irony. The opening couplet is the «مطلع», the closing one the «مقطع», and the repeated word after the rhyme is the «ردیف».
+R Takhallus ; Ghazal
+
+@ poet 3 g=hafez
+F صلاح کار کجا و من خراب کجا
+Q Finish the couplet by Hafez.
+A ببین تفاوت ره کز کجاست تا به کجا
+O که عشق آسان نمود اول ولی افتاد مشکل‌ها | نهال دشمنی برکن که رنج بی‌شمار آرد | خود غلط بود آنچه ما پنداشتیم
+T It measures the distance between two roads.
+X "Where is right conduct, and where am I, the ruined one? See how far apart the two roads lie."
+M «خراب» here means ruined by love and wine. The speaker does not claim virtue; he marks how far he stands from it. The phrase «تفاوت ره از کجاست تا به کجا» has become a set expression for any wide gap between two things.
+R Hafez
+
+@ poet 3 g=hafez2
+F واعظان کاین جلوه در محراب و منبر می‌کنند / چون به خلوت می‌روند آن کار دیگر می‌کنند
+Q In this couplet, what is Hafez attacking?
+A The hypocrisy of preachers
+O The cruelty of kings | The greed of merchants | The ignorance of the young
+T Notice the gap between the pulpit and the private room.
+X "The preachers who make such a show at prayer niche and pulpit do that other thing when they are alone."
+M Hafez lived through reigns in which public piety was enforced in Shiraz, notably under Mobarez al-Din, whom he nicknamed the «محتسب», the morals inspector. His constant target is not faith but its public performance. He leaves "that other thing" unnamed, which is part of the sting.
+R Hafez
+
+@ poet 3 g=saadi
+F ابر و باد و مه و خورشید و فلک در کارند
+Q Finish the couplet by Saadi.
+A تا تو نانی به کف آری و به غفلت نخوری
+O که ایزد در بیابانت دهد باز | پیش از آن کز تو نیاید هیچ کار | مرده آن است که نامش به نکویی نبرند
+T All of nature is at work so that you may eat.
+X "Cloud, wind, moon, sun and sky are all at work, so that you may earn a loaf and not eat it heedlessly."
+M The couplet is from the preface to the Golestan and is about gratitude. The whole universe labours for one piece of bread, so to eat without awareness is an injustice. The wrong options are second halves of other well-known couplets by Saadi.
+R Golestan (Saadi)
+
+@ poet 3 g=saadi2
+Q Saadi's Bustan, completed in 1257, is written in which form?
+A Entirely in verse, as a masnavi
+O Rhymed prose mixed with verse | A cycle of ghazals | Quatrains
+T Its companion, the Golestan, followed a year later in a different form.
+X The Bustan is a long poem in rhyming couplets, in ten chapters on subjects such as justice, love and humility.
+M Saadi wrote it on returning to Shiraz after some thirty years of travel, and dedicated it to the local Salghurid ruler. It uses the same metre as the Shahnameh, but for moral tales rather than battles. The Golestan of 1258 mixes rhymed prose with short verses.
+R Bustan (book)
+
+@ poet 3 g=saadi3
+F مشک آن است که خود ببوید، نه آنکه عطار بگوید
+Q What does this saying from Saadi's Golestan mean?
+A Real merit shows itself and needs no advertising
+O Expensive things are not always the best | A seller should never be trusted | Perfume fades faster than fame
+T Musk needs no salesman.
+X "Musk is what gives off its own scent, not what the perfumer says it is."
+M The line comes from the eighth chapter of the Golestan, on the conduct of society, and is one of dozens of its sentences that became proverbs. It is said of people who praise themselves, and of products that need heavy advertising. The rhyme of «ببوید» and «بگوید» is typical of Saadi's prose.
+R Golestan (Saadi)
+
+@ poet 3 g=rumi
+Q Rumi's collection of lyric poems is named after whom?
+A Shams of Tabriz, his spiritual companion
+O His father, Baha al-Din Valad | The Seljuk sultan of Konya | His son, Sultan Valad
+T He was a wandering dervish who arrived in Konya in 1244.
+X The collection is the Divan-e Shams-e Tabrizi, and many of its ghazals are signed with the name of Shams.
+M The meeting with Shams turned Rumi from a respected preacher into a poet. After Shams disappeared, probably in 1247 or 1248, Rumi poured his grief into thousands of ghazals and often used his friend's name where a poet would put his own pen name.
+R Divan-i Shams-i Tabrizi ; Shams Tabrizi
+
+@ poet 3 g=rumi2
+Q In the Masnavi's story of Moses and the shepherd, why does God rebuke Moses?
+A For scolding a simple man whose prayer was sincere
+O For losing his flock | For refusing to feed a stranger | For doubting that the sea would part
+T The shepherd had offered to comb God's hair and mend His shoes.
+X Moses calls the shepherd's homely prayer blasphemy, and God tells him he was sent to unite, not to divide.
+M The key line is «تو برای وصل کردن آمدی / نی برای فصل کردن آمدی». God adds that He looks at the heart and its state, not at the words. The story is Rumi's best-known statement that sincerity matters more than correct form.
+R Masnavi
+
+@ poet 3 g=shahnameh
+Q In the Shahnameh, whom does Rostam kill in single combat without knowing who he is?
+A His own son, Sohrab
+O His half-brother, Shaghad | His father, Zal | His king, Kay Kavus
+T The young man wore an armband that Rostam had once left with the boy's mother.
+X Rostam kills Sohrab, the son he never met, and recognises him only by the token on his arm.
+M Sohrab was born to Tahmineh, princess of Samangan, after Rostam had left. Father and son meet as champions of opposing armies and each hides his name. The episode is the most famous tragedy in Persian literature and was retold in English verse by Matthew Arnold.
+R Rostam and Sohrab
+
+@ poet 3 g=khayyam
+F اسرار ازل را نه تو دانی و نه من / وین حرف معما نه تو خوانی و نه من
+Q What is the theme of this opening of a quatrain attributed to Khayyam?
+A No one can know the secrets of eternity
+O Lovers should keep each other's secrets | Wine reveals what the sober hide | Kings and beggars read the same book
+T «ازل» is eternity without a beginning.
+X "Neither you nor I know the secrets of eternity; neither you nor I can read this riddle."
+M Doubt about what can be known is the mark of the quatrains that carry Khayyam's name. In his lifetime he was famous as a mathematician and astronomer, and how many of the poems are really his is still argued. The form is the «رباعی»: four half-lines, the third usually unrhymed.
+R Rubaiyat of Omar Khayyam ; Omar Khayyam
+
+@ poet 3 g=attar
+Q In Attar's Conference of the Birds, which bird leads the others on their journey?
+A The hoopoe
+O The nightingale | The falcon | The peacock
+T In the Quran it carries messages between Solomon and the Queen of Sheba.
+X The hoopoe, «هدهد», guides the birds through seven valleys in search of their king.
+M Each bird offers an excuse for not going, and each stands for a human weakness: the nightingale's attachment to the rose, the falcon's pride in serving kings. The hoopoe answers every one with a story. Attar, a pharmacist of Nishapur, wrote the poem in the late twelfth century.
+R The Conference of the Birds ; Attar of Nishapur
+
+@ poet 3 g=babataher
+Q Baba Taher of Hamadan is known for short poems in which form?
+A Do-bayti: two couplets in a local dialect
+O Long odes in praise of kings | Epic narrative verse | Rhymed prose tales
+T Each poem is only four half-lines long.
+X Baba Taher wrote do-baytis, folk quatrains in a western Iranian dialect.
+M The do-bayti differs from the ruba'i in its metre, which is closer to folk song. Baba Taher, an eleventh-century mystic, is called «عریان», the naked, for his poverty. His verses, in a dialect related to Lori, are still sung, and his tomb stands in Hamadan.
+R Baba Tahir
+
+@ poet 3 g=obeyd
+Q The fourteenth-century writer Obeyd Zakani is remembered above all for what?
+A Satire, including the tale «موش و گربه»
+O Mystical commentaries on scripture | Battle epics | Love poems for a prince of Shiraz
+T His best-known story has a cat who pretends to repent.
+X Obeyd Zakani is the great satirist of classical Persian, traditionally the author of "Mouse and Cat".
+M In that poem a cat makes a show of piety, the mice bring him gifts, and he eats them. It is read as an attack on hypocritical rulers. A contemporary of Hafez in Shiraz, Obeyd also wrote the «اخلاق‌الاشراف», a mock treatise on the ethics of the nobility.
+R Ubayd Zakani
+
+@ poet 3 g=bahar
+Q Mohammad-Taqi Bahar held which title, the last poet in Iran to do so?
+A Malek o-Sho'ara, king of poets
+O Lesan ol-Gheyb, tongue of the unseen | Sheikh-e Ajall, the most eminent master | Hakim-e Tus, the sage of Tus
+T He inherited it from his father at the shrine in Mashhad.
+X Bahar was Malek o-Sho'ara, poet laureate, a title granted in 1904 when he was about eighteen.
+M He used classical forms for modern subjects such as the constitution and freedom, sat in parliament, edited newspapers and wrote a standard history of Persian prose style. The other three titles belong by tradition to Hafez, Saadi and Ferdowsi.
+R Mohammad-Taqi Bahar
+
+@ poet 3 g=nima
+Q What did Nima Yushij change in Persian verse?
+A He let lines vary in length and freed rhyme from a fixed place
+O He wrote only in the Mazandarani dialect | He removed all imagery from poems | He replaced Persian metres with French ones
+T The metre survives, but the lines are no longer equal.
+X Nima kept metre but let each line be as long as its thought, with rhyme where it was needed.
+M For a thousand years every line of a Persian poem had matched the others in length. Nima's poems from «افسانه» in 1922 to «ققنوس» in 1937 broke that rule step by step. The result is called «شعر نیمایی» or «شعر نو», new poetry.
+R Nima Yooshij
+
+@ poet 3 g=sepehri
+Q Under what title were Sohrab Sepehri's poems collected?
+A «هشت کتاب», Eight Books
+O «هوای تازه», Fresh Air | «زمستان», Winter | «آخر شاهنامه», The End of the Shahnameh
+T The number in the title counts his collections.
+X Sepehri's eight collections were published together as «هشت کتاب» in 1977.
+M Sepehri, born in Kashan in 1928, was also a painter, and his poems share his paintings' spare attention to water, trees and light. The long poem «صدای پای آب» is his best known. The other titles are by Shamlou and, for the last two, Akhavan-Sales.
+R Sohrab Sepehri
+
+@ poet 3 g=forough
+Q Forough Farrokhzad's 1964 collection, a landmark of modern Persian poetry, is called what?
+A «تولدی دیگر», Another Birth
+O «هشت کتاب», Eight Books | «هوای تازه», Fresh Air | «افسانه», Legend
+T The title announces a new beginning.
+X «تولدی دیگر» marked a new maturity in Farrokhzad's voice and in Persian women's writing.
+M Her earlier books had already caused scandal by speaking openly of a woman's desire. In 1962 she also made «خانه سیاه است», a short documentary about a leprosy colony that is counted among the foundations of Iranian new-wave cinema. She died in a car accident in 1967, aged thirty-two.
+R Forugh Farrokhzad
+
+@ poet 3 g=devices
+Q Which device uses a single word with two meanings, both in play?
+A ایهام
+O تشبیه | اغراق | تضاد
+T Hafez is its acknowledged master.
+X ایهام is deliberate double meaning. The others are simile, hyperbole and antithesis.
+M In the textbook definition a word has a near meaning and a far one, and the poet intends the far one while the reader first sees the near. In Hafez both usually work at once, which is why a line can be read as worldly and mystical together.
+R Hafez ; Persian literature
+
+@ poet 3 g=devices2
+Q Which device is a brief allusion to a well-known story, verse or saying?
+A تلمیح
+O جناس | استعاره | ایهام
+T Mentioning Joseph's well or Farhad's mountain is one.
+X تلمیح is allusion. The others are wordplay on similar sounds, metaphor and double meaning.
+M Classical poets could count on readers knowing the Quran, the Shahnameh and the famous love stories. A single name such as Joseph, Jamshid or Majnun brings a whole tale into the line. Hafez's «یوسف گم گشته بازآید به کنعان» depends entirely on the reader knowing the story of Joseph.
+R Allusion ; Persian literature
+
+@ poet 3 g=devices3
+Q Which device gathers words from one family of meaning, such as rose, nightingale and garden?
+A مراعات نظیر
+O حسن تعلیل | تلمیح | واج‌آرایی
+T Its other name is «تناسب».
+X مراعات نظیر is bringing together words that belong to one set.
+M Saadi's «ابر و باد و مه و خورشید و فلک» lists five things of the sky in one half-line. The device gives a line unity, and it is one of the first that students of Persian rhetoric learn to spot. واج‌آرایی, by contrast, is the repetition of a sound.
+R Persian literature
+
+@ poet 3 g=forms2
+Q How does a masnavi rhyme?
+A The two halves of each couplet rhyme with each other
+O Every couplet ends on the same rhyme | Only the opening couplet rhymes | It does not rhyme at all
+T That freedom is why long stories are told in this form.
+X In a masnavi each couplet has its own rhyme, so the poem can run to any length.
+M Ghazals and qasidas keep one rhyme throughout, which limits them to a few dozen lines. The masnavi's changing rhyme made possible the Shahnameh, Nezami's romances and Rumi's Masnavi-ye Ma'navi, which takes its name from the form and runs to about 25,000 couplets.
+R Masnavi (poetic form)
+
+@ poet 4 g=hafez3
+Q In the poetry of Hafez, who is the «رند»?
+A A free spirit who scorns show-piety and respectability
+O A devout judge of religious law | A wealthy patron of poets | A soldier guarding the city gate
+T Hafez sets him against the «زاهد» and the «محتسب».
+X The rend is Hafez's hero: outwardly disreputable, inwardly honest.
+M Before Hafez the word meant a rogue or street tough. He turned it into an ideal: someone who cares nothing for reputation, drinks openly and is therefore free of hypocrisy. The opposing figures are the ascetic, the preacher and the morals inspector, who look pious and are not.
+R Hafez
+
+@ poet 4 g=rumi3
+F پای استدلالیان چوبین بود / پای چوبین سخت بی‌تمکین بود
+Q What is Rumi criticising in this couplet?
+A Relying on logical argument alone to reach the truth
+O Building houses out of wood | Travelling without a guide | Trusting the promises of rulers
+T «استدلال» is reasoning by proof.
+X "The leg of those who reason is made of wood, and a wooden leg is very unsteady."
+M Rumi does not reject reason; he says it cannot carry a person the whole way. For him the philosophers' proofs are a prosthesis, useful but stiff, while direct experience is a living limb. The couplet is still quoted in arguments about the limits of logic.
+R Masnavi
+
+@ poet 4 g=shahnameh2
+Q In the Shahnameh, which creature raises the white-haired infant Zal?
+A The Simorgh
+O A lioness | The Homa | A white demon
+T It nests on Mount Alborz and later gives Zal a feather to burn in time of need.
+X The Simorgh, a great and wise bird, finds the abandoned baby and rears him in her nest.
+M Zal's father Sam abandons him because he was born with white hair. Years later the Simorgh returns him, with a feather for summoning her. She helps at the difficult birth of Zal's son Rostam and later tells Rostam how to defeat Esfandiyar.
+R Simurgh ; Zāl
+
+@ poet 4 g=shahnameh3
+Q The hero Esfandiyar is invulnerable except in which part of his body?
+A His eyes
+O His heel | His shoulder | His heart
+T Rostam's forked arrow of tamarisk wood finds the place.
+X Esfandiyar's body is proof against weapons, but his eyes are not.
+M In one tradition he was made invulnerable by bathing in holy water and closed his eyes as he went under. The parallel with Achilles' heel and Siegfried's shoulder is often noted. His death at Rostam's hands, forced by a king's command, is the epic's great conflict of duty.
+R Esfandiyār
+
+@ poet 4 g=khayyam2
+Q Apart from poetry, Omar Khayyam led the team that produced which achievement in 1079?
+A The Jalali calendar
+O The first astrolabe | A map of the Silk Road | The decimal number system
+T It was commissioned by the Seljuk sultan Malik-Shah.
+X Khayyam's observatory team at Isfahan produced the Jalali solar calendar, more accurate than the later Gregorian one.
+M The calendar begins the year at the spring equinox and is the basis of the solar calendar used in Iran today. Khayyam also wrote a treatise on algebra that solved cubic equations geometrically. His fame as a poet came centuries later, largely through Edward FitzGerald's English version.
+R Jalali calendar ; Omar Khayyam
+
+@ poet 4 g=nezami
+Q Which of these is NOT one of the five poems of Nezami's Khamseh?
+A Vis and Ramin
+O Khosrow and Shirin | Haft Peykar | Makhzan al-Asrar
+T The odd one out was written about a century earlier by Fakhr al-Din Gorgani.
+X Vis and Ramin is by Gorgani. Nezami's five are Makhzan al-Asrar, Khosrow and Shirin, Leyli and Majnun, Haft Peykar and the Eskandar-nameh.
+M Nezami of Ganja, who died around 1209, set the model for Persian romantic epic. Later poets, including Amir Khosrow and Jami, wrote their own sets of five in answer. Gorgani's earlier romance, drawn from a Parthian story, influenced Nezami's Khosrow and Shirin.
+R Nizami Ganjavi ; Vis and Rāmin
+
+@ poet 4 g=jami
+Q What does the title of Jami's «هفت اورنگ» mean?
+A Seven Thrones
+O Seven Seas | Seven Cities | Seven Veils
+T It is also the Persian name of the constellation the Great Bear.
+X Haft Awrang, "Seven Thrones", is Jami's set of seven long poems.
+M Jami of Herat, who died in 1492, is often called the last great classical Persian poet. The seven poems include his versions of Yusof and Zoleykha and Leyli and Majnun. The title plays on the seven bright stars of the Great Bear.
+R Haft Awrang ; Jami
+
+@ poet 4 g=naser
+F درخت تو گر بار دانش بگیرد / به زیر آوری چرخ نیلوفری را
+Q What does Naser Khosrow promise in this couplet?
+A With knowledge, you can master the heavens themselves
+O A well-watered tree gives shade to everyone | The wheel of fortune always turns | Old trees must make way for young ones
+T «چرخ نیلوفری» is the blue wheel of the sky.
+X "If your tree bears the fruit of knowledge, you will bring the blue wheel of heaven beneath you."
+M Naser Khosrow, an eleventh-century poet, traveller and Ismaili thinker, put learning above all else and refused to write flattery for kings. The poem this comes from begins by telling the reader to stop blaming the sky for their troubles. His travel book, the Safarnameh, is a classic of Persian prose.
+R Nasir Khusraw
+
+@ poet 4 g=saeb
+Q Saeb Tabrizi is the leading poet of which style?
+A The Indian style, sabk-e hendi
+O The Khorasani style | The Iraqi style | The Return movement
+T It is named after the country whose courts welcomed Persian poets in the Safavid period.
+X Saeb, who died around 1676, is the master of the Indian style, known for intricate and surprising images.
+M Many Persian poets of the sixteenth and seventeenth centuries found patrons at the Mughal court. The style prizes the single brilliant couplet built on an unexpected comparison drawn from everyday life. Later critics in Iran rejected it as too complicated and called for a return to the older masters.
+R Saib Tabrizi ; Indian style (Persian poetry)
+
+@ poet 4 g=shamlou
+Q Ahmad Shamlou is the central figure of which kind of poetry?
+A She'r-e sepid, verse with neither metre nor rhyme
+O The classical ghazal revived | Children's verse in dialect | Religious elegy
+T «سپید» means white, or blank.
+X Shamlou went a step beyond Nima and gave up metre altogether, relying on the music of the language itself.
+M His 1957 collection «هوای تازه» established the manner. He drew on the rhythms of old Persian prose and of translated scripture. Shamlou also compiled the vast folklore encyclopaedia «کتاب کوچه». He published under the pen name «ا. بامداد».
+R Ahmad Shamlou
+
+@ poet 4 g=akhavan
+Q Mehdi Akhavan-Sales's poem «زمستان», from the mid-1950s, is usually read as what?
+A A picture of political despair after the 1953 coup
+O A celebration of the New Year | A hymn to the mountains of Khorasan | A lament for a lost love
+T In it nobody returns a greeting, and heads are sunk into collars against the cold.
+X The frozen city of "Winter" stands for the silence and fear that followed the fall of Mosaddeq.
+M Akhavan combined Nima's free lines with the heavy, archaic diction of Khorasan's old poets. The poem never mentions politics; the cold does all the work. Its opening, about no one wanting to answer a greeting, is among the best-known lines of modern Persian verse.
+R Mehdi Akhavan-Sales
+
+@ poet 4 g=behbahani
+Q Why is Simin Behbahani sometimes called «نیمای غزل»?
+A She renewed the ghazal with new metres and everyday subjects
+O She translated Nima's poems into ghazals | She was Nima's student and editor | She wrote only in free verse
+T She kept the old form and changed what it could hold.
+X Behbahani did for the ghazal what Nima did for verse in general: she widened its rhythms and its subjects.
+M She introduced dozens of metres never used before, some taken from the rhythm of ordinary speech, and wrote ghazals about war, poverty, prisoners and daily life. She was twice nominated for the Nobel Prize and died in Tehran in 2014.
+R Simin Behbahani
+
+@ poet 4 g=devices4
+Q In classical rhetoric, what is «جناس»?
+A Using words alike in sound or spelling but different in meaning
+O Giving human qualities to objects | Repeating one consonant through a line | Asking a question that needs no answer
+T «شیر» the lion and «شیر» the milk can make one.
+X جناس is play on words that look or sound alike.
+M When the two words are identical it is «جناس تام», complete; when they differ by a letter or a vowel it is «جناس ناقص». Rumi's line contrasting شیر the lion with شیر the milk, written the same way, is the standard classroom example.
+R Paronomasia ; Persian literature
+
+@ poet 4 g=devices5
+Q What is «حسن تعلیل»?
+A Giving a poetic, imagined reason for a real thing
+O Praising someone while seeming to blame them | Ending a poem with a prayer | Listing things from one family of meaning
+T The cloud weeps because it has seen the lover's sorrow.
+X حسن تعلیل, "beauty of explanation", invents a fanciful cause for something ordinary.
+M The poet knows the real reason and offers a more beautiful one: the tulip is red from the blood of a king, the cypress stands straight out of respect for the beloved. The device is especially loved by poets of the Indian style.
+R Persian literature
+
+@ poet 5 g=metre
+Q The Shahnameh is composed throughout in which metre?
+A Motaqareb
+O Ramal | Hazaj | Rajaz
+T Its foot is short-long-long, repeated.
+X The epic uses «متقارب»: fa'ulun three times, then a shortened foot, in each half-line.
+M The steady marching rhythm suited heroic narrative so well that later epics, and Saadi's Bustan, adopted it. You can hear it in «توانا بود هر که دانا بود». Rumi's Masnavi uses ramal instead, and Nezami's Leyli and Majnun is in a form of hazaj.
+R Persian metres ; Shahnameh
+
+@ poet 5 g=kadkani
+Q Under which pen name does the poet and scholar Mohammad-Reza Shafiei Kadkani publish his verse?
+A M. Sereshk · م. سرشک
+O M. Omid · م. امید | A. Bamdad · ا. بامداد | H. E. Sayeh · ه. ا. سایه
+T «سرشک» is a literary word for a teardrop.
+X Shafiei Kadkani signs his poems «م. سرشک».
+M He was born in 1939 near Nishapur and taught for decades at the University of Tehran, where his classes on classical poetry were famously crowded. The other names belong to Akhavan-Sales, Shamlou and Hushang Ebtehaj.
+R Mohammad-Reza Shafiei Kadkani
+
+@ poet 5 g=styles
+Q Which group of poets belongs to the Khorasani style, the earliest period of New Persian verse?
+A Rudaki, Ferdowsi and Manuchehri
+O Hafez, Saadi and Rumi | Saeb, Kalim and Bidel | Nima, Shamlou and Akhavan
+T They wrote for the Samanid and Ghaznavid courts, before the Mongols came.
+X The Khorasani style of the tenth and eleventh centuries is plain, direct and full of nature and court life.
+M Persian literary history is usually divided into the Khorasani style, the Iraqi style of Saadi, Rumi and Hafez, the Indian style, and the Return movement that led to the modern age. The scheme was set out by Bahar in the twentieth century.
+R Persian literature ; Rudaki
