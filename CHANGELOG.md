@@ -4,12 +4,33 @@ Every released version has a tag on GitHub (for example `v2.0.0`), created autom
 
 | Version | Released | Tag | Built on branch | Stored data format |
 | --- | --- | --- | --- | --- |
+| 2.2.0 | 2026-12-28 | `v2.2.0` | `feature/soft-fabric` | 2 |
 | 2.1.0 | 2026-12-16 | `v2.1.0` | `feature/the-hunt-and-levels` | 2 |
 | 2.0.1 | 2026-12-14 | `v2.0.1` | `fix/first-visit-reload` | 2 |
 | 2.0.0 | 2026-12-14 | `v2.0.0` | `feature/daily-quest-and-programme-views` | 2 |
 | 1.0.0 | 2026-12-13 | `v1.0.0` | `main` | 1 |
 
 Version numbers: the first number changes for a big change, the second for a new feature, the third for a bug fix. An upgrade never changes or removes what a person's phone has stored; it only adds new settings.
+
+## 2.2.0 · 2026-12-28 · A softer look
+
+**Open the app:** https://shahin-execloud.github.io/commute-quest/
+
+The same calm, tactile style as the owner's other apps, with Commute Quest's own lime and cyan.
+
+### New
+- **Soft fabric.** Screens look like soft graphite cloth with a fine weave and a gentle light from above. Cards, the hero and the tab bar are raised on a soft shadow and have rounder corners.
+- **Soft pills.** Buttons, chips and answer options are rounded pillows that sink a little when tapped. Reduce Motion turns the movement off.
+- **Pressed in.** Search, text fields and switches sit slightly into the cloth, so it is clear where to type and choose.
+- **Room to breathe.** More space between sections, so you look at one thing at a time on a busy ride.
+- **Same energy.** Lime still marks the next action and cyan the highlights. Wrong-answer coral is a shade lighter so it stays readable on the grey cloth. Text keeps at least 4.5 to 1 contrast.
+
+### Kept
+- Nothing stored changes; the format stays 2. The update arrives by itself as before. No new files.
+
+### For maintainers
+- Every colour and shadow is still a variable in `:root`; the new ones are `--page`, `--weave`, `--cloth`, `--pillow`, `--wellbg`, `--seam`, `--tabon`, `--soft`, `--lift`, `--well`, `--glowl`, `--gap`, `--r-card` and `--r-row`. The soft fabric layer is the last section of `css/app.css`.
+- `tests/v22.js` adds checks for the look (contrast, the shared values, states that keep their colours). The FR-2.15 check now names the new base colours.
 
 ## 2.1.0 · 2026-12-16 · New questions every week, levels and Dig deeper
 

@@ -1,11 +1,24 @@
-/* Commute Quest 2.0 look: one shared set of colours, sizes, spacing and components (FR-2.15).
-   Dark base, one vivid lime accent with a cyan highlight. Sizes are in rem so they follow the phone's text size. */
+/* Commute Quest look: one shared set of colours, sizes, spacing and components (FR-2.15).
+   2.2: soft fabric, the same calm, tactile style as the owner's other apps. Graphite cloth with a fine weave, rounded raised cards,
+   soft pill buttons that sink a little when pressed, fields pressed into the cloth, and more space between sections.
+   The quest's energy stays in its two colours: a vivid lime accent with a cyan highlight. Sizes are in rem so they follow the phone's text size. */
 @font-face{font-family:'Inter';font-style:normal;font-display:swap;font-weight:100 900;src:url(../fonts/inter-latin.woff2) format('woff2-variations'),url(../fonts/inter-latin.woff2) format('woff2')}
 @font-face{font-family:'Space Grotesk';font-style:normal;font-display:swap;font-weight:300 700;src:url(../fonts/space-grotesk-latin.woff2) format('woff2-variations'),url(../fonts/space-grotesk-latin.woff2) format('woff2')}
 @font-face{font-family:'Vazirmatn';font-style:normal;font-display:swap;font-weight:100 900;src:url(../fonts/vazirmatn-arabic.woff2) format('woff2-variations'),url(../fonts/vazirmatn-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 :root{
-  --bg:#0A0E14; --nav:#0F141C; --panel:#141A23; --panel2:#1C2430; --line:#263040; --line2:#55637A;
-  --text:#F3F6F2; --muted:#A3AEBD; --lime:#C8FF3E; --cyan:#3EE6FF; --bad:#FF8F73; --ink:#0A0E14;
+  --bg:#1E2024; --nav:#2A2C31; --panel:#33363C; --panel2:#40434A; --line:#474A52; --line2:#6E727C;
+  --text:#F3F6F2; --muted:#BCC1C8; --lime:#C8FF3E; --cyan:#3EE6FF; --bad:#FF9A80; --ink:#0A0E14;
+  /* soft fabric (2.2) */
+  --page:radial-gradient(120% 70% at 50% -8%,#3A3C41 0%,#292B2F 46%,#1E2024 100%);
+  --weave:repeating-linear-gradient(45deg,rgba(255,255,255,.022) 0 1px,rgba(255,255,255,0) 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.06) 0 1px,rgba(0,0,0,0) 1px 3px);
+  --cloth:radial-gradient(130% 100% at 28% 0%,#45484E 0%,#383B41 52%,#313439 100%);
+  --pillow:linear-gradient(180deg,#4A4D54 0%,#3E4147 100%);
+  --wellbg:#27292D; --seam:rgba(255,255,255,.06); --tabon:rgba(200,255,62,.13);
+  --soft:inset 0 1px 0 rgba(255,255,255,.07),0 22px 40px -24px rgba(0,0,0,.9),0 2px 6px -2px rgba(0,0,0,.35);
+  --lift:inset 0 1px 0 rgba(255,255,255,.08),0 10px 18px -12px rgba(0,0,0,.85);
+  --well:inset 0 3px 9px rgba(0,0,0,.42),inset 0 -1px 0 rgba(255,255,255,.05);
+  --glowl:0 12px 26px -14px rgba(200,255,62,.55);
+  --gap:26px; --r-card:30px; --r-row:22px;
   --display:'Space Grotesk','Segoe UI',system-ui,sans-serif;
   --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
   --fa:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;
@@ -442,3 +455,28 @@ ol.steps{margin:0;padding-inline-start:20px;display:grid;gap:4px;font-size:.8125
 .readmore{display:flex;flex-direction:column;margin-top:6px}
 .readmore .label{margin-bottom:-4px}
 @media (prefers-reduced-motion:reduce){.hero:before,.hero .glow img,.fresh .spark,.stars i.on,.verdict.pop .vdot,.verdict.pop .pill,.verdict.shake,.sparks i{animation:none!important}.goal .arc{transition:none}}
+
+/* ---- 2.2 soft fabric layer ----
+   Raised cloth for the main surfaces, softer pillows for rows and buttons inside them, fields and switches pressed into the cloth.
+   States such as .on, .ok, .bad and .next keep their own colours: their rules are more specific than these. */
+body,#sheet,.layer{background:var(--page)}
+.wrap,.sh-inner{gap:var(--gap)}
+.card,.panel,.hero,.xcard,.stat,.badge,.digbox{background:var(--weave),var(--cloth);border-color:var(--seam);box-shadow:var(--soft)}
+.card,.panel,.hero,.xcard{border-radius:var(--r-card)}
+.tile,.topic,.person,.qrow,.item,.dayrow,.setrow,.optrow,.nextup,.opt,.mbtn{background:var(--weave),var(--pillow);border-color:var(--seam);box-shadow:var(--lift)}
+.tile,.topic,.person,.qrow,.dayrow,.setrow,.opt{border-radius:var(--r-row)}
+.btn{border-radius:999px;background:var(--weave),var(--pillow);border-color:var(--seam);box-shadow:var(--lift);transition:transform .16s ease,box-shadow .16s ease}
+.btn.primary{background:var(--lime);box-shadow:var(--lift),var(--glowl)}
+.main{border-radius:999px;box-shadow:var(--lift),var(--glowl);transition:transform .16s ease,box-shadow .16s ease}
+.btn.outline{border-radius:999px}
+.round,.fchip,.tchip{background:var(--weave),var(--pillow);border-color:var(--seam);box-shadow:var(--lift)}
+.btn:active,.main:active,.opt:active,.tile:active,.mbtn:active,.fchip:active,.tchip:active,.round:active,.qrow:active,.topic:active{transform:scale(.97);box-shadow:var(--well)}
+.switch,.seg,.search{background:var(--wellbg);border-color:transparent;box-shadow:var(--well);border-radius:999px}
+.switch button,.seg button{border-radius:999px}
+input[type=text],input[type=search],textarea,select{background:var(--wellbg);border-color:transparent;box-shadow:var(--well);border-radius:var(--r-row)}
+.search input[type=search]{box-shadow:none}
+nav.tabs{background:var(--weave),var(--cloth);border-top-color:var(--seam);border-radius:var(--r-card) var(--r-card) 0 0;box-shadow:var(--soft)}
+nav.tabs a{border-radius:999px}
+nav.tabs a[aria-current="page"]{background:var(--tabon);box-shadow:var(--well)}
+.toast{border-radius:var(--r-row);border-color:var(--seam);box-shadow:var(--soft)}
+@media (prefers-reduced-motion:reduce){.btn,.main{transition:none}.btn:active,.main:active,.opt:active,.tile:active,.mbtn:active,.fchip:active,.tchip:active,.round:active,.qrow:active,.topic:active{transform:none}}

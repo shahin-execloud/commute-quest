@@ -18,7 +18,7 @@ Plain HTML, CSS and JavaScript. No build step, no server. `main` is the live app
 | `js/views.js` | Every screen, people and PINs, backup, sharing, the tour, updates and taps |
 | `js/data.js` | Skills, topics, questions, Persian words, couplets, proverbs, talking points, puzzles |
 | `js/explain.js` | A tip and a longer explanation for every built-in question |
-| `css/app.css` | The look. Every colour is a variable in `:root`; sizes are in rem |
+| `css/app.css` | The look. Every colour is a variable in `:root`; sizes are in rem. From 2.2 its last section is the soft fabric layer (cloth surfaces, soft pills, pressed-in fields, larger gaps) |
 | `icons/3d/` | The 18 icons of the 3D set, one SVG each |
 | `sw.js` | Offline cache: the `CACHE` name and the `FILES` list |
 | `tests/` | Automated checks, and saved data from older versions in `tests/fixtures/` |
