@@ -34,7 +34,7 @@ const TICON={fa:'persian',poet:'poetry',music:'music',people:'people',sport:'spo
 const line=(w,vb,p,extra='')=>`<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 ${vb} ${vb}" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" ${extra}>${p}</svg>`;
 const GL={
   check:`<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#C8FF3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3.5"/></svg>`,
-  cross:`<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FF8F73" stroke-width="2" stroke-linecap="round"><path d="M3 3l6 6M9 3L3 9"/></svg>`,
+  cross:`<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="#FF9A80" stroke-width="2" stroke-linecap="round"><path d="M3 3l6 6M9 3L3 9"/></svg>`,
   checkBig:`<svg width="22" height="22" viewBox="0 0 12 12" fill="none" stroke="#0A0E14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5l2.5 2.5L10 3.5"/></svg>`,
   crossBig:`<svg width="20" height="20" viewBox="0 0 12 12" fill="none" stroke="#0A0E14" stroke-width="2" stroke-linecap="round"><path d="M3 3l6 6M9 3L3 9"/></svg>`,
   arrow:line(20,20,'<path d="M4 10h12M11 5l5 5-5 5"/>','stroke-width="2.4"'),

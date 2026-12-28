@@ -307,7 +307,7 @@ t('NFR-12 every button and link has a name a screen reader can say, and every im
   for(const v of VIEWS){a.w.location.hash='#'+v;await a.settle(2);check(v)}a.ev(`runQuiz('Q',[BYID.tech0])`);check('question');answer(a,true);check('answer');a.close()});
 t('NFR-10 NFR-11 the stylesheet keeps touch targets at 48 px and body text at 16 px or more, and follows the phone’s text size',()=>{const css=read('css/app.css');for(const sel of ['.btn{','.switch button{','.stage{','.fchip{','.tchip{','.spk{','.round{'])assert(new RegExp(sel.replace(/[.{]/g,'\\$&')+'[^}]*(min-height:(4[8-9]|[5-9]\\d)px|height:48px)').test(css),sel+' is under 48 px');
   assert(/body\{[^}]*font-size:1rem/.test(css));assert(/font:-apple-system-body/.test(css));assert(/\.main\{[^}]*min-height:60px/.test(css));assert(!/font-size:\d+px/.test(css.replace(/@font-face[^}]*}/g,'')),'sizes are in rem so they scale')});
-t('FR-2.15 one shared set of colours: the stylesheet takes every colour from the design tokens',()=>{const css=read('css/app.css');const root=css.match(/:root\{[\s\S]*?\}/)[0];for(const c of ['#0A0E14','#141A23','#1C2430','#263040','#F3F6F2','#A3AEBD','#C8FF3E','#3EE6FF'])assert(root.includes(c),c);
+t('FR-2.15 one shared set of colours: the stylesheet takes every colour from the design tokens',()=>{const css=read('css/app.css');const root=css.match(/:root\{[\s\S]*?\}/)[0];for(const c of ['#1E2024','#33363C','#40434A','#474A52','#F3F6F2','#BCC1C8','#C8FF3E','#3EE6FF','#0A0E14'])assert(root.includes(c),c);
   const rest=css.replace(root,'');const stray=(rest.match(/#[0-9a-fA-F]{6}\b/g)||[]).filter(c=>!['#3d4f1c','#6b8a25','#9cc832'].includes(c));assert.deepStrictEqual(stray,[],'colours outside the tokens')});
 
 /* ================= 9. privacy, size, upkeep ================= */
@@ -335,6 +335,7 @@ function playOne(a){
   throw new Error('unexpected stage')}
 
 require('./v21')({t,section,loadApp,fresh,answer,read,J,DAY,EN,FA,ROOT,newDb,deepKept});
+require('./v22')({t,section,loadApp,fresh,read,ROOT});
 
 (async()=>{for(const q of queue){if(q.section){console.log('\n'+q.section);continue}
     try{await q.fn();pass++;if(process.env.VERBOSE)console.log('  ok  '+q.name)}catch(e){fails.push(q.name);console.log('FAIL  '+q.name+'\n      '+String(e&&e.message||e).split('\n').slice(0,5).join('\n      '))}}

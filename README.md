@@ -42,6 +42,11 @@ Or scan the QR code above with your phone camera.
 - **Games:** word match, memory pairs, proverb builder, couplet duel (Hafez, Saadi, Rumi, Ferdowsi, Khayyam and more), digit span, grid sequence, tech anagrams and Fermi estimates.
 - **More from Claude (needs signal).** *Extra packs* of six new questions on a topic, *Headline → card* for today's news, and *Ask Claude* for more on any answer. These open the Claude app with the request filled in; you paste the answer back. No keys and no cost. Hosts can switch on a direct connection instead: see [relay/README.md](relay/README.md).
 
+#### New in version 2.2
+
+- **A softer look, same energy.** Every screen now looks like soft graphite cloth: rounded cards raised on a gentle shadow, buttons that feel like soft pills and sink a little when you tap them, and more room around each section so your eyes rest on one thing at a time. Lime and cyan still mark what to do next.
+- Nothing you stored changes. The update arrives by itself as before.
+
 #### New in version 2.0
 
 - Now, Today and Week views, with a sneak peek of the next exercise.
