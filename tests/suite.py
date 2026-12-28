@@ -197,7 +197,8 @@ with sync_playwright() as p:
     ok('FR-2.23 all 18 icons appear with no connection',all(icons) and len(icons)==18,icons)
     ok('NFR-13 the fonts are on the phone too',pg.evaluate("Promise.all(['fonts/inter-latin.woff2','fonts/space-grotesk-latin.woff2','fonts/vazirmatn-arabic.woff2'].map(f=>fetch(f).then(r=>r.ok,()=>false)))")==[True,True,True])
     shot(pg,'23-offline-now')
-    pg.evaluate("()=>{delete S.days[today()];save();render()}"); pg.click('#cta .main'); steps=0; state='next'
+    # start the To work ride itself: after the afternoon switch the main button starts the Home ride, so clicking it made this check fail later in the day
+    pg.evaluate("()=>{delete S.days[today()];save();render();startRide('am')}"); steps=0; state='next'
     while state=='next' and steps<12: state=pg.evaluate(PLAY); steps+=1
     ok('NFR-01 a full To work ride plays with the network off',state=='done' and pg.evaluate("day().done.am")==True,(state,steps))
     pg.wait_for_timeout(300); shot(pg,'24-ride-complete-celebration')
